@@ -1,7 +1,7 @@
 # Démo Numerity par profils (bits & bots)
 
 Démo pour les tablettes du stand bits & bots au salon Numerity (Liège, 26 janvier 2027).
-Profils actifs : 1 Population & État civil, 2 Accueil citoyen, 3 Communication, 4 Urbanisme. Les profils 5 à 20 sont « Bientôt ».
+Profils actifs : 1 Population & État civil, 2 Accueil citoyen, 3 Communication, 4 Urbanisme, 5 Secrétariat. Les profils 6 à 20 sont « Bientôt ».
 
 Tout est fictif (commune inspirée de La Calamine / Kelmis). Aucune action ne quitte l'écran.
 
@@ -33,5 +33,7 @@ Tout est fictif (commune inspirée de La Calamine / Kelmis). Aucune action ne qu
 
 ## À confirmer (Boris)
 Profil 4 : en Communauté germanophone, l'urbanisme relève de la Communauté depuis 2020 (code GRE, pas de fonctionnaire délégué) ; couplage iA.Urban à confirmer avec IMIO ; délais de complétude et de décision à faire relire par un agent urbanisme.
+
+Profil 5 : convocation du conseil 7 jours francs avant (CDLD L1122-13 ; en Communauté germanophone, décret communal du 23 avril 2018) ; signature des extraits et entrée en vigueur des règlements (L1132-3, L1133-1 et -2) à faire relire par un directeur général ; accès à iA.Délib à confirmer avec IMIO.
 
 Promesses de la page Sécurité (hébergement UE, itsme, documents DPO), délai de 6 mois pour le mariage, FixMyStreet pour une commune germanophone, Wallonie en poche, nom allemand de la BAEC.

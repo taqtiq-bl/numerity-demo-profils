@@ -583,7 +583,9 @@ const SEC_P={
 3:{fr:{lead:"Ce qui est publié est public. Tout le reste reste en Europe, dans une base dédiée à votre commune.",flow:["Décisions et agenda de la commune","Espace de travail (UE, base dédiée)","Validation par le service","Site, réseaux, app"],never:"Brouillons, commentaires repris et messages privés : traités dans votre espace, jamais réutilisés. Une fois publié, un message suit les conditions de chaque réseau.",role:"Droits par rôle : service communication, échevin·e, directeur·rice général·e"},
    de:{lead:"Was veröffentlicht wird, ist öffentlich. Alles andere bleibt in Europa, in einer eigenen Datenbank für Ihre Gemeinde.",flow:["Beschlüsse und Termine der Gemeinde","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch den Dienst","Website, Netzwerke, App"],never:"Entwürfe, übernommene Kommentare und Direktnachrichten: in Ihrer Umgebung bearbeitet, nie anders genutzt. Einmal veröffentlicht, gelten die Bedingungen des jeweiligen Netzwerks.",role:"Rechte je Rolle: Kommunikationsdienst, Schöffe·in, Generaldirektor·in"}},
 4:{fr:{lead:"Les dossiers d'urbanisme restent en Europe, dans une base dédiée à votre commune. Rien ne part sans validation.",flow:["iA.Urban, archives, courrier","Espace de travail (UE, base dédiée)","Validation par l'agent","Demandeur, notaire, collège"],never:"Données cadastrales et identité des propriétaires : lues via les accès de la commune, jamais copiées chez nous.",role:"Droits par rôle : agent, responsable du service, collège"},
-   de:{lead:"Die Städtebauakten bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["iA.Urban, Archiv, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Mitarbeiterin","Antragsteller, Notar, Kollegium"],never:"Katasterdaten und Identität der Eigentümer: über die Zugänge der Gemeinde gelesen, nie bei uns kopiert.",role:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Kollegium"}}};
+   de:{lead:"Die Städtebauakten bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["iA.Urban, Archiv, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Mitarbeiterin","Antragsteller, Notar, Kollegium"],never:"Katasterdaten und Identität der Eigentümer: über die Zugänge der Gemeinde gelesen, nie bei uns kopiert.",role:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Kollegium"}},
+5:{fr:{lead:"Décisions, procès-verbaux et courriers restent en Europe, dans une base dédiée à votre commune. Rien ne part sans validation.",flow:["iA.Délib, iA.Docs, courrier","Espace de travail (UE, base dédiée)","Validation par le secrétariat","Services, élus, tutelle"],never:"Points à huis clos et données personnelles des dossiers : accès limité aux rôles autorisés, jamais réutilisés.",role:"Droits par rôle : secrétariat, directeur général, bourgmestre et échevins"},
+   de:{lead:"Beschlüsse, Protokolle und Post bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["iA.Délib, iA.Docs, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch das Sekretariat","Dienste, Mandatare, Aufsicht"],never:"Nichtöffentliche Punkte und personenbezogene Daten der Akten: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Sekretariat, Generaldirektor, Bürgermeister und Schöffen"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -655,7 +657,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 pièce manque",de:"1 Dokument fehlt"},c:[["Formulaire, plans et photos présents","Formular, Pläne und Fotos vorhanden"],["Plan d'implantation absent","Lageplan fehlt",1],["Aucune zone protégée sur la parcelle","Keine Schutzzone auf der Parzelle"]],p:{fr:"Courrier au demandeur avec la liste des pièces manquantes. Le délai de décision commencera une fois le dossier complet.",de:"Schreiben an den Antragsteller mit der Liste der fehlenden Unterlagen. Die Entscheidungsfrist beginnt, sobald die Akte vollständig ist."},go:{fr:"Envoyer le relevé",de:"Liste senden"}},
  t3:{s:"ok",st:{fr:"Synthèse prête",de:"Zusammenfassung bereit"},c:[["14 réclamations reçues pendant l'enquête","14 Beschwerden während der Untersuchung eingegangen"],["4 thèmes : mobilité, eau, densité, arbres","4 Themen: Mobilität, Wasser, Dichte, Bäume"],["Chaque réclamation reliée à son auteur","Jede Beschwerde mit ihrem Verfasser verknüpft"]],p:{fr:"Synthèse pour le collège de mardi, avec le texte intégral des réclamations en annexe.",de:"Zusammenfassung für das Kollegium am Dienstag, mit dem vollständigen Text der Beschwerden im Anhang."},go:{fr:"Joindre au collège",de:"Dem Kollegium beifügen"}},
  t4:{s:"ok",st:{fr:"Réponse prête",de:"Antwort bereit"},c:[["Dossier complet, accusé de réception envoyé","Akte vollständig, Empfangsbestätigung verschickt"],["2 avis demandés, 1 reçu","2 Stellungnahmen angefragt, 1 eingegangen"]],p:{fr:"Réponse au bureau d'architecture : où en est le dossier, ce qui reste attendu et la date limite de décision.",de:"Antwort an das Architekturbüro: Stand der Akte, was noch aussteht und die Entscheidungsfrist."}},
- t5:{s:"half",st:{fr:"Visite à faire",de:"Ortstermin offen"},c:[["Aucun permis trouvé pour l'abri","Keine Genehmigung für das Gartenhaus gefunden"],["Photos aériennes comparées (2019, 2024)","Luftbilder verglichen (2019, 2024)"],["Constat à faire sur place par un agent","Feststellung vor Ort durch eine Mitarbeiterin",1]],p:{fr:"Fiche de visite pour jeudi. Le constat reste fait sur place, par l'agent.",de:"Besuchsformular für Donnerstag. Die Feststellung erfolgt weiterhin vor Ort, durch die Mitarbeiterin."},go:{fr:"Préparer la visite",de:"Ortstermin vorbereiten"}}}};
+ t5:{s:"half",st:{fr:"Visite à faire",de:"Ortstermin offen"},c:[["Aucun permis trouvé pour l'abri","Keine Genehmigung für das Gartenhaus gefunden"],["Photos aériennes comparées (2019, 2024)","Luftbilder verglichen (2019, 2024)"],["Constat à faire sur place par un agent","Feststellung vor Ort durch eine Mitarbeiterin",1]],p:{fr:"Fiche de visite pour jeudi. Le constat reste fait sur place, par l'agent.",de:"Besuchsformular für Donnerstag. Die Feststellung erfolgt weiterhin vor Ort, durch die Mitarbeiterin."},go:{fr:"Préparer la visite",de:"Ortstermin vorbereiten"}}},
+5:{t1:{s:"ok",st:{fr:"Prêt à soumettre",de:"Bereit zur Vorlage"},c:[["12 points classés par service","12 Punkte nach Dienst geordnet"],["Projets de délibération joints","Beschlussentwürfe beigefügt"],["Avis du directeur financier présents (3 points)","Stellungnahmen des Finanzdirektors vorhanden (3 Punkte)"]],p:{fr:"Ordre du jour du collège de mardi, prêt à soumettre au bourgmestre et au directeur général.",de:"Tagesordnung des Kollegiums am Dienstag, bereit zur Vorlage beim Bürgermeister und beim Generaldirektor."}},
+ t2:{s:"half",st:{fr:"2 dossiers manquent",de:"2 Akten fehlen"},c:[["Ordre du jour arrêté par le collège","Tagesordnung vom Kollegium festgelegt"],["Délai : envoi au plus tard lundi","Frist: Versand spätestens Montag"],["2 dossiers pas encore consultables","2 Akten noch nicht einsehbar",1]],p:{fr:"Relance aux 2 services concernés. La convocation part dès que les dossiers sont complets.",de:"Nachfrage an die 2 betroffenen Dienste. Die Einberufung geht raus, sobald die Akten vollständig sind."},go:{fr:"Relancer les services",de:"Dienste erinnern"}},
+ t3:{s:"ok",st:{fr:"Extraits prêts",de:"Auszüge bereit"},c:[["7 extraits générés depuis iA.Délib","7 Auszüge aus iA.Délib erstellt"],["Destinataires proposés pour chacun","Empfänger je Auszug vorgeschlagen"],["2 actes soumis à la tutelle repérés","2 aufsichtspflichtige Akte erkannt"]],p:{fr:"Extraits envoyés aux services après signature. Les 2 actes pour la tutelle sont préparés.",de:"Auszüge nach Unterschrift an die Dienste. Die 2 Akte für die Aufsicht sind vorbereitet."}},
+ t4:{s:"ok",st:{fr:"Répartition prête",de:"Verteilung bereit"},c:[["23 plis classés par service","23 Briefe nach Dienst zugeordnet"],["2 urgences repérées, dont un recours","2 dringende Fälle, darunter ein Widerspruch"],["1 courrier en allemand résumé en français","1 Brief auf Französisch auf Deutsch zusammengefasst"]],p:{fr:"Répartition aux services, urgences signalées au directeur général.",de:"Verteilung an die Dienste, dringende Fälle dem Generaldirektor gemeldet."}},
+ t5:{s:"half",st:{fr:"3 passages à vérifier",de:"3 Stellen zu prüfen"},c:[["Brouillon rédigé à partir des notes de séance","Entwurf aus den Sitzungsnotizen verfasst"],["Votes et présences repris","Abstimmungen und Anwesenheiten übernommen"],["3 interventions à vérifier","3 Wortmeldungen zu prüfen",1]],p:{fr:"Projet de procès-verbal à relire. Les passages incertains sont surlignés.",de:"Protokollentwurf zum Gegenlesen. Unsichere Stellen sind markiert."},go:{fr:"Ouvrir pour relecture",de:"Zum Gegenlesen öffnen"}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -1010,6 +1017,118 @@ const PROF={
   [1,{fr:"Suivre les délais",de:"Fristen überwachen"},{fr:"Échéances calculées, rappels prêts",de:"Fristen berechnet, Erinnerungen bereit"},{fr:"Les décisions de procédure",de:"Die Verfahrensentscheidungen"}],
   [2,{fr:"Infractions",de:"Verstöße"},{fr:"Dossier de départ, photos aériennes comparées",de:"Ausgangsakte, Luftbilder verglichen"},{fr:"La visite et le constat",de:"Ortstermin und Feststellung"}],
   [3,{fr:"Conseil, analyse des projets, avis",de:"Beratung, Prüfung der Projekte, Stellungnahme"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+5:{
+ PM:{sigle:"SE",slug:"05-secretariat",kpiV:[5,12,23,34],log0:{fr:"Nuit : 5 documents préparés, 34 e-mails triés",de:"Nacht: 5 Dokumente vorbereitet, 34 E-Mails sortiert"}},
+ t:{
+ fr:{wKicker:"Secrétariat",
+  wTitle:"Sans vous, aucune décision de la commune n'existerait officiellement.",
+  wText:"Collège, conseil, procès-verbaux, délibérations, courrier : vous tenez la mémoire officielle de la commune, au mot près. Nous avons construit un espace qui rassemble, vérifie et met en forme. La rédaction finale reste la vôtre.",
+  imm:[
+   ["8 h 00. Le collège est mardi. 12 points arrivent des services, dans tous les formats.",["12 points","Collège de mardi"]],
+   ["Sur le point 7, il manque l'avis du directeur financier. Personne ne l'a encore remarqué.",["Avis manquant"]],
+   ["Le conseil approche : la convocation doit partir à temps, avec les dossiers consultables.",["7 jours francs"]],
+   ["23 plis, 34 e-mails, un recours à transmettre. Et le procès-verbal de décembre attend.",["23 plis","34 e-mails"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Secrétariat communal",
+  kpi:[["Prêts à valider","documents préparés cette nuit"],["Points du collège","reçus pour mardi"],["Plis du jour","courrier scanné et classé"],["E-mails triés","services, citoyens, tutelle"]],
+  dlTitle:"Délais",rdvTitle:"Agenda de la semaine",askTitle:"Assistant du secrétariat",
+  tour:[
+   ["Votre matinée, déjà triée","5 documents préparés cette nuit. Ici, ce qui attend votre accord."],
+   ["Contrôlé, prêt, à vous de valider","L'ordre du jour du collège est rassemblé et vérifié. Il ne manque que votre accord : appuyez sur « Valider et envoyer »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite le décret ou le règlement d'ordre intérieur."],
+   ["Les délais sont suivis","Convocations, tutelle, publications : chaque délai est calculé, les rappels sont prêts."],
+   ["Rien ne part sans vous","Chaque envoi passe par votre validation et reste au journal. Et nous nous branchons sur vos logiciels actuels."]],
+  validated:"Envoyé après votre validation (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, même en séance, sans y stocker les dossiers."},
+ de:{wKicker:"Sekretariat",
+  wTitle:"Ohne Sie gäbe es keinen Beschluss der Gemeinde offiziell.",
+  wText:"Kollegium, Gemeinderat, Protokolle, Beschlüsse, Post: Sie führen das offizielle Gedächtnis der Gemeinde, auf das Wort genau. Wir haben eine Umgebung gebaut, die sammelt, prüft und in Form bringt. Die endgültige Fassung bleibt Ihre.",
+  imm:[
+   ["8:00 Uhr. Am Dienstag tagt das Kollegium. 12 Punkte kommen aus den Diensten, in allen Formaten.",["12 Punkte","Kollegium am Dienstag"]],
+   ["Bei Punkt 7 fehlt die Stellungnahme des Finanzdirektors. Noch hat es niemand bemerkt.",["Stellungnahme fehlt"]],
+   ["Der Gemeinderat naht: Die Einberufung muss rechtzeitig raus, die Akten müssen einsehbar sein.",["7 volle Tage"]],
+   ["23 Briefe, 34 E-Mails, ein Widerspruch zum Weiterleiten. Und das Protokoll vom Dezember wartet.",["23 Briefe","34 E-Mails"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Gemeindesekretariat",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Dokumente"],["Kollegiumspunkte","für Dienstag eingegangen"],["Briefe des Tages","Post gescannt und zugeordnet"],["E-Mails sortiert","Dienste, Bürger, Aufsicht"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Sekretariatsassistent",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Dokumente über Nacht vorbereitet. Hier steht, was auf Ihre Freigabe wartet."],
+   ["Geprüft, fertig, Sie geben frei","Die Tagesordnung des Kollegiums ist gesammelt und geprüft. Es fehlt nur Ihre Freigabe: Tippen Sie auf „Freigeben und senden“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt das Dekret oder die Geschäftsordnung."],
+   ["Fristen im Blick","Einberufungen, Aufsicht, Veröffentlichungen: Jede Frist ist berechnet, die Erinnerungen sind bereit."],
+   ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Freigabe und bleibt im Protokoll. Und wir docken an Ihre bestehende Software an."]],
+  validated:"Nach Ihrer Freigabe gesendet (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, auch in der Sitzung, ohne dort Akten zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : la rédaction finale, la rigueur juridique, le conseil aux élus et la confidentialité des huis clos.",de:"Was sich nicht ändert: die endgültige Fassung, die rechtliche Sorgfalt, die Beratung der Mandatare und die Vertraulichkeit nichtöffentlicher Sitzungen."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"collège",de:"Kollegium"}],t:{fr:"Collège de mardi · ordre du jour",de:"Kollegium am Dienstag · Tagesordnung"},
+   m:{fr:"12 points reçus des services · clôture ce soir",de:"12 Punkte aus den Diensten · Schluss heute Abend"},
+   ai:{fr:"<b>Rassemblé :</b> 12 points classés par service, projets de délibération joints, avis financiers présents. Ordre du jour mis en forme.",de:"<b>Gesammelt:</b> 12 Punkte nach Dienst geordnet, Beschlussentwürfe beigefügt, Finanzstellungnahmen vorhanden. Tagesordnung in Form gebracht."},main:true},
+  {id:"t2",chip:["warn",{fr:"conseil",de:"Gemeinderat"}],t:{fr:"Conseil communal · convocation",de:"Gemeinderat · Einberufung"},
+   m:{fr:"À envoyer au plus tard lundi (7 jours francs)",de:"Spätestens Montag zu versenden (7 volle Tage)"},
+   ai:{fr:"<b>2 dossiers manquent</b> pour qu'ils soient consultables à l'envoi. Relance aux services rédigée.",de:"<b>2 Akten fehlen</b>, damit sie beim Versand einsehbar sind. Nachfrage an die Dienste verfasst."}},
+  {id:"t3",chip:["pri",{fr:"délibération",de:"Beschluss"}],t:{fr:"Extraits de délibérations · collège du 12",de:"Beschlussauszüge · Kollegium vom 12."},
+   m:{fr:"7 décisions à transmettre",de:"7 Beschlüsse weiterzuleiten"},
+   ai:{fr:"<b>Prêts :</b> 7 extraits générés, destinataires proposés. 2 actes soumis à la tutelle repérés.",de:"<b>Bereit:</b> 7 Auszüge erstellt, Empfänger vorgeschlagen. 2 aufsichtspflichtige Akte erkannt."}},
+  {id:"t4",chip:["pri",{fr:"courrier",de:"Post"}],t:{fr:"Courrier entrant · 23 plis du jour",de:"Posteingang · 23 Briefe des Tages"},
+   m:{fr:"Scannés ce matin à 7 h 40",de:"Heute Morgen um 7:40 gescannt"},
+   ai:{fr:"<b>Classés</b> par service. 2 urgences repérées, dont un recours. 1 courrier en allemand résumé en français.",de:"<b>Zugeordnet</b> nach Dienst. 2 dringende Fälle erkannt, darunter ein Widerspruch. 1 Brief auf Französisch auf Deutsch zusammengefasst."}},
+  {id:"t5",chip:["warn",{fr:"procès-verbal",de:"Protokoll"}],t:{fr:"Procès-verbal du conseil de décembre",de:"Protokoll des Gemeinderats vom Dezember"},
+   m:{fr:"À approuver à la prochaine séance",de:"In der nächsten Sitzung zu genehmigen"},
+   ai:{fr:"<b>Brouillon rédigé</b> à partir des notes de séance. 3 passages à vérifier sont surlignés.",de:"<b>Entwurf verfasst</b> aus den Sitzungsnotizen. 3 zu prüfende Stellen sind markiert."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-1",de:"T-1"},t:{fr:"Collège : clôture de l'ordre du jour",de:"Kollegium: Schluss der Tagesordnung"},s:{fr:"12 points reçus",de:"12 Punkte eingegangen"}},
+  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Conseil : envoi de la convocation",de:"Gemeinderat: Versand der Einberufung"},s:{fr:"2 dossiers à compléter",de:"2 Akten zu vervollständigen"}},
+  {c:"w",d:{fr:"J-8",de:"T-8"},t:{fr:"Actes à transmettre à la tutelle",de:"Akte an die Aufsicht zu übermitteln"},s:{fr:"2 actes préparés",de:"2 Akte vorbereitet"}},
+  {c:"",d:{fr:"J-20",de:"T-20"},t:{fr:"Procès-verbal de décembre : approbation",de:"Protokoll Dezember: Genehmigung"},s:{fr:"Brouillon à relire",de:"Entwurf gegenzulesen"}}],
+ RDV:[["Lun",{fr:"Clôture des points du collège",de:"Schluss der Kollegiumspunkte"},"ok",{fr:"rappel envoyé",de:"Erinnerung gesendet"}],
+  ["Mar",{fr:"Collège communal · 9 h",de:"Gemeindekollegium · 9 Uhr"},"ok",{fr:"ordre du jour prêt",de:"Tagesordnung bereit"}],
+  ["Mer",{fr:"Envoi des extraits",de:"Versand der Auszüge"},"ok",{fr:"préparés",de:"vorbereitet"}],
+  ["Jeu",{fr:"Convocation du conseil",de:"Einberufung des Gemeinderats"},"warn",{fr:"2 dossiers manquants",de:"2 Akten fehlen"}],
+  ["Ven",{fr:"Publication des règlements",de:"Veröffentlichung der Verordnungen"},"ok",{fr:"affiches prêtes",de:"Aushänge bereit"}]],
+ QA:[
+  {q:{fr:"Dans quel délai convoquer le conseil communal ?",de:"Mit welcher Frist ist der Gemeinderat einzuberufen?"},
+   a:{fr:"<p>Au moins <b>7 jours francs</b> avant la séance : ni le jour de réception, ni le jour de la séance ne comptent.</p><p>Les dossiers doivent être consultables dès l'envoi de l'ordre du jour.</p>",de:"<p>Mindestens <b>7 volle Tage</b> vor der Sitzung: Weder der Tag des Empfangs noch der Sitzungstag zählen.</p><p>Die Akten müssen ab dem Versand der Tagesordnung einsehbar sein.</p>"},
+   s:{fr:"Source : CDLD, art. L1122-13 · en Communauté germanophone : décret communal du 23 avril 2018 · règlement d'ordre intérieur (données de démonstration)",de:"Quelle: KDDG, Art. L1122-13 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 · Geschäftsordnung (Demo-Daten)"}},
+  {q:{fr:"Qui signe les extraits de délibération ?",de:"Wer unterschreibt die Beschlussauszüge?"},
+   a:{fr:"<p>Le bourgmestre, avec le contreseing du directeur général.</p><p>Vérifiez les délégations de signature prévues dans votre commune.</p>",de:"<p>Der Bürgermeister, gegengezeichnet vom Generaldirektor.</p><p>Prüfen Sie die in Ihrer Gemeinde vorgesehenen Unterschriftsvollmachten.</p>"},
+   s:{fr:"Source : CDLD, art. L1132-3 · en Communauté germanophone : décret communal du 23 avril 2018 · délégations internes (données de démonstration)",de:"Quelle: KDDG, Art. L1132-3 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 · interne Vollmachten (Demo-Daten)"}},
+  {q:{fr:"Quand un règlement communal entre-t-il en vigueur ?",de:"Wann tritt eine Gemeindeverordnung in Kraft?"},
+   a:{fr:"<p>Après sa publication par affichage, dont la date est inscrite au registre.</p><p>Sauf mention contraire, il devient obligatoire le <b>5e jour</b> qui suit la publication.</p>",de:"<p>Nach ihrer Veröffentlichung durch Aushang, deren Datum ins Register eingetragen wird.</p><p>Sofern nicht anders angegeben, wird sie am <b>5. Tag</b> nach der Veröffentlichung verbindlich.</p>"},
+   s:{fr:"Source : CDLD, art. L1133-1 et L1133-2 · en Communauté germanophone : décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: KDDG, Art. L1133-1 und L1133-2 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Boîte du secrétariat, agendas du collège et du conseil.",de:"Postfach des Sekretariats, Kalender von Kollegium und Gemeinderat."}},
+  {l:"c",n:"iA.Docs",by:"IMIO",d:{fr:"Courrier entrant scanné, classé par service, suivi des réponses.",de:"Eingehende Post gescannt, nach Dienst zugeordnet, Antworten nachverfolgt."}},
+  {l:"c",n:"iA.Smartweb",by:"IMIO",d:{fr:"Publication des règlements et des avis sur le site, après validation.",de:"Veröffentlichung von Verordnungen und Bekanntmachungen auf der Website, nach Freigabe."}},
+  {l:"e",n:"iA.Délib",by:"IMIO",d:{fr:"Points, ordres du jour, délibérations et extraits du collège et du conseil. Accès à confirmer avec IMIO.",de:"Punkte, Tagesordnungen, Beschlüsse und Auszüge von Kollegium und Gemeinderat. Zugang mit IMIO zu klären."}},
+  {l:"e",n:{fr:"Parapheur électronique",de:"Elektronische Unterschriftenmappe"},by:{fr:"selon la commune",de:"je nach Gemeinde"},d:{fr:"Circuits de signature suivis, rappels aux signataires.",de:"Unterschriftenwege nachverfolgt, Erinnerungen an die Unterzeichnenden."}},
+  {l:"e",n:{fr:"Enregistrement des séances",de:"Sitzungsaufzeichnung"},by:{fr:"selon le fournisseur",de:"je nach Anbieter"},d:{fr:"Transcription pour le brouillon du procès-verbal. Jamais pour les huis clos.",de:"Transkription für den Protokollentwurf. Nie bei nichtöffentlichen Sitzungen."}},
+  {l:"g",n:{fr:"Tutelle",de:"Aufsicht"},by:{fr:"Communauté germanophone (en Wallonie : SPW Intérieur)",de:"Deutschsprachige Gemeinschaft (in der Wallonie: ÖDW Inneres)"},d:{fr:"Actes concernés repérés et dossiers préparés. L'agent les transmet.",de:"Betroffene Akte erkannt und Unterlagen vorbereitet. Die Mitarbeiterin übermittelt sie."}},
+  {l:"g",n:{fr:"Registre des publications",de:"Veröffentlichungsregister"},by:{fr:"commune",de:"Gemeinde"},d:{fr:"Dates d'affichage notées, entrée en vigueur calculée.",de:"Aushangdaten vermerkt, Inkrafttreten berechnet."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Valider en déplacement",de:"Unterwegs freigeben"},d:{fr:"Extraits, convocations et réponses en attente : valider, corriger, refuser.",de:"Wartende Auszüge, Einberufungen und Antworten: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--rose)",t:{fr:"Séances",de:"Sitzungen"},d:{fr:"Ordre du jour et pièces du collège ou du conseil, sur tablette.",de:"Tagesordnung und Unterlagen von Kollegium oder Gemeinderat, auf dem Tablet."}},
+  {i:"var(--jaune)",t:{fr:"Signatures",de:"Unterschriften"},d:{fr:"Où en est chaque document à signer, et qui l'attend.",de:"Wo jedes zu unterschreibende Dokument steht, und wer es erwartet."}},
+  {i:"var(--frais)",t:{fr:"Délais du jour",de:"Fristen des Tages"},d:{fr:"Notification le matin : convocations, tutelle, publications.",de:"Morgens eine Mitteilung: Einberufungen, Aufsicht, Veröffentlichungen."}},
+  {i:"var(--jaune)",t:{fr:"Assistant du secrétariat",de:"Sekretariatsassistent"},d:{fr:"Le décret, le règlement d'ordre intérieur et les délégations, avec la source.",de:"Dekret, Geschäftsordnung und Vollmachten, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun dossier ni point à huis clos stocké. Connexion via le compte de la commune.",de:"Keine Akten und keine nichtöffentlichen Punkte gespeichert. Anmeldung über das Gemeindekonto."}}],
+ PHONE:{bar:{fr:"Mardi · 8 h 40",de:"Dienstag · 8:40"},hello:{fr:"Collège à 9 h",de:"Kollegium um 9 Uhr"},
+  cards:[{b:{fr:"3 documents attendent votre validation",de:"3 Dokumente warten auf Freigabe"},p:{fr:"Extraits · convocation",de:"Auszüge · Einberufung"},btn:[[{fr:"Valider",de:"Freigeben"},1],[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Collège · 12 points",de:"Kollegium · 12 Punkte"},p:{fr:"Ordre du jour et pièces",de:"Tagesordnung und Unterlagen"},btn:[[{fr:"Ouvrir",de:"Öffnen"},0]]},
+   {b:{fr:"Signatures en attente",de:"Offene Unterschriften"},p:{fr:"2 courriers pour le bourgmestre",de:"2 Schreiben für den Bürgermeister"},btn:[[{fr:"Suivre",de:"Verfolgen"},0]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Quorum pour que le conseil délibère ? »",de:"„Beschlussfähigkeit des Gemeinderats?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigabe"},{fr:"Séances",de:"Sitzungen"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Rassembler les points du collège",de:"Kollegiumspunkte sammeln"},{fr:"Points classés, pièces vérifiées, ordre du jour mis en forme",de:"Punkte geordnet, Unterlagen geprüft, Tagesordnung in Form gebracht"},{fr:"L'arbitrage avec le directeur général",de:"Die Abstimmung mit dem Generaldirektor"}],
+  [0,{fr:"Extraits et transmissions",de:"Auszüge und Weiterleitungen"},{fr:"Extraits générés, destinataires proposés",de:"Auszüge erstellt, Empfänger vorgeschlagen"},{fr:"Valider l'envoi",de:"Versand freigeben"}],
+  [0,{fr:"Trier le courrier entrant",de:"Posteingang sortieren"},{fr:"Classement par service, urgences repérées",de:"Zuordnung nach Dienst, Dringendes erkannt"},{fr:"Relire la répartition",de:"Die Verteilung gegenlesen"}],
+  [1,{fr:"Rédiger les procès-verbaux",de:"Protokolle schreiben"},{fr:"Brouillon à partir des notes de séance",de:"Entwurf aus den Sitzungsnotizen"},{fr:"La rédaction finale",de:"Die endgültige Fassung"}],
+  [1,{fr:"Convoquer le conseil",de:"Den Gemeinderat einberufen"},{fr:"Convocation et lien vers les dossiers prêts",de:"Einberufung und Link zu den Akten bereit"},{fr:"Le contrôle",de:"Die Kontrolle"}],
+  [1,{fr:"Suivre la tutelle et les délais",de:"Aufsicht und Fristen verfolgen"},{fr:"Actes concernés repérés, échéances calculées",de:"Betroffene Akte erkannt, Fristen berechnet"},{fr:"Les décisions de procédure",de:"Die Verfahrensentscheidungen"}],
+  [2,{fr:"Registres et archives",de:"Register und Archiv"},{fr:"Indexation des décisions",de:"Verschlagwortung der Beschlüsse"},{fr:"Le classement officiel",de:"Die amtliche Ablage"}],
+  [3,{fr:"Conseil aux élus, rigueur juridique, confidentialité",de:"Beratung der Mandatare, rechtliche Sorgfalt, Vertraulichkeit"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
