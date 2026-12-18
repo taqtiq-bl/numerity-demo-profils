@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>bits &amp; bots · Démo Numerity · Profils</title>
+<meta name="claude:search" content="Démo interactive bilingue FR/DE pour un salon, pensée pour une tablette sur pied : le visiteur choisit son profil parmi 20 fonctions communales, vit une courte immersion, puis découvre son espace de travail avec tâches préparées, assistant, échéances, intégrations, application mobile, charge de travail et sécurité des données. Visite guidée en cinq étapes, deux designs, données inventées.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<style id="ds-bb">
+:root{--ivoire:#EFEEE8;--blanc:#FFFFFF;--vert:#1A310A;--frais:#69D67D;--rose:#FEBED6;--jaune:#E0FD54;--filet:#C9C8BF;--ink:#1A310A;--muted:#5b6653;--line:#C9C8BF;--bg:#EFEEE8;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.5 "Poppins",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button{font:inherit;cursor:pointer;color:inherit}
+input{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-weight:700}
+.serif,h1,.kpi .v,.demo-imm-line{font-family:"Merriweather",Georgia,serif}
+.muted{color:var(--muted)}
+.btn{min-height:48px;border:1.5px solid var(--vert);background:transparent;border-radius:999px;padding:0 22px;font-weight:500;font-family:"Poppins",sans-serif;color:var(--vert)}
+.btn.pri{background:var(--vert);color:var(--ivoire)}
+.btn.pri:hover{background:#2a4a14}
+.btn.ghost{border-color:var(--ivoire);color:var(--ivoire)}
+.btn.lime{background:var(--jaune);border-color:var(--jaune);color:var(--vert)}
+.btn.big{min-height:60px;font-size:19px;padding:0 34px}
+.chip{display:inline-block;font-size:12.5px;font-weight:500;padding:2px 11px;border-radius:999px;background:var(--ivoire);color:var(--vert);white-space:nowrap}
+.chip.acc{background:var(--frais)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--vert);color:var(--ivoire);padding:13px 22px;border-radius:999px;max-width:min(680px,92vw);z-index:90;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+.demo-band{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--vert);color:var(--ivoire);padding:7px 16px;font-size:13.5px;position:sticky;top:0;z-index:60}
+.demo-band .grow{flex:1}
+.demo-band button{color:var(--ivoire);background:transparent;border:1px solid #EFEEE866;border-radius:999px;padding:4px 13px;font-size:13.5px}
+.demo-band button.on{background:var(--jaune);border-color:var(--jaune);color:var(--vert)}
+.demo-band b{font-family:"Merriweather",serif;font-weight:700}
+.demo-pick{min-height:calc(100vh - 40px);background:var(--vert);color:var(--ivoire);padding:44px 4vw 60px;position:relative;overflow:hidden}
+.demo-pick .shape{position:absolute;border-radius:50%;pointer-events:none}
+.demo-pick .s1{width:340px;height:340px;background:var(--jaune);right:-120px;top:-140px}
+.demo-pick .s2{width:120px;height:60px;border-radius:120px 120px 0 0;background:var(--rose);right:400px;top:70px}
+.demo-pick h1{font-size:clamp(34px,4.4vw,54px);line-height:1.08;position:relative}
+.demo-pick .lead{font-size:19px;max-width:720px;margin:12px 0 30px;position:relative}
+.demo-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;position:relative}
+.demo-group{background:#ffffff0f;border-radius:15px;padding:16px}
+.demo-group h2{font-size:14px;font-weight:500;margin-bottom:8px;color:var(--jaune);font-family:"Poppins",sans-serif}
+.demo-prof{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#ffffff14;border:0;border-radius:15px;padding:11px 12px;margin-top:8px;color:var(--ivoire)}
+.demo-prof .n{width:32px;height:32px;flex:none;border-radius:50%;background:#ffffff22;display:grid;place-items:center;font-weight:600;font-size:13px}
+.demo-prof .t{flex:1;font-weight:500;font-size:15.5px;line-height:1.25}
+.demo-prof .s{font-size:12px;opacity:.65}
+.demo-prof.live{background:var(--ivoire);color:var(--vert)}
+.demo-prof.live .n{background:var(--jaune);color:var(--vert)}
+.demo-prof.live .s{opacity:1;font-weight:600}
+.demo-pick .foot{margin-top:28px;opacity:.7;font-size:13.5px;position:relative}
+.demo-stage{min-height:calc(100vh - 40px);background:var(--vert);color:var(--ivoire);display:grid;place-items:center;padding:40px 6vw;text-align:center;position:relative;overflow:hidden}
+.demo-stage .inner{max-width:900px;position:relative}
+.demo-stage .kicker{display:inline-block;background:var(--jaune);color:var(--vert);border-radius:999px;padding:4px 16px;font-weight:500;font-size:15px}
+.demo-stage h1{font-size:clamp(34px,4.6vw,58px);line-height:1.12;margin:20px 0}
+.demo-stage p.big{font-size:clamp(18px,1.8vw,22px);margin:0 auto 34px;max-width:740px}
+.demo-stage .dot{position:absolute;border-radius:50%}
+.demo-stage .d1{width:200px;height:200px;background:var(--frais);left:-70px;bottom:-70px}
+.demo-stage .d2{width:90px;height:90px;background:var(--rose);right:8vw;top:8vh}
+.demo-imm-line{font-size:clamp(28px,3.4vw,46px);line-height:1.25;min-height:3.8em;display:flex;align-items:center;justify-content:center;transition:opacity .5s,transform .5s}
+.demo-imm-line.out{opacity:0;transform:translateY(12px)}
+.demo-imm-meta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px;min-height:46px}
+.demo-imm-meta span{background:var(--jaune);color:var(--vert);border-radius:999px;padding:8px 18px;font-weight:600;font-size:16px;animation:pop .4s both}
+@keyframes pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+.demo-bar{position:absolute;left:0;bottom:0;height:6px;background:var(--jaune);width:0}
+.demo-skip{position:absolute;right:20px;bottom:22px}
+.pf{display:grid;grid-template-columns:250px 1fr;min-height:calc(100vh - 40px)}
+.pf-side{background:var(--blanc);border-right:1px solid var(--filet);padding:16px 12px;display:flex;flex-direction:column;gap:4px}
+.pf-brand{display:flex;gap:10px;align-items:center;padding:4px 8px 16px}
+.sigle{width:40px;height:40px;border-radius:50%;background:var(--vert);color:var(--jaune);display:grid;place-items:center;font-weight:600;font-size:14px;flex:none}
+.pf-brand b{display:block;font-size:14.5px;line-height:1.2;font-weight:600}
+.pf-brand small{color:var(--muted);font-size:12.5px}
+.pf-nav{display:flex;align-items:center;gap:12px;min-height:46px;padding:0 14px;border-radius:999px;border:0;background:transparent;text-align:left;font-weight:500;color:var(--vert);width:100%}
+.pf-nav:hover{background:var(--ivoire)}
+.pf-nav.on{background:var(--vert);color:var(--ivoire)}
+.pf-nav .ic{width:10px;height:10px;border-radius:50%;flex:none;background:var(--filet)}
+.pf-nav.on .ic{background:var(--jaune)}
+.pf-nav .cnt{margin-left:auto;background:var(--jaune);color:var(--vert);border-radius:999px;font-size:12px;padding:0 8px;font-weight:600}
+.pf-side .sep{height:1px;background:var(--filet);margin:10px 6px}
+.pf-main{padding:24px 28px 60px;min-width:0}
+.pf-head{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.pf-head h1{font-size:30px}
+.pf-head .grow{flex:1}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.kpi{background:var(--blanc);border-radius:15px;padding:16px 18px}
+.kpi .v{font-size:36px;font-weight:700;line-height:1.1;margin:6px 0 2px}
+.kpi .l{font-weight:500;font-size:14.5px}
+.kpi .h{font-size:13px;color:var(--muted)}
+.kpi.hi{background:var(--vert);color:var(--ivoire)}
+.kpi.hi .v{color:var(--jaune)}
+.kpi.hi .h{color:#EFEEE8cc}
+.grid2{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px}
+.panel{background:var(--blanc);border-radius:15px;padding:18px 20px;margin-bottom:18px}
+.panel h2{font-size:17px;margin-bottom:10px;font-family:"Merriweather",serif}
+.task{border:1px solid var(--filet);border-radius:15px;padding:14px 16px;margin-top:10px;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;transition:opacity .35s,transform .35s}
+.task.gone{opacity:0;transform:translateX(30px)}
+.task .t{font-weight:600}
+.task .m{font-size:13.5px;color:var(--muted);grid-column:1/2}
+.task .ai{grid-column:1/-1;font-size:14px;background:var(--ivoire);border-radius:12px;padding:9px 12px}
+.task .ai b{font-weight:600}
+.task .acts{display:flex;gap:8px;grid-column:1/-1;flex-wrap:wrap}
+.deadline{display:flex;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--filet)}
+.deadline:first-of-type{border-top:0}
+.deadline .d{width:56px;height:56px;flex:none;display:grid;place-items:center;border-radius:50%;font-weight:600;font-size:13px;background:var(--ivoire)}
+.deadline .d.r{background:var(--rose)}.deadline .d.w{background:var(--jaune)}
+.deadline .x{flex:1;font-size:14.5px}
+.deadline .x b{font-weight:600}
+.deadline .x small{display:block;color:var(--muted)}
+.ask{display:flex;gap:8px}
+.ask input{flex:1;border:1px solid var(--filet);border-radius:999px;padding:0 18px;min-height:48px;font-size:16px;background:var(--ivoire)}
+.sugg{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.sugg button{border:1px solid var(--filet);background:var(--blanc);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:500;text-align:left}
+.answer{background:var(--ivoire);border-radius:15px;padding:14px 16px;margin-top:10px;font-size:14.5px}
+.answer b{font-weight:600}
+.answer ul{margin:6px 0;padding-left:20px}
+.answer .src{font-size:12.5px;color:var(--muted);margin-top:8px}
+.typing::after{content:"▍";animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+.log{font-size:14px}
+.log div{padding:6px 0;border-top:1px solid var(--filet);display:flex;gap:10px}
+.log div:first-child{border-top:0}
+.log time{color:var(--muted);width:46px;flex:none}
+.rdv{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--filet);font-size:14.5px;align-items:center}
+.rdv:first-of-type{border-top:0}
+.rdv time{font-weight:600;width:48px}
+.int-lvl{margin-bottom:24px}
+.int-lvl h2{font-size:19px;margin-bottom:4px;font-family:"Merriweather",serif}
+.int-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:10px}
+.int{background:var(--blanc);border-radius:15px;padding:14px 16px}
+.int .top{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.int .top b{flex:1;font-weight:600}
+.int .by{font-size:12.5px;color:var(--muted)}
+.int p{margin:6px 0 0;font-size:14px}
+.mob{display:grid;grid-template-columns:330px minmax(0,1fr);gap:30px;align-items:start}
+.phone{width:320px;border-radius:44px;background:var(--vert);padding:12px}
+.phone .scr{background:var(--ivoire);border-radius:34px;height:640px;overflow:hidden;display:flex;flex-direction:column}
+.phone .bar{background:var(--vert);color:var(--ivoire);padding:26px 18px 14px}
+.phone .bar small{opacity:.8}
+.phone .bar div{font-family:"Merriweather",serif}
+.phone .body{padding:12px;flex:1;overflow:auto}
+.phone .card{background:var(--blanc);border-radius:15px;padding:12px 13px;margin-bottom:10px;font-size:13.5px}
+.phone .card b{display:block;font-size:14px;font-weight:600}
+.phone .row{display:flex;gap:6px;margin-top:8px}
+.phone .row button{flex:1;border-radius:999px;border:1.5px solid var(--vert);background:transparent;min-height:40px;font-weight:500;font-size:13px}
+.phone .row button.pri{background:var(--vert);color:var(--ivoire)}
+.phone .tabs{display:flex;background:var(--blanc)}
+.phone .tabs span{flex:1;text-align:center;font-size:11px;padding:10px 0 16px;color:var(--muted);font-weight:500}
+.phone .tabs span.on{color:var(--vert);font-weight:600}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.feat .int b{display:flex;align-items:center;gap:10px}
+.feat .int b i{width:14px;height:14px;border-radius:50%;flex:none}
+.demo-spot{position:relative;z-index:71;outline:4px solid var(--jaune);outline-offset:4px;box-shadow:0 0 0 9999px rgba(26,49,10,.55)!important;border-radius:15px}
+.demo-tour{position:fixed;z-index:80;right:24px;bottom:24px;width:min(430px,92vw);background:var(--ivoire);border-radius:15px;padding:20px 22px;border:2px solid var(--vert)}
+.demo-tour .step{display:inline-block;font-size:13px;font-weight:600;background:var(--jaune);border-radius:999px;padding:2px 12px}
+.demo-tour h3{font-size:20px;margin:10px 0 6px;font-family:"Merriweather",serif}
+.demo-tour p{margin:0 0 14px;font-size:15px}
+.demo-tour .acts{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+
+.load-row{display:grid;grid-template-columns:1.2fr 1.5fr 1fr 150px;gap:14px;padding:11px 0;border-top:1px solid var(--filet);font-size:14px;align-items:center}
+.load-row b{font-weight:600}
+.load-hd{border-top:0;font-size:12.5px;color:var(--muted);font-weight:500}
+.load-bar{position:relative;height:28px;background:var(--ivoire);border-radius:999px;overflow:hidden}
+.load-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:999px}
+.load-bar em{position:relative;font-style:normal;font-size:12.5px;font-weight:600;line-height:28px;padding-left:12px}
+.load-keep{background:var(--vert);color:var(--ivoire);font-family:"Merriweather",serif;font-size:18px;line-height:1.5}
+.sec-flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sec-flow span{background:var(--ivoire);border-radius:999px;padding:10px 18px;font-weight:500}
+.sec-flow span.hi{background:var(--jaune)}
+.sec-flow i{font-style:normal;font-size:20px}
+.sec-never{margin:14px 0 0;background:var(--rose);border-radius:15px;padding:10px 14px;font-weight:500}
+.sec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.sec-h{display:flex;align-items:center;gap:10px;font-size:16px}
+.sec-h i{width:14px;height:14px;border-radius:50%;flex:none}
+.sec-grid ul{margin:8px 0 0;padding-left:18px;font-size:14px}
+.sec-grid li{margin:4px 0}
+@media (max-width:900px){.load-row{grid-template-columns:1fr 1fr}.load-hd{display:none}}
+@media (max-width:1100px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:1fr}.mob{grid-template-columns:1fr}}
+@media (max-width:760px){.pf{grid-template-columns:1fr}.pf-side{flex-direction:row;overflow:auto}.pf-brand,.pf-side .sep{display:none}.pf-nav{white-space:nowrap;width:auto}}
+
+.cta{white-space:nowrap}
+.btn.lime.cta{border-color:var(--vert)}
+.cta.side{margin:4px 0 8px;font-size:14.5px;padding:0 14px;white-space:normal;line-height:1.25}
+.cta-veil{position:fixed;inset:0;background:rgba(26,49,10,.6);z-index:95;display:grid;place-items:center;padding:20px}
+.cta-box{background:var(--ivoire);border-radius:15px;padding:24px 26px;width:min(520px,100%);max-height:92vh;overflow:auto}
+.cta-box h3{font-family:"Merriweather",serif;font-size:22px;margin:0 0 8px;line-height:1.3}
+.cta-box p{margin:0 0 14px;font-size:14.5px}
+.cta-box label{display:block;font-size:13.5px;font-weight:500;margin-bottom:10px}
+.cta-box input:not([type=checkbox]){display:block;width:100%;margin-top:4px;min-height:48px;border:1px solid var(--filet);border-radius:999px;padding:0 18px;font-size:16px;background:#fff}
+.cta-box .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px}
+.cta-box .chk input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--vert)}
+.cta-err{color:#8a1c3c;font-weight:500;min-height:1em}
+.cta-box .acts{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+</style>
+<style id="ds-neutre" media="not all">
+:root{--ink:#1c2430;--muted:#5d6876;--line:#e2e6eb;--bg:#f5f6f8;--card:#fff;--pri:#0e5a74;--pri2:#0a465b;--soft:#e4f0f4;--a:#b3261e;--asoft:#fbe9e7;--ok:#1f6f46;--oksoft:#e6f3ec;--warn:#8a5a00;--warnsoft:#fdf1dc;--d:#555f6d;--dsoft:#eceff3;--night:#0b1e27}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Source Sans 3",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button{font:inherit;cursor:pointer;color:inherit}
+input{font:inherit;color:inherit}
+h1,h2,h3{margin:0}
+.serif{font-family:"Source Serif 4",Georgia,serif}
+.muted{color:var(--muted)}
+.btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 16px;font-weight:600}
+.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+.btn.pri:hover{background:var(--pri2)}
+.btn.ghost{background:transparent;border-color:#ffffff66;color:#fff}
+.btn.big{font-size:21px;padding:16px 28px;border-radius:14px}
+.chip{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--dsoft);color:var(--d);white-space:nowrap}
+.chip.ok{background:var(--oksoft);color:var(--ok)}.chip.warn{background:var(--warnsoft);color:var(--warn)}.chip.a{background:var(--asoft);color:var(--a)}.chip.pri{background:var(--soft);color:var(--pri)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:13px 20px;border-radius:12px;max-width:min(660px,92vw);box-shadow:0 8px 28px #0004;z-index:90;font-size:15.5px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+
+/* Band */
+.demo-band{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--ink);color:#fff;padding:7px 16px;font-size:14px;position:sticky;top:0;z-index:60}
+.demo-band .grow{flex:1}
+.demo-band button{color:#fff;background:transparent;border:1px solid #ffffff55;border-radius:7px;padding:4px 11px;font-size:14px}
+.demo-band button.on{background:#fff;color:var(--ink)}
+.demo-band b{font-weight:700}
+
+/* Profilwahl */
+.demo-pick{min-height:calc(100vh - 38px);background:radial-gradient(1200px 600px at 80% -10%,#1b6f8c 0%,var(--night) 60%);color:#fff;padding:42px 4vw 60px}
+.demo-pick h1{font-size:clamp(34px,4.4vw,56px);line-height:1.05}
+.demo-pick .lead{font-size:20px;opacity:.85;max-width:760px;margin:12px 0 30px}
+.demo-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.demo-group{background:#ffffff10;border:1px solid #ffffff22;border-radius:18px;padding:16px}
+.demo-group h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin-bottom:10px;font-weight:700}
+.demo-prof{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#ffffff12;border:1px solid transparent;border-radius:12px;padding:11px 12px;margin-top:8px;color:#fff}
+.demo-prof .n{width:30px;height:30px;flex:none;border-radius:9px;background:#ffffff22;display:grid;place-items:center;font-weight:700;font-size:14px}
+.demo-prof .t{flex:1;font-weight:600;font-size:16.5px;line-height:1.2}
+.demo-prof .s{font-size:12px;opacity:.6;font-weight:600}
+.demo-prof.live{background:#fff;color:var(--ink);box-shadow:0 0 0 4px #ffffff33;animation:pulse 2.4s infinite}
+.demo-prof.live .n{background:var(--pri);color:#fff}
+.demo-prof.live .s{opacity:1;color:var(--ok)}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 3px #ffffff33}50%{box-shadow:0 0 0 9px #ffffff11}}
+.demo-pick .foot{margin-top:28px;opacity:.6;font-size:14px}
+
+/* Willkommen + Immersion */
+.demo-stage{min-height:calc(100vh - 38px);background:var(--night);color:#fff;display:grid;place-items:center;padding:40px 6vw;text-align:center;position:relative;overflow:hidden}
+.demo-stage .inner{max-width:900px}
+.demo-stage .kicker{font-size:15px;letter-spacing:.12em;text-transform:uppercase;opacity:.65;font-weight:700}
+.demo-stage h1{font-size:clamp(36px,5vw,64px);line-height:1.08;margin:16px 0 20px}
+.demo-stage p.big{font-size:clamp(19px,2vw,24px);opacity:.88;margin:0 auto 34px;max-width:760px}
+.demo-imm-line{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(28px,3.6vw,48px);line-height:1.2;min-height:3.6em;display:flex;align-items:center;justify-content:center;transition:opacity .5s,transform .5s}
+.demo-imm-line.out{opacity:0;transform:translateY(12px)}
+.demo-imm-meta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px;min-height:46px}
+.demo-imm-meta span{background:#ffffff14;border:1px solid #ffffff30;border-radius:99px;padding:8px 16px;font-weight:700;font-size:17px;animation:pop .4s both}
+@keyframes pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+.demo-bar{position:absolute;left:0;bottom:0;height:6px;background:#5fc3e4;width:0}
+.demo-skip{position:absolute;right:20px;bottom:22px}
+
+/* Plattform */
+.pf{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 38px)}
+.pf-side{background:#fff;border-right:1px solid var(--line);padding:16px 12px;display:flex;flex-direction:column;gap:4px}
+.pf-brand{display:flex;gap:10px;align-items:center;padding:4px 8px 16px}
+.sigle{width:38px;height:38px;border-radius:10px;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px}
+.pf-brand b{display:block;font-size:15px;line-height:1.15}
+.pf-brand small{color:var(--muted);font-size:12.5px}
+.pf-nav{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;border:0;background:transparent;text-align:left;font-weight:600;color:var(--ink);width:100%}
+.pf-nav:hover{background:var(--bg)}
+.pf-nav.on{background:var(--soft);color:var(--pri)}
+.pf-nav .ic{width:22px;text-align:center}
+.pf-nav .cnt{margin-left:auto;background:var(--pri);color:#fff;border-radius:99px;font-size:12px;padding:0 7px;font-weight:700}
+.pf-side .sep{height:1px;background:var(--line);margin:10px 6px}
+.pf-main{padding:22px 26px 60px;min-width:0}
+.pf-head{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.pf-head h1{font-size:30px}
+.pf-head .grow{flex:1}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi .v{font-size:34px;font-weight:800;line-height:1;margin:4px 0}
+.kpi .l{font-weight:600}
+.kpi .h{font-size:13.5px;color:var(--muted)}
+.kpi.hi{border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.kpi.hi .v{color:var(--pri)}
+.grid2{display:grid;grid-template-columns:1.45fr 1fr;gap:18px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:18px}
+.panel h2{font-size:18px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.panel h2 .grow{flex:1}
+.task{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:10px;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;transition:opacity .35s,transform .35s}
+.task.gone{opacity:0;transform:translateX(30px)}
+.task .t{font-weight:700}
+.task .m{font-size:14px;color:var(--muted);grid-column:1/2}
+.task .ai{grid-column:1/-1;font-size:14.5px;background:var(--bg);border-radius:8px;padding:8px 10px}
+.task .ai b{color:var(--pri)}
+.task .acts{display:flex;gap:8px;grid-column:1/-1;flex-wrap:wrap}
+.deadline{display:flex;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.deadline:first-of-type{border-top:0}
+.deadline .d{width:58px;flex:none;text-align:center;border-radius:9px;padding:4px 0;font-weight:800;font-size:13px;background:var(--dsoft)}
+.deadline .d.r{background:var(--asoft);color:var(--a)}.deadline .d.w{background:var(--warnsoft);color:var(--warn)}
+.deadline .x{flex:1}
+.deadline .x small{display:block;color:var(--muted)}
+.ask{display:flex;gap:8px}
+.ask input{flex:1;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.sugg{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.sugg button{border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:5px 12px;font-size:14px;font-weight:600}
+.answer{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:10px;font-size:15px}
+.answer ul{margin:6px 0;padding-left:20px}
+.answer .src{font-size:13px;color:var(--muted);margin-top:8px}
+.typing::after{content:"▍";animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+.log{font-size:14px}
+.log div{padding:6px 0;border-top:1px solid var(--line);display:flex;gap:10px}
+.log div:first-child{border-top:0}
+.log time{color:var(--muted);width:46px;flex:none}
+.rdv{display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.rdv:first-of-type{border-top:0}
+.rdv time{font-weight:700;width:48px}
+/* Integrationen */
+.int-lvl{margin-bottom:22px}
+.int-lvl h2{font-size:19px;margin-bottom:4px}
+.int-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:10px}
+.int{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.int .top{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.int .top b{flex:1}
+.int .by{font-size:13px;color:var(--muted)}
+.int p{margin:6px 0 0;font-size:14.5px}
+/* Mobil */
+.mob{display:grid;grid-template-columns:330px 1fr;gap:30px;align-items:start}
+.phone{width:320px;border-radius:40px;background:#111;padding:12px;box-shadow:0 20px 50px #0003}
+.phone .scr{background:var(--bg);border-radius:30px;height:640px;overflow:hidden;display:flex;flex-direction:column}
+.phone .bar{background:var(--pri);color:#fff;padding:26px 16px 12px}
+.phone .bar small{opacity:.8}
+.phone .body{padding:12px;flex:1;overflow:auto}
+.phone .card{background:#fff;border-radius:14px;padding:11px 12px;margin-bottom:10px;border:1px solid var(--line);font-size:14px}
+.phone .card b{display:block;font-size:14.5px}
+.phone .row{display:flex;gap:6px;margin-top:8px}
+.phone .row button{flex:1;border-radius:9px;border:1px solid var(--line);background:#fff;padding:7px;font-weight:700;font-size:13.5px}
+.phone .row button.pri{background:var(--pri);color:#fff;border-color:var(--pri)}
+.phone .tabs{display:flex;border-top:1px solid var(--line);background:#fff}
+.phone .tabs span{flex:1;text-align:center;font-size:11px;padding:8px 0 14px;color:var(--muted);font-weight:700}
+.phone .tabs span.on{color:var(--pri)}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.feat .int b{display:block}
+/* Führung */
+.demo-spot{position:relative;z-index:71;box-shadow:0 0 0 4px #5fc3e4,0 0 0 9999px #0b1e27aa !important;border-radius:14px}
+.demo-tour{position:fixed;z-index:80;right:24px;bottom:24px;width:min(420px,92vw);background:#fff;border-radius:16px;box-shadow:0 16px 48px #0005;padding:18px 20px}
+.demo-tour .step{font-size:13px;font-weight:700;color:var(--pri);letter-spacing:.06em;text-transform:uppercase}
+.demo-tour h3{font-size:21px;margin:6px 0}
+.demo-tour p{margin:0 0 14px}
+.demo-tour .acts{display:flex;gap:8px;justify-content:flex-end}
+.demo-veil{position:fixed;inset:0;z-index:70}
+@media (max-width:1100px){.kpis{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.mob{grid-template-columns:1fr}}
+@media (max-width:760px){.pf{grid-template-columns:1fr}.pf-side{flex-direction:row;overflow:auto}.pf-brand,.pf-side .sep{display:none}.pf-nav{white-space:nowrap;width:auto}}
+
+.demo-pick .shape,.demo-stage .dot{display:none}
+.btn{min-height:44px}
+.btn.lime{background:#fff;border-color:#fff;color:var(--ink)}
+.btn.ghost{background:transparent;border-color:#ffffff66;color:#fff}
+.chip.acc{background:var(--oksoft);color:var(--ok)}
+.pf-nav .ic{width:8px;height:8px;border-radius:50%;background:var(--line);flex:none}
+.pf-nav.on .ic{background:var(--pri)}
+.kpi.hi{background:#fff}
+.demo-stage .kicker{text-transform:none;letter-spacing:0}
+.demo-group h2{text-transform:none;letter-spacing:0;font-size:15px}
+.demo-tour .step{text-transform:none;letter-spacing:0}
+.demo-spot{outline:4px solid #5fc3e4;outline-offset:2px;box-shadow:0 0 0 9999px #0b1e27aa!important}
+.load-row{display:grid;grid-template-columns:1.2fr 1.5fr 1fr 150px;gap:14px;padding:10px 0;border-top:1px solid var(--line);font-size:14.5px;align-items:center}
+.load-hd{border-top:0;font-size:13px;color:var(--muted);font-weight:600}
+.load-bar{position:relative;height:26px;background:var(--dsoft);border-radius:6px;overflow:hidden}
+.load-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--pri)!important;opacity:.25}
+.load-bar em{position:relative;font-style:normal;font-size:13px;font-weight:700;line-height:26px;padding-left:10px}
+.load-keep{background:var(--soft);color:var(--pri2);font-weight:600;font-size:17px}
+.sec-flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sec-flow span{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-weight:600}
+.sec-flow span.hi{background:var(--soft);border-color:var(--pri);color:var(--pri)}
+.sec-flow i{font-style:normal;font-size:20px;color:var(--muted)}
+.sec-never{margin:14px 0 0;background:var(--asoft);color:var(--a);border-radius:8px;padding:10px 14px;font-weight:600}
+.sec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.sec-h{display:flex;align-items:center;gap:10px;font-size:16px}
+.sec-h i,.feat .int b i{width:10px;height:10px;border-radius:50%;flex:none;background:var(--pri)!important}
+.feat .int b{display:flex;align-items:center;gap:8px}
+.sec-grid ul{margin:8px 0 0;padding-left:18px;font-size:14.5px}
+.phone .row button{min-height:36px}
+@media (max-width:900px){.load-row{grid-template-columns:1fr 1fr}.load-hd{display:none}}
+
+.cta{white-space:nowrap}
+.cta.side{margin:4px 0 8px;font-size:14px;white-space:normal;line-height:1.25}
+.cta-veil{position:fixed;inset:0;background:#0b1e27aa;z-index:95;display:grid;place-items:center;padding:20px}
+.cta-box{background:#fff;border-radius:14px;padding:22px 24px;width:min(520px,100%);max-height:92vh;overflow:auto}
+.cta-box h3{font-size:21px;margin:0 0 8px}
+.cta-box p{margin:0 0 14px}
+.cta-box label{display:block;font-size:14px;font-weight:600;margin-bottom:10px}
+.cta-box input:not([type=checkbox]){display:block;width:100%;margin-top:4px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px}
+.cta-box .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px}
+.cta-box .chk input{width:20px;height:20px;flex:none}
+.cta-err{color:var(--a);font-weight:600;min-height:1em}
+.cta-box .acts{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.btn.lime.cta{background:var(--pri);border-color:var(--pri);color:#fff}
+</style>
+<style id="ui-common">
+/* UI v2 (17.12) : lisible à 1 m, zones tactiles de 44 px minimum, tablette en colonne. Commun aux 2 designs. */
+html,body{font-size:16.5px}
+.demo-band{flex-wrap:nowrap;min-height:56px;padding:6px 16px;gap:8px}
+.pf{grid-template-columns:264px minmax(0,1fr)}
+.demo-band .logo{height:32px;width:auto;display:block;flex:none;margin-right:6px}
+.demo-band .band-t{font-size:13.5px;line-height:1.3;opacity:.9}
+.demo-band .grow{flex:1 0 8px}
+.demo-band button{min-height:44px;min-width:48px;padding:0 16px;font-size:15px;flex:none}
+body.kiosk #b-ds{display:none}
+.pf-nav{min-height:48px}
+.sugg button{min-height:44px;font-size:15px;padding:6px 16px}
+.chip{font-size:13.5px}
+.kpi .l{font-size:16px}
+.kpi .h{font-size:14.5px}
+.task .m{font-size:14.5px}
+.task .ai{font-size:15.5px}
+.deadline .x,.rdv,.log{font-size:15px}
+.answer{font-size:15.5px}
+.answer .src{font-size:13.5px}
+.pf-brand small{font-size:13.5px}
+.demo-prof .s{font-size:13.5px;opacity:.85}
+.int p,.sec-grid ul,.load-row{font-size:15px}
+.int .by{font-size:13.5px}
+.phone .row button{min-height:44px}
+/* Retour tactile, focus clavier, mouvement réduit (passe ui-ux-pro-max) */
+button{touch-action:manipulation;transition:transform .12s ease-out,background-color .15s,color .15s}
+button:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--frais,var(--pri));outline-offset:2px}
+.demo-pick :focus-visible,.demo-stage :focus-visible,.demo-band :focus-visible{outline-color:var(--jaune,#fff)}
+.sugg{gap:8px}
+.cta-box [aria-invalid=true]{border-color:#8a1c3c!important;outline:2px solid #8a1c3c;outline-offset:1px}
+.idle-warn{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:99;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center;background:var(--ivoire,#fff);color:var(--vert,var(--ink));border:2px solid var(--vert,var(--ink));border-radius:15px;padding:14px 18px;font-weight:500;font-size:17px;max-width:min(640px,92vw)}
+.idle-warn[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}button:active{transform:none}}
+.deadline .d{font-size:14px}
+.deadline .x small{font-size:14px}
+.panel .src.muted{font-size:14px!important}
+.pf-nav .cnt{font-size:13.5px}
+.cta-veil{place-items:start center;padding-top:6vh}
+.cta-box{max-height:88vh;max-height:88dvh}
+.demo-skip{bottom:max(22px,env(safe-area-inset-bottom))}
+@media (max-width:1024px){
+ .demo-band{flex-wrap:wrap;row-gap:2px}
+ .demo-band .band-t{order:9;flex-basis:100%;font-size:13px;padding:0 0 4px}
+ .pf{grid-template-columns:1fr}
+ .pf-side{flex-direction:row;flex-wrap:wrap;align-items:center;padding:8px 12px;border-right:0;border-bottom:1px solid var(--filet,var(--line));gap:6px;scrollbar-width:none}
+ .pf-side::-webkit-scrollbar{display:none}
+ .pf-brand,.pf-side .sep,.pf-side .cta.side{display:none}
+ .pf-nav{width:auto;white-space:nowrap;flex:none;padding:0 16px}
+ .pf-main{padding:20px 20px 90px}
+ .pf-head{flex-wrap:nowrap;align-items:center}
+ .pf-head .cta{white-space:normal;max-width:300px;text-align:center;line-height:1.2}
+ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid2{grid-template-columns:1fr}
+ .mob{grid-template-columns:1fr}
+ .demo-tour{left:12px;right:12px;bottom:12px;width:auto;max-width:640px;margin:0 auto}
+}
+@media (max-width:1024px){.demo-pick .s1{width:200px;height:200px;right:-80px;top:-90px}.demo-pick .s2{display:none}.demo-pick h1,.demo-pick .lead{padding-right:110px}}
+body.kiosk .demo-groups{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+body.kiosk .demo-prof{padding:18px 18px;margin-top:12px}
+body.kiosk .demo-prof .t{font-size:20px}
+body.kiosk .demo-prof .n{width:42px;height:42px;font-size:16px}
+</style>
+</head>
+<body>
+<div class="demo-band">
+  <img class="logo" alt="bits &amp; bots" src="data:image/png;base64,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"><span data-t="band" class="band-t"></span>
+  <span class="grow"></span>
+  <button id="b-tour" data-t="tourBtn" hidden></button>
+  <button id="b-ds"></button><button id="b-fr">FR</button><button id="b-de">DE</button>
+  <button id="b-reset" data-t="reset"></button>
+</div>
+<div id="app"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="idle-warn" id="idle-warn" role="alertdialog" aria-live="assertive" hidden><span id="idle-txt"></span><button class="btn pri" id="idle-stay"></button></div>
+
+<script>
+/* ---------- Texte (FR führt, DE übersetzt) ---------- */
+const T={
+fr:{
+band:"Démo Numerity · commune fictive inspirée de La Calamine · personnes et dossiers inventés",
+reset:"Recommencer",tourBtn:"Visite guidée",
+pickTitle:"Qui êtes-vous ?",
+pickLead:"Chaque fonction mérite son propre espace de travail. Choisissez votre profil : nous vous montrons le vôtre.",
+live:"Démo disponible",soon:"Bientôt",
+pickFoot:"Démo sans connexion : aucune donnée réelle, aucune action ne quitte cet écran.",
+soonToast:"Ce profil arrive bientôt. Aujourd'hui, essayez « Population & État civil ».",
+wKicker:"Population & État civil",
+wTitle:"Vous êtes la première personne que les citoyens voient quand leur vie change.",
+wText:"Une naissance, un mariage, un déménagement, un décès : tout passe par votre guichet. Vous connaissez les règles, les délais, les exceptions. Nous avons construit un espace qui vous fait gagner du temps sur tout le reste.",
+wGo:"Voir ma journée",
+skip:"Passer",
+imm:[
+ ["8 h 30. La file d'attente commence déjà devant le guichet.",["18 rendez-vous","9 demandes en ligne"]],
+ ["Le téléphone sonne : « Ma carte d'identité est-elle arrivée ? » Pour la 4e fois ce matin.",["14 cartes eID à retirer"]],
+ ["Mme Haas veut se marier en juin. Il lui manque un document. Elle ne le sait pas encore.",["Dossier incomplet"]],
+ ["37 e-mails. Un notaire, une ambassade, une autre commune, deux généalogistes.",["37 e-mails","3 nouvelles circulaires"]],
+ ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]
+],
+pfSub:"Commune de La Calamine (fictive)",
+nav:{dash:"Vue d'ensemble",tasks:"À traiter",ask:"Assistant",dl:"Échéances",int:"Intégrations",mob:"Application mobile",load:"Charge de travail",sec:"Sécurité des données",prof:"Changer de profil"},
+hello:"Bonjour !",today:"Guichet Population & État civil",
+kpi:[["Prêtes à valider","demandes en ligne vérifiées"],["Rendez-vous","dont 6 dossiers déjà complets"],["Cartes eID à retirer","5 bientôt renvoyées"],["E-mails triés","sur 37, réponses en brouillon"]],
+tasksTitle:"À traiter, préparé pour vous",prepared:"Préparé",
+validate:"Valider et envoyer",open:"Ouvrir le dossier",edit:"Modifier",
+dlTitle:"Échéances",rdvTitle:"Rendez-vous de la matinée",
+askTitle:"Assistant de procédure",askPh:"Posez votre question, comme à un·e collègue…",askBtn:"Demander",
+askNote:"Réponses de démonstration. En service, l'assistant cite uniquement les sources de votre base de connaissances.",
+logTitle:"Journal : rien ne part sans vous",
+intTitle:"Intégrations",intLead:"Nous ne remplaçons pas vos logiciels. Nous nous branchons dessus, au niveau que chaque système permet.",
+mobTitle:"Application mobile",mobLead:"Ce que vous faites depuis votre téléphone, sans jamais y stocker de données du Registre national.",
+tour:[
+ ["Votre matinée, déjà triée","Ici, tout ce qui est prêt. Les 9 demandes en ligne ont été vérifiées pendant la nuit."],
+ ["1 clic au lieu de 10","Cette composition de ménage est contrôlée et prête. Appuyez sur « Valider et envoyer »."],
+ ["Une question ? Réponse en 3 secondes","Touchez une question : l'assistant répond avec la source, comme un·e collègue expérimenté·e."],
+ ["Plus de cartes renvoyées","Les échéances sont surveillées. Les rappels aux citoyens sont rédigés, il ne reste qu'à valider."],
+ ["Rien ne part sans vous","Chaque envoi passe par votre validation et reste au journal. Et nous nous branchons sur vos logiciels actuels."]
+],
+next:"Suivant",free:"Explorer librement",done:"Terminer",
+validated:"Envoyé au citoyen via l'e-guichet (en démo : rien n'est envoyé). Inscrit au journal.",
+opened:"En service, le dossier s'ouvre ici avec les pièces et l'historique.",
+edited:"En service, le brouillon s'ouvre pour modification avant validation.",
+idle:"Retour à l'accueil après 90 secondes sans activité.",
+lvl:[["Connecté","Lecture et écriture via API standard."],["Via l'éditeur","Couplage par l'interface ou l'export que l'éditeur ouvre. À convenir avec lui."],["Guidé","Système sans accès pour nous, souvent fédéral ou tiers. Nous préparons, rappelons et expliquons ; l'agent encode."]],
+st:{c:"Connecté",e:"Via l'éditeur",g:"Guidé"}
+},
+de:{
+band:"Numerity-Demo · fiktive Gemeinde nach dem Vorbild von Kelmis · Personen und Vorgänge erfunden",
+reset:"Neu starten",tourBtn:"Führung",
+pickTitle:"Wer sind Sie?",
+pickLead:"Jede Funktion verdient ihre eigene Arbeitsumgebung. Wählen Sie Ihr Profil, wir zeigen Ihnen Ihre.",
+live:"Demo verfügbar",soon:"Demnächst",
+pickFoot:"Demo ohne Anbindung: keine echten Daten, keine Aktion verlässt diesen Bildschirm.",
+soonToast:"Dieses Profil folgt bald. Probieren Sie heute „Bevölkerung & Standesamt“.",
+wKicker:"Bevölkerung & Standesamt",
+wTitle:"Sie sind die erste Person, die Bürger sehen, wenn sich ihr Leben verändert.",
+wText:"Eine Geburt, eine Hochzeit, ein Umzug, ein Todesfall: Alles geht über Ihren Schalter. Sie kennen die Regeln, die Fristen, die Ausnahmen. Wir haben eine Umgebung gebaut, die Ihnen bei allem anderen Zeit spart.",
+wGo:"Meinen Tag ansehen",
+skip:"Überspringen",
+imm:[
+ ["8:30 Uhr. Vor dem Schalter bildet sich schon die Schlange.",["18 Termine","9 Online-Anträge"]],
+ ["Das Telefon klingelt: „Ist mein Personalausweis da?“ Zum 4. Mal heute Morgen.",["14 eID-Karten abzuholen"]],
+ ["Frau Haas will im Juni heiraten. Ihr fehlt ein Dokument. Sie weiß es noch nicht.",["Akte unvollständig"]],
+ ["37 E-Mails. Ein Notar, eine Botschaft, eine andere Gemeinde, zwei Ahnenforscher.",["37 E-Mails","3 neue Rundschreiben"]],
+ ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]
+],
+pfSub:"Gemeinde Kelmis (fiktiv)",
+nav:{dash:"Übersicht",tasks:"Zu erledigen",ask:"Assistent",dl:"Fristen",int:"Integrationen",mob:"Handy-App",load:"Arbeitslast",sec:"Datensicherheit",prof:"Profil wechseln"},
+hello:"Guten Morgen!",today:"Schalter Bevölkerung & Standesamt",
+kpi:[["Bereit zur Freigabe","geprüfte Online-Anträge"],["Termine","davon 6 Akten schon vollständig"],["eID-Karten abzuholen","5 bald zurückgeschickt"],["E-Mails sortiert","von 37, Antworten im Entwurf"]],
+tasksTitle:"Zu erledigen, für Sie vorbereitet",prepared:"Vorbereitet",
+validate:"Freigeben und senden",open:"Akte öffnen",edit:"Bearbeiten",
+dlTitle:"Fristen",rdvTitle:"Termine am Vormittag",
+askTitle:"Verfahrensassistent",askPh:"Stellen Sie Ihre Frage wie einer Kollegin…",askBtn:"Fragen",
+askNote:"Demo-Antworten. Im Betrieb zitiert der Assistent nur Quellen aus Ihrer Wissensbasis.",
+logTitle:"Protokoll: nichts geht ohne Sie raus",
+intTitle:"Integrationen",intLead:"Wir ersetzen Ihre Software nicht. Wir docken an, so weit jedes System es zulässt.",
+mobTitle:"Handy-App",mobLead:"Was Sie vom Handy aus erledigen, ohne dort je Daten aus dem Nationalregister zu speichern.",
+tour:[
+ ["Ihr Vormittag, schon sortiert","Hier steht alles, was bereit ist. Die 9 Online-Anträge wurden über Nacht geprüft."],
+ ["1 Klick statt 10","Diese Haushaltszusammensetzung ist geprüft und fertig. Tippen Sie auf „Freigeben und senden“."],
+ ["Eine Frage? Antwort in 3 Sekunden","Tippen Sie eine Frage an: Der Assistent antwortet mit Quelle, wie eine erfahrene Kollegin."],
+ ["Keine zurückgeschickten Karten mehr","Die Fristen werden überwacht. Die Erinnerungen an die Bürger sind geschrieben, Sie geben nur frei."],
+ ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Freigabe und bleibt im Protokoll. Und wir docken an Ihre bestehende Software an."]
+],
+next:"Weiter",free:"Frei klicken",done:"Fertig",
+validated:"Über den E-Schalter an den Bürger geschickt (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+opened:"Im Betrieb öffnet sich hier die Akte mit Belegen und Verlauf.",
+edited:"Im Betrieb öffnet sich der Entwurf zur Bearbeitung vor der Freigabe.",
+idle:"Nach 90 Sekunden ohne Aktivität zurück zum Start.",
+lvl:[["Angebunden","Lesen und Schreiben über Standard-API."],["Über den Hersteller","Kopplung über die Schnittstelle oder den Export, den der Hersteller öffnet. Mit ihm abzustimmen."],["Geführt","System ohne Zugang für uns, oft föderal oder von Dritten. Wir bereiten vor, erinnern und erklären, die Mitarbeiterin erfasst."]],
+st:{c:"Angebunden",e:"Über den Hersteller",g:"Geführt"}
+}};
+
+/* ---------- Profile (Nummern wie in Boris' Liste) ---------- */
+const GROUPS=[
+ {fr:"Services",de:"Fachdienst",p:[[1,"Population & État civil","Bevölkerung & Standesamt",true],[2,"Accueil citoyen","Bürgerempfang"],[3,"Communication","Kommunikation"],[4,"Urbanisme","Urbanismus"],[5,"Secrétariat","Sekretariat"]]},
+ {fr:"Direction",de:"Verwaltungsspitze",p:[[6,"Directeur·rice général·e","Generaldirektor·in"],[7,"Directeur·rice financier·ère","Finanzdirektor·in"],[8,"Direction du CPAS","Leitung ÖSHZ"]]},
+ {fr:"Politique",de:"Politik",p:[[9,"Bourgmestre","Bürgermeister·in"],[10,"Échevin·e","Schöffe·in"],[11,"Mandataire provincial·e","Provinzmandatar·in"]]},
+ {fr:"IT & protection des données",de:"IT & Datenschutz",p:[[12,"Responsable IT (commune ou intercommunale)","IT-Verantwortliche (Gemeinde oder Interkommunale)"],[13,"DPO","Datenschutzbeauftragte·r (DSB)"],[14,"Conseiller·ère en sécurité","Sicherheitsberater·in"]]},
+ {fr:"Para-locaux",de:"Paralokale Einrichtungen",p:[[15,"CPAS","ÖSHZ"],[16,"Agence de développement local (ADL)","Lokale Entwicklungsagentur (ADL)"],[17,"Office du tourisme","Tourismusbüro"],[18,"Régies","Regiebetriebe"],[19,"Intercommunales","Interkommunalen"],[20,"Zones de police","Polizeizonen"]]}
+];
+
+/* ---------- Inhalte Profil 1 ---------- */
+let TASKS0=[
+ {id:"t1",chip:["ok","e-guichet"],t:{fr:"Composition de ménage · M. Lejeune",de:"Haushaltszusammensetzung · Herr Lejeune"},
+  m:{fr:"Demande en ligne reçue cette nuit à 23 h 12",de:"Online-Antrag, heute Nacht um 23:12 eingegangen"},
+  ai:{fr:"<b>Vérifié :</b> identité via itsme, domicile à jour, ménage de 3 personnes, gratuit (usage CPAS). Document généré, prêt à signer.",de:"<b>Geprüft:</b> Identität über itsme, Wohnsitz aktuell, Haushalt mit 3 Personen, gebührenfrei (Verwendung ÖSHZ). Dokument erstellt, bereit zur Unterschrift."},main:true},
+ {id:"t2",chip:["warn",{fr:"mariage",de:"Ehe"}],t:{fr:"Déclaration de mariage · Haas / Brandt",de:"Eheerklärung · Haas / Brandt"},
+  m:{fr:"Rendez-vous jeudi 10 h · mariage souhaité le 19 juin",de:"Termin Donnerstag 10 Uhr · Trauung gewünscht am 19. Juni"},
+  ai:{fr:"<b>Manque 1 pièce :</b> M. Brandt est né à Aix-la-Chapelle, son acte n'est pas dans la BAEC. Il faut un extrait plurilingue de l'acte de naissance. Mail au couple rédigé en DE et FR.",de:"<b>1 Dokument fehlt:</b> Herr Brandt ist in Aachen geboren, seine Urkunde ist nicht in der BAEC. Benötigt wird ein mehrsprachiger Auszug aus dem Geburtsregister. Mail an das Paar auf DE und FR verfasst."}},
+ {id:"t3",chip:["pri",{fr:"e-mail",de:"E-Mail"}],t:{fr:"Étude Me Dumont · copie d'acte de décès",de:"Notariat Dumont · Kopie einer Sterbeurkunde"},
+  m:{fr:"Reçu hier 16 h 40 · succession Renard",de:"Gestern 16:40 eingegangen · Nachlass Renard"},
+  ai:{fr:"<b>Classé :</b> notaire habilité, acte disponible dans la BAEC. Réponse type rédigée avec le lien de délivrance.",de:"<b>Zugeordnet:</b> Notar berechtigt, Urkunde in der BAEC verfügbar. Standardantwort mit Ausstellungslink verfasst."}},
+ {id:"t4",chip:["a",{fr:"délai",de:"Frist"}],t:{fr:"Changement d'adresse · Mme Kaya",de:"Adressänderung · Frau Kaya"},
+  m:{fr:"Enquête de résidence demandée il y a 12 jours",de:"Wohnsitzkontrolle vor 12 Tagen angefragt"},
+  ai:{fr:"<b>Sans retour de la police.</b> Rappel à l'agent de quartier rédigé.",de:"<b>Keine Rückmeldung der Polizei.</b> Erinnerung an den Bezirksbeamten verfasst."}},
+ {id:"t5",chip:["pri",{fr:"étranger UE",de:"EU-Bürger"}],t:{fr:"Inscription · M. Nowak (Pologne)",de:"Anmeldung · Herr Nowak (Polen)"},
+  m:{fr:"Rendez-vous demain 9 h 15",de:"Termin morgen 9:15 Uhr"},
+  ai:{fr:"<b>Check-list envoyée</b> en polonais et en anglais hier. Il a déjà téléversé contrat de travail et passeport.",de:"<b>Checkliste gestern</b> auf Polnisch und Englisch geschickt. Arbeitsvertrag und Pass sind schon hochgeladen."}}
+];
+let DEADL=[
+ {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"5 cartes eID non retirées",de:"5 nicht abgeholte eID-Karten"},s:{fr:"Renvoi imminent · SMS de rappel prêts",de:"Rücksendung droht · Erinnerungs-SMS bereit"}},
+ {c:"w",d:{fr:"J-9",de:"T-9"},t:{fr:"Titre de séjour de M. Ferreira expire",de:"Aufenthaltstitel von Herrn Ferreira läuft ab"},s:{fr:"Convocation rédigée",de:"Vorladung verfasst"}},
+ {c:"w",d:{fr:"J-14",de:"T-14"},t:{fr:"Mariage Haas / Brandt : dossier à compléter",de:"Ehe Haas / Brandt: Akte vervollständigen"},s:{fr:"1 pièce manquante",de:"1 Dokument fehlt"}},
+ {c:"",d:{fr:"J-21",de:"T-21"},t:{fr:"Révision des listes électorales",de:"Überarbeitung der Wählerlisten"},s:{fr:"Liste des mutations préparée",de:"Liste der Änderungen vorbereitet"}}
+];
+let RDV=[["8:45",{fr:"Kids-ID · famille Meyer",de:"Kids-ID · Familie Meyer"},"ok"],["9:00",{fr:"Passeport · Mme Dubois",de:"Reisepass · Frau Dubois"},"ok"],["9:30",{fr:"Permis de conduire · M. Thiry",de:"Führerschein · Herr Thiry"},"warn"],["10:00",{fr:"Reconnaissance prénatale",de:"Vorgeburtliche Anerkennung"},"ok"],["10:30",{fr:"Cohabitation légale",de:"Gesetzliches Zusammenwohnen"},"ok"]];
+let QA=[
+ {q:{fr:"Mariage avec un Allemand né en Allemagne : quels documents ?",de:"Heirat mit einem in Deutschland geborenen Deutschen: welche Unterlagen?"},
+  a:{fr:"<p>Pour la déclaration de mariage, en plus de ce que la commune trouve elle-même dans la BAEC et le Registre national :</p><ul><li>un <b>extrait plurilingue</b> de l'acte de naissance allemand (modèle CIEC, en principe sans légalisation entre États parties) ;</li><li>une preuve d'identité et de nationalité (carte d'identité allemande) ;</li><li>si nécessaire, la preuve de la dissolution d'un mariage antérieur.</li></ul><p>Le mariage peut être célébré au plus tôt 14 jours après la déclaration, et dans les 6 mois.</p>",
+     de:"<p>Für die Eheerklärung, zusätzlich zu dem, was die Gemeinde selbst in der BAEC und im Nationalregister findet:</p><ul><li>ein <b>mehrsprachiger Auszug</b> aus dem deutschen Geburtsregister (CIEC-Muster, zwischen Vertragsstaaten grundsätzlich ohne Legalisation);</li><li>ein Identitäts- und Staatsangehörigkeitsnachweis (deutscher Personalausweis);</li><li>falls nötig, der Nachweis über die Auflösung einer früheren Ehe.</li></ul><p>Die Trauung ist frühestens 14 Tage nach der Erklärung möglich, und innerhalb von 6 Monaten.</p>"},
+  s:{fr:"Sources : Code civil, art. 164/1 à 165 · Convention CIEC n° 16 · procédure interne « Mariage »",de:"Quellen: Zivilgesetzbuch, Art. 164/1 bis 165 · CIEC-Übereinkommen Nr. 16 · interne Prozedur „Ehe“"}},
+ {q:{fr:"Carte eID pas retirée : que se passe-t-il ?",de:"eID-Karte nicht abgeholt: was passiert?"},
+  a:{fr:"<p>La carte non retirée dans le délai prévu par les instructions générales est renvoyée pour destruction, et le citoyen doit refaire une demande et payer à nouveau.</p><p>Dans votre espace, les rappels partent automatiquement à J-10 et J-3, après votre validation.</p>",
+     de:"<p>Eine Karte, die nicht innerhalb der in den Allgemeinen Anweisungen vorgesehenen Frist abgeholt wird, geht zur Vernichtung zurück. Der Bürger muss neu beantragen und erneut zahlen.</p><p>In Ihrer Umgebung gehen die Erinnerungen bei T-10 und T-3 raus, nach Ihrer Freigabe.</p>"},
+  s:{fr:"Source : Instructions générales eID (SPF Intérieur, version du 5 juillet 2023)",de:"Quelle: Allgemeine Anweisungen eID (FÖD Inneres, Fassung vom 5. Juli 2023)"}},
+ {q:{fr:"Un notaire peut-il recevoir une copie d'acte de décès ?",de:"Darf ein Notar eine Kopie der Sterbeurkunde erhalten?"},
+  a:{fr:"<p>Oui. Les notaires font partie des personnes autorisées à obtenir copie et extrait des actes de l'état civil dans le cadre de leur mission. La délivrance se fait depuis la BAEC.</p>",
+     de:"<p>Ja. Notare gehören zu den Personen, die im Rahmen ihres Auftrags Abschriften und Auszüge von Personenstandsurkunden erhalten dürfen. Die Ausstellung erfolgt aus der BAEC.</p>"},
+  s:{fr:"Source : Code civil, livre 1er, titre 2 (actes de l'état civil) · procédure interne « Délivrance »",de:"Quelle: Zivilgesetzbuch, Buch 1, Titel 2 (Personenstandsurkunden) · interne Prozedur „Ausstellung“"}}
+];
+let INTS=[
+ {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Tri des e-mails du service, brouillons de réponse, agenda des rendez-vous.",de:"Sortierung der Dienst-E-Mails, Antwortentwürfe, Terminkalender."}},
+ {l:"c",n:"iA.Téléservices",by:"IMIO",d:{fr:"Demandes en ligne des citoyens : lecture, vérification, réponse.",de:"Online-Anträge der Bürger: lesen, prüfen, beantworten."}},
+ {l:"c",n:"iA.Docs",by:"IMIO",d:{fr:"Courrier entrant et sortant, classement et suivi.",de:"Ein- und ausgehende Post, Ablage und Nachverfolgung."}},
+ {l:"c",n:{fr:"Prise de rendez-vous en ligne",de:"Online-Terminbuchung"},by:{fr:"selon la commune",de:"je nach Gemeinde"},d:{fr:"Check-list personnalisée envoyée avant chaque rendez-vous.",de:"Persönliche Checkliste vor jedem Termin."}},
+ {l:"c",n:{fr:"SMS et e-mail citoyens",de:"SMS und E-Mail an Bürger"},by:{fr:"passerelle UE",de:"EU-Gateway"},d:{fr:"« Votre carte est prête », rappels, convocations. Après validation.",de:"„Ihre Karte ist da“, Erinnerungen, Vorladungen. Nach Freigabe."}},
+ {l:"e",n:"Saphir (population, état civil, étrangers, cimetières)",by:"Civadis",d:{fr:"Logiciel métier principal. Lecture des listes et statuts via l'interface ou l'export ouvert par Civadis.",de:"Zentrale Fachsoftware. Listen und Status über die Schnittstelle oder den Export, den Civadis öffnet."}},
+ {l:"e",n:"e-Guichet · eGuichet mobile",by:"Civadis",d:{fr:"Demandes de certificats en ligne : récupération et préparation.",de:"Online-Bescheinigungsanträge: abrufen und vorbereiten."}},
+ {l:"e",n:{fr:"Gestion des cimetières",de:"Friedhofsverwaltung"},by:{fr:"module métier ou SIG",de:"Fachmodul oder GIS"},d:{fr:"Concessions arrivant à échéance, courriers aux familles.",de:"Auslaufende Konzessionen, Schreiben an Angehörige."}},
+ {l:"g",n:{fr:"Registre national",de:"Nationalregister"},by:{fr:"SPF Intérieur",de:"FÖD Inneres"},d:{fr:"Aucun accès direct de notre part. Les données passent par votre logiciel métier habilité.",de:"Kein direkter Zugriff durch uns. Die Daten laufen über Ihre berechtigte Fachsoftware."}},
+ {l:"g",n:"BAEC",by:{fr:"SPF Justice",de:"FÖD Justiz"},d:{fr:"Les actes restent dans la BAEC. Nous préparons les dossiers et vérifions la complétude.",de:"Die Urkunden bleiben in der BAEC. Wir bereiten Akten vor und prüfen auf Vollständigkeit."}},
+ {l:"g",n:"Belpic (eID, Kids-ID)",by:{fr:"SPF Intérieur",de:"FÖD Inneres"},d:{fr:"Suivi des cartes à retirer et rappels aux citoyens.",de:"Überwachung abzuholender Karten und Erinnerungen an Bürger."}},
+ {l:"g",n:{fr:"Permis de conduire (Mercurius)",de:"Führerschein (Mercurius)"},by:{fr:"SPF Mobilité",de:"FÖD Mobilität"},d:{fr:"Check-lists et réponses aux questions des citoyens.",de:"Checklisten und Antworten auf Bürgerfragen."}},
+ {l:"g",n:{fr:"Passeports",de:"Reisepässe"},by:{fr:"SPF Affaires étrangères",de:"FÖD Auswärtige Angelegenheiten"},d:{fr:"Rappels de retrait et réponses sur les délais.",de:"Abholerinnerungen und Antworten zu Fristen."}},
+ {l:"g",n:{fr:"Casier judiciaire central",de:"Zentrales Strafregister"},by:{fr:"SPF Justice",de:"FÖD Justiz"},d:{fr:"Orientation des demandes d'extrait et réponses types.",de:"Weiterleitung von Auszugsanträgen und Standardantworten."}},
+ {l:"g",n:{fr:"Office des étrangers",de:"Ausländeramt"},by:{fr:"SPF Intérieur",de:"FÖD Inneres"},d:{fr:"Tri des instructions reçues, échéances des titres de séjour.",de:"Sortierung eingehender Anweisungen, Fristen der Aufenthaltstitel."}}
+];
+let MOB=[
+ {i:"var(--frais)",t:{fr:"Valider en déplacement",de:"Unterwegs freigeben"},d:{fr:"Brouillons et envois en attente : valider, corriger ou refuser d'un geste.",de:"Entwürfe und wartende Sendungen mit einer Geste freigeben, korrigieren oder ablehnen."}},
+ {i:"var(--jaune)",t:{fr:"Assistant de procédure",de:"Verfahrensassistent"},d:{fr:"La même base de connaissances, à l'oral ou à l'écrit, avec la source.",de:"Dieselbe Wissensbasis, gesprochen oder geschrieben, mit Quelle."}},
+ {i:"var(--rose)",t:{fr:"Agenda des célébrations",de:"Kalender der Trauungen"},d:{fr:"Mariages et noces d'or du jour, check-list de la cérémonie, langue du couple.",de:"Trauungen und Goldhochzeiten des Tages, Ablauf-Checkliste, Sprache des Paares."}},
+ {i:"var(--jaune)",t:{fr:"Échéances du jour",de:"Fristen des Tages"},d:{fr:"Notification le matin : ce qui expire, ce qui attend une réponse.",de:"Morgens eine Mitteilung: was abläuft, was auf Antwort wartet."}},
+ {i:"var(--frais)",t:{fr:"Scan de pièces",de:"Belege scannen"},d:{fr:"Photo d'un document remis, lu et classé dans le bon dossier.",de:"Foto eines abgegebenen Dokuments, gelesen und in der richtigen Akte abgelegt."}},
+ {i:"var(--rose)",t:{fr:"Traduction au guichet",de:"Übersetzung am Schalter"},d:{fr:"Conversation simple avec un citoyen qui ne parle ni FR ni DE.",de:"Einfaches Gespräch mit Bürgern, die weder FR noch DE sprechen."}},
+ {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucune donnée du Registre national stockée. Connexion via itsme ou le compte de la commune.",de:"Keine Daten aus dem Nationalregister gespeichert. Anmeldung über itsme oder das Gemeindekonto."}}
+];
+
+
+
+let PHONE={bar:{fr:"Mardi · 7 h 45",de:"Dienstag · 7:45"},hello:{fr:"Bonjour !",de:"Guten Morgen!"},
+ cards:[{b:{fr:"3 envois attendent votre validation",de:"3 Sendungen warten auf Freigabe"},p:{fr:"Rappels eID · J-3",de:"eID-Erinnerungen · T-3"},btn:[[{fr:"Valider",de:"Freigeben"},1],[{fr:"Voir",de:"Ansehen"},0]]},
+  {b:{fr:"Mariage 11 h · Salle du conseil",de:"Trauung 11 Uhr · Ratssaal"},p:{fr:"Schmitz / Lambert · cérémonie en FR et DE",de:"Schmitz / Lambert · Zeremonie auf FR und DE"},btn:[[{fr:"Check-list",de:"Checkliste"},0]]},
+  {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Délai pour une reconnaissance prénatale ? »",de:"„Frist für eine vorgeburtliche Anerkennung?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]},
+  {b:{fr:"Scanner une pièce",de:"Beleg scannen"},p:{fr:"Rangée dans le bon dossier",de:"Wird der richtigen Akte zugeordnet"},btn:[[{fr:"Scanner",de:"Scannen"},0]]}],
+ tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigabe"},{fr:"Assistant",de:"Assistent"},{fr:"Agenda",de:"Kalender"}]};
+let PM={sigle:"PE",slug:"01-population-etat-civil",kpiV:[9,18,14,31],log0:{fr:"Nuit : 9 demandes en ligne vérifiées, 31 e-mails triés",de:"Nacht: 9 Online-Anträge geprüft, 31 E-Mails sortiert"}};
+
+/* ---------- Arbeitslast ---------- */
+const LOAD_T={fr:{h:"Charge de travail",lead:"Votre métier reste le vôtre. Ce qui part, c'est le travail autour.",c:["Tâche","Ce que l'espace prend en charge","Ce qui reste pour vous","Part prise en charge"],lv:["Élevée","Moyenne","Faible","Aucune"],note:"Part indicative, à mesurer avec une commune pilote. Aucun chiffre de gain n'est promis avant cette mesure.",keep:"Ce qui ne change pas : l'accueil humain, le conseil, la décision, l'encodage officiel et les célébrations."},
+ de:{h:"Arbeitslast",lead:"Ihr Beruf bleibt Ihrer. Was wegfällt, ist die Arbeit drumherum.",c:["Aufgabe","Was die Umgebung übernimmt","Was bei Ihnen bleibt","Übernommener Anteil"],lv:["Hoch","Mittel","Gering","Keiner"],note:"Richtwert, mit einer Pilotgemeinde zu messen. Vor dieser Messung versprechen wir keine Zeitgewinne in Zahlen.",keep:"Was sich nicht ändert: der menschliche Empfang, die Beratung, die Entscheidung, die amtliche Erfassung und die Trauungen."}};
+let LOAD=[
+ [0,{fr:"Questions répétitives (téléphone, e-mail)",de:"Wiederkehrende Fragen (Telefon, E-Mail)"},{fr:"Réponses sourcées, brouillons, FAQ du site",de:"Antworten mit Quelle, Entwürfe, FAQ der Website"},{fr:"Les cas particuliers",de:"Die Sonderfälle"}],
+ [0,{fr:"Vérifier les demandes en ligne",de:"Online-Anträge prüfen"},{fr:"Contrôle de complétude, document généré",de:"Vollständigkeitsprüfung, Dokument erstellt"},{fr:"Valider en 1 clic",de:"Mit 1 Klick freigeben"}],
+ [0,{fr:"Trier courrier et e-mails",de:"Post und E-Mails sortieren"},{fr:"Classement, dossier retrouvé, brouillon de réponse",de:"Zuordnung, Akte gefunden, Antwortentwurf"},{fr:"Relire et valider",de:"Gegenlesen und freigeben"}],
+ [0,{fr:"Relancer les citoyens",de:"Bürger erinnern"},{fr:"Suivi des échéances, rappels en FR, DE, EN",de:"Fristenüberwachung, Erinnerungen auf FR, DE, EN"},{fr:"Valider l'envoi",de:"Versand freigeben"}],
+ [1,{fr:"Préparer les rendez-vous",de:"Termine vorbereiten"},{fr:"Check-list envoyée, pièces contrôlées",de:"Checkliste verschickt, Belege geprüft"},{fr:"Le rendez-vous lui-même",de:"Den Termin selbst"}],
+ [1,{fr:"Chercher la règle applicable",de:"Die geltende Regel suchen"},{fr:"Recherche dans circulaires et procédures",de:"Suche in Rundschreiben und Verfahren"},{fr:"La décision",de:"Die Entscheidung"}],
+ [1,{fr:"Statistiques et rapports au collège",de:"Statistiken und Berichte ans Kollegium"},{fr:"Compilation des chiffres",de:"Zusammenstellung der Zahlen"},{fr:"Le commentaire",de:"Die Einordnung"}],
+ [2,{fr:"Encodage dans RN, BAEC, Belpic",de:"Erfassung in NR, BAEC, Belpic"},{fr:"Préparation du dossier seulement",de:"Nur die Vorbereitung der Akte"},{fr:"L'encodage officiel",de:"Die amtliche Erfassung"}],
+ [3,{fr:"Accueil, conseil, célébrations",de:"Empfang, Beratung, Trauungen"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]
+];
+function loadView(){
+ const x=LOAD_T[lang],w=[90,60,25,0],col=["var(--frais)","var(--jaune)","var(--rose)","var(--filet)"];
+ return `<div class="pf-head"><div><h1>${x.h}</h1><div class="muted">${nb(x.lead)}</div></div></div>
+ <div class="panel"><div class="load-row load-hd"><span>${x.c[0]}</span><span>${x.c[1]}</span><span>${x.c[2]}</span><span>${x.c[3]}</span></div>
+ ${LOAD.map(r=>`<div class="load-row"><b>${L(r[1])}</b><span>${L(r[2])}</span><span>${L(r[3])}</span><span class="load-bar"><i style="width:${w[r[0]]}%;background:${col[r[0]]}"></i><em>${x.lv[r[0]]}</em></span></div>`).join("")}
+ <p class="muted" style="font-size:13px;margin:12px 0 0">${nb(x.note)}</p></div>
+ <div class="panel load-keep">${nb(x.keep)}</div>`;}
+
+/* ---------- Datensicherheit ---------- */
+const SEC_T={fr:{h:"Sécurité des données",lead:"Vos données restent en Europe, dans une base dédiée à votre commune. Rien ne part sans validation.",flow:["Logiciels de la commune","Espace de travail (UE, base dédiée)","Validation par l'agent","Citoyen"],never:"Registre national et BAEC : lus via votre logiciel habilité, jamais copiés chez nous.",dpo:"Pour votre DPO",dpoL:["Contrat de sous-traitance (art. 28 RGPD)","Modèle de registre des traitements","Modèle d'analyse d'impact (AIPD)","Journal exportable de chaque accès et envoi"]},
+ de:{h:"Datensicherheit",lead:"Ihre Daten bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["Software der Gemeinde","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Mitarbeiterin","Bürger"],never:"Nationalregister und BAEC: über Ihre berechtigte Software gelesen, nie bei uns kopiert.",dpo:"Für Ihre DSB",dpoL:["Auftragsverarbeitungsvertrag (Art. 28 DSGVO)","Vorlage Verzeichnis der Verarbeitungstätigkeiten","Vorlage Datenschutz-Folgenabschätzung (DSFA)","Exportierbares Protokoll jedes Zugriffs und Versands"]}};
+const SEC=[
+ {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
+ {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
+ {c:"var(--rose)",t:{fr:"Ce que l'IA voit",de:"Was die KI sieht"},p:[{fr:"Le strict nécessaire pour la tâche, pas le dossier entier",de:"Nur das für die Aufgabe Nötige, nicht die ganze Akte"},{fr:"Modèle exploité en région UE",de:"Modell in einer EU-Region betrieben"},{fr:"Vos données ne servent pas à entraîner un modèle",de:"Ihre Daten trainieren kein Modell"}]},
+ {c:"var(--vert)",t:{fr:"Ce que vous contrôlez",de:"Was Sie kontrollieren"},p:[{fr:"Aucun envoi sans validation humaine",de:"Kein Versand ohne menschliche Freigabe"},{fr:"Durées de conservation réglées par la commune",de:"Aufbewahrungsfristen legt die Gemeinde fest"},{fr:"Export complet et réversibilité à tout moment",de:"Vollständiger Export und Rückgabe jederzeit"}]}
+];
+function secView(){
+ const x=SEC_T[lang];
+ return `<div class="pf-head"><div><h1>${x.h}</h1><div class="muted">${nb(x.lead)}</div></div></div>
+ <div class="panel"><div class="sec-flow">${x.flow.map((f,i)=>`<span class="${i===2?"hi":""}">${f}</span>`).join('<i>→</i>')}</div><p class="sec-never">${nb(x.never)}</p></div>
+ <div class="sec-grid">${SEC.map(c=>`<div class="int"><b class="sec-h"><i style="background:${c.c}"></i>${L(c.t)}</b><ul>${c.p.map(q=>`<li>${L(q)}</li>`).join("")}</ul></div>`).join("")}</div>
+ <div class="panel" style="margin-top:18px"><h2>${x.dpo}</h2><div class="sugg">${x.dpoL.map(d=>`<button data-edit="1">${d}</button>`).join("")}</div></div>`;}
+
+
+/* ---------- Lead-Formular ---------- */
+const CTA={btn:{fr:"Recevoir la fiche solution (PDF)",de:"Lösungsbeschreibung erhalten (PDF)"},
+ h:{fr:"Recevez la fiche solution par e-mail",de:"Erhalten Sie die Lösungsbeschreibung per E-Mail"},
+ p:{fr:"Un PDF : votre espace Population & État civil, les intégrations, la sécurité des données.",de:"Ein PDF: Ihre Umgebung Bevölkerung & Standesamt, die Integrationen, die Datensicherheit."},
+ email:{fr:"Adresse e-mail professionnelle",de:"Berufliche E-Mail-Adresse"},
+ name:{fr:"Nom (facultatif)",de:"Name (optional)"},
+ org:{fr:"Commune ou organisme",de:"Gemeinde oder Einrichtung"},
+ ok:{fr:"J'accepte que bits & bots utilise cette adresse pour m'envoyer ce document et me recontacter à ce sujet. Désinscription à tout moment.",de:"Ich bin einverstanden, dass bits & bots diese Adresse nutzt, um mir dieses Dokument zu schicken und mich dazu erneut zu kontaktieren. Abmeldung jederzeit."},
+ send:{fr:"Recevoir le PDF",de:"PDF erhalten"},cancel:{fr:"Plus tard",de:"Später"},
+ bad:{fr:"Vérifiez l'adresse e-mail et cochez l'accord.",de:"Bitte E-Mail-Adresse prüfen und Einverständnis ankreuzen."},
+ thx:{fr:"Merci ! La fiche solution vous sera envoyée à ",de:"Danke! Die Lösungsbeschreibung geht an "},
+ thx2:{fr:"Vous pouvez continuer à explorer.",de:"Sie können weiter frei klicken."}};
+function leads(){try{return JSON.parse(localStorage.getItem("nm-leads")||"[]")}catch(e){return []}}
+function saveLead(l){try{const a=leads();a.push(l);localStorage.setItem("nm-leads",JSON.stringify(a))}catch(e){}}
+function ctaOpen(){
+ const m=document.createElement("div");m.className="cta-veil";m.id="cta";m.setAttribute("role","dialog");m.setAttribute("aria-modal","true");m.setAttribute("aria-labelledby","cta-h");
+ m.innerHTML=`<form class="cta-box" id="cta-form" novalidate><h3 id="cta-h">${L(CTA.h)}</h3><p>${lang==="fr"?nb(`Un PDF : votre espace ${T.fr.wKicker}, les intégrations, la sécurité des données.`):`Ein PDF: Ihre Umgebung ${T.de.wKicker}, die Integrationen, die Datensicherheit.`}</p>
+ <label>${L(CTA.email)}<input id="cta-email" type="email" inputmode="email" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next" autocomplete="email" required aria-describedby="cta-err"></label>
+ <label>${L(CTA.name)}<input id="cta-name" autocomplete="name"></label>
+ <label>${L(CTA.org)}<input id="cta-org" autocomplete="organization"></label>
+ <label class="chk"><input id="cta-ok" type="checkbox" required aria-describedby="cta-err"><span>${L(CTA.ok)}</span></label>
+ <p class="cta-err" id="cta-err" role="alert"></p>
+ <div class="acts"><button type="button" class="btn" id="cta-x">${L(CTA.cancel)}</button><button type="submit" class="btn pri">${L(CTA.send)}</button></div></form>`;
+ document.body.appendChild(m);$("#cta-email").focus();
+ $("#cta-form").addEventListener("submit",e=>{e.preventDefault();
+  const em=$("#cta-email").value.trim();
+  const okE=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em),okC=$("#cta-ok").checked;$("#cta-email").setAttribute("aria-invalid",!okE);$("#cta-ok").setAttribute("aria-invalid",!okC);
+  if(!okE||!okC){$("#cta-err").textContent=L(CTA.bad);(okE?$("#cta-ok"):$("#cta-email")).focus();return;}
+  saveLead({t:new Date().toISOString(),email:em,name:$("#cta-name").value.trim(),org:$("#cta-org").value.trim(),profil:PM.slug,lang,consent:true});
+  $("#cta-form").innerHTML=`<h3>${L(CTA.thx)}${em.replace(/[&<>"']/g,"")}.</h3><p>${L(CTA.thx2)}</p><div class="acts"><button type="button" class="btn pri" id="cta-x">OK</button></div>`;
+ });}
+
+/* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
+const PK=["askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
+const pickT=l=>Object.fromEntries(PK.map(k=>[k,T[l][k]]));
+const PROF={
+1:{TASKS0,DEADL,RDV,QA,INTS,MOB,LOAD,PHONE,PM,t:{fr:pickT("fr"),de:pickT("de")},keep:{fr:LOAD_T.fr.keep,de:LOAD_T.de.keep}},
+2:{
+ PM:{sigle:"AC",slug:"02-accueil-citoyen",kpiV:[6,24,41,19],log0:{fr:"Nuit : 6 signalements classés, 19 messages triés",de:"Nacht: 6 Meldungen zugeordnet, 19 Nachrichten sortiert"}},
+ t:{
+ fr:{wKicker:"Accueil citoyen",
+  wTitle:"Vous êtes le visage de la commune.",
+  wText:"Chaque jour, des dizaines de personnes vous demandent où aller, qui appeler, quand revenir. Vous savez presque tout. Nous avons construit un espace qui sait le reste à votre place.",
+  imm:[
+   ["8 h 00. Le téléphone sonne avant même que la porte s'ouvre.",["63 appels hier","12 visiteurs avant 9 h"]],
+   ["« Quand passent les poubelles dans ma rue ? » Pour la 3e fois ce matin.",["Collectes","Sacs PMC"]],
+   ["Un monsieur cherche le service Urbanisme. Il est dans le mauvais bâtiment.",["Orientation"]],
+   ["Un lampadaire en panne, un nid-de-poule, un chien perdu. Tout arrive chez vous.",["9 signalements"]],
+   ["Et si chaque réponse était déjà prête quand on vous pose la question ?",[]]],
+  hello:"Bonjour !",today:"Accueil de l'administration communale",
+  kpi:[["Signalements prêts","classés, localisés, à transmettre"],["Visiteurs attendus","dont 7 avec rendez-vous"],["Appels résolus","hier sans transfert, sur 63"],["Messages triés","boîte générale, réponses en brouillon"]],
+  dlTitle:"À suivre",rdvTitle:"Visites prévues ce matin",askTitle:"Assistant d'accueil",
+  tour:[
+   ["Votre matinée, déjà triée","Signalements, messages et visites : tout est classé avant l'ouverture."],
+   ["1 clic au lieu de 3 appels","Ce signalement est localisé et complet. Appuyez sur « Valider et envoyer »."],
+   ["La bonne réponse, tout de suite","Touchez une question : l'assistant répond avec la source, même pendant un appel."],
+   ["Rien ne tombe entre 2 services","Ce qui attend une réponse est suivi. Les relances sont rédigées, il ne reste qu'à valider."],
+   ["Rien ne part sans vous","Chaque envoi passe par votre validation et reste au journal. Et nous nous branchons sur vos logiciels actuels."]],
+  validated:"Transmis au service concerné, accusé de réception au citoyen (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, sans y stocker de données personnelles des citoyens."},
+ de:{wKicker:"Bürgerempfang",
+  wTitle:"Sie sind das Gesicht der Gemeinde.",
+  wText:"Jeden Tag fragen Dutzende Menschen Sie, wohin sie gehen, wen sie anrufen, wann sie wiederkommen sollen. Sie wissen fast alles. Wir haben eine Umgebung gebaut, die den Rest für Sie weiß.",
+  imm:[
+   ["8:00 Uhr. Das Telefon klingelt, bevor die Tür aufgeht.",["63 Anrufe gestern","12 Besucher vor 9 Uhr"]],
+   ["„Wann wird in meiner Straße der Müll abgeholt?“ Zum 3. Mal heute Morgen.",["Müllabfuhr","PMK-Säcke"]],
+   ["Ein Herr sucht den Dienst Urbanismus. Er ist im falschen Gebäude.",["Orientierung"]],
+   ["Eine kaputte Laterne, ein Schlagloch, ein entlaufener Hund. Alles landet bei Ihnen.",["9 Meldungen"]],
+   ["Und wenn jede Antwort schon bereitläge, wenn man Sie fragt?",[]]],
+  hello:"Guten Morgen!",today:"Empfang der Gemeindeverwaltung",
+  kpi:[["Meldungen bereit","zugeordnet, verortet, weiterzuleiten"],["Erwartete Besucher","davon 7 mit Termin"],["Anrufe gelöst","gestern ohne Weiterleitung, von 63"],["Nachrichten sortiert","allgemeines Postfach, Antworten im Entwurf"]],
+  dlTitle:"Nachverfolgen",rdvTitle:"Angekündigte Besuche heute Vormittag",askTitle:"Empfangsassistent",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","Meldungen, Nachrichten und Besuche: Alles ist vor der Öffnung zugeordnet."],
+   ["1 Klick statt 3 Anrufe","Diese Meldung ist verortet und vollständig. Tippen Sie auf „Freigeben und senden“."],
+   ["Die richtige Antwort, sofort","Tippen Sie eine Frage an: Der Assistent antwortet mit Quelle, auch während eines Anrufs."],
+   ["Nichts fällt zwischen 2 Dienste","Was auf Antwort wartet, wird nachverfolgt. Die Erinnerungen sind geschrieben, Sie geben nur frei."],
+   ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Freigabe und bleibt im Protokoll. Und wir docken an Ihre bestehende Software an."]],
+  validated:"An den zuständigen Dienst weitergeleitet, Eingangsbestätigung an den Bürger (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, ohne dort personenbezogene Daten der Bürger zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : le sourire, l'écoute, l'accompagnement des personnes en difficulté et votre connaissance de la commune.",de:"Was sich nicht ändert: das Lächeln, das Zuhören, die Begleitung von Menschen in Schwierigkeiten und Ihre Kenntnis der Gemeinde."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"signalement",de:"Meldung"}],t:{fr:"Lampadaire en panne · rue de la Gare",de:"Defekte Straßenlaterne · Bahnhofstraße"},
+   m:{fr:"Signalé par téléphone hier à 17 h 40",de:"Gestern um 17:40 telefonisch gemeldet"},
+   ai:{fr:"<b>Prêt :</b> localisé sur la carte, catégorie éclairage public, photo envoyée par le citoyen. Transmission au service Travaux et au gestionnaire du réseau, accusé de réception rédigé.",de:"<b>Bereit:</b> auf der Karte verortet, Kategorie Straßenbeleuchtung, Foto vom Bürger geschickt. Weiterleitung an den Bauhof und den Netzbetreiber, Eingangsbestätigung verfasst."},main:true},
+  {id:"t2",chip:["pri",{fr:"e-mail",de:"E-Mail"}],t:{fr:"Location de salle · fête des voisins",de:"Saalvermietung · Nachbarschaftsfest"},
+   m:{fr:"Mme Peters · salle polyvalente · samedi 13 juin",de:"Frau Peters · Mehrzweckhalle · Samstag, 13. Juni"},
+   ai:{fr:"<b>Salle libre</b> ce jour-là. Réponse rédigée avec le tarif du règlement et le formulaire de réservation.",de:"<b>Saal frei</b> an diesem Tag. Antwort mit dem Tarif laut Reglement und dem Reservierungsformular verfasst."}},
+  {id:"t3",chip:["pri",{fr:"visite",de:"Besuch"}],t:{fr:"Rendez-vous Urbanisme · M. Dumont",de:"Termin Urbanismus · Herr Dumont"},
+   m:{fr:"Attendu à 10 h 30 · guichet 3, 1er étage",de:"Erwartet um 10:30 · Schalter 3, 1. Stock"},
+   ai:{fr:"<b>Préparé :</b> le service est prévenu, le plan d'accès est prêt à imprimer en FR et DE.",de:"<b>Vorbereitet:</b> Der Dienst ist informiert, der Lageplan ist auf FR und DE druckbereit."}},
+  {id:"t4",chip:["warn",{fr:"objet trouvé",de:"Fundsache"}],t:{fr:"Portefeuille trouvé · parc communal",de:"Geldbörse gefunden · Gemeindepark"},
+   m:{fr:"Déposé ce matin par un promeneur",de:"Heute Morgen von einem Spaziergänger abgegeben"},
+   ai:{fr:"<b>Enregistré</b> au registre des objets trouvés. Une carte d'identité est dedans : avis au propriétaire rédigé.",de:"<b>Im Fundbuch erfasst.</b> Ein Personalausweis liegt darin: Benachrichtigung an den Eigentümer verfasst."}},
+  {id:"t5",chip:["ok",{fr:"téléphone",de:"Telefon"}],t:{fr:"Question collectes · rue Neuve",de:"Frage Müllabfuhr · Neustraße"},
+   m:{fr:"Message vocal de 8 h 12",de:"Sprachnachricht von 8:12 Uhr"},
+   ai:{fr:"<b>Réponse prête :</b> collecte PMC le mardi, calendrier de l'intercommunale joint. SMS de rappel proposé.",de:"<b>Antwort bereit:</b> PMK-Abfuhr dienstags, Kalender der Interkommunale beigefügt. Erinnerungs-SMS vorgeschlagen."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-1",de:"T-1"},t:{fr:"Nid-de-poule : pas de retour des Travaux",de:"Schlagloch: keine Rückmeldung vom Bauhof"},s:{fr:"Relance rédigée",de:"Nachfrage verfasst"}},
+  {c:"w",d:{fr:"J-2",de:"T-2"},t:{fr:"Salle polyvalente : caution non reçue",de:"Mehrzweckhalle: Kaution nicht eingegangen"},s:{fr:"Rappel prêt",de:"Erinnerung bereit"}},
+  {c:"w",d:{fr:"J-5",de:"T-5"},t:{fr:"3 objets trouvés à remettre",de:"3 Fundsachen zurückzugeben"},s:{fr:"Avis aux propriétaires rédigés",de:"Benachrichtigungen verfasst"}},
+  {c:"",d:{fr:"J-12",de:"T-12"},t:{fr:"Horaires d'été à publier sur le site",de:"Sommeröffnungszeiten auf der Website veröffentlichen"},s:{fr:"Texte FR et DE rédigé",de:"Text auf FR und DE verfasst"}}],
+ RDV:[["9:00",{fr:"Livraison de mobilier · salle du conseil",de:"Möbellieferung · Ratssaal"},"ok",{fr:"prévenu",de:"informiert"}],
+  ["9:30",{fr:"M. Lambert · Population",de:"Herr Lambert · Bevölkerung"},"ok",{fr:"prévenu",de:"informiert"}],
+  ["10:00",{fr:"Mme Kaya · CPAS",de:"Frau Kaya · ÖSHZ"},"ok",{fr:"prévenu",de:"informiert"}],
+  ["10:30",{fr:"M. Dumont · Urbanisme",de:"Herr Dumont · Urbanismus"},"ok",{fr:"prévenu",de:"informiert"}],
+  ["11:00",{fr:"Classe de 5e primaire · visite",de:"5. Grundschulklasse · Besuch"},"warn",{fr:"salle à préparer",de:"Saal vorbereiten"}]],
+ QA:[
+  {q:{fr:"Quand passe la collecte PMC rue Neuve ?",de:"Wann wird in der Neustraße PMK abgeholt?"},
+   a:{fr:"<p>Rue Neuve, les PMC sont collectés le <b>mardi</b>, toutes les 2 semaines. Les sacs se sortent la veille au soir.</p><p>Je peux envoyer le calendrier complet par SMS ou par e-mail.</p>",de:"<p>In der Neustraße wird PMK <b>dienstags</b> abgeholt, alle 2 Wochen. Die Säcke kommen am Vorabend raus.</p><p>Ich kann den ganzen Kalender per SMS oder E-Mail schicken.</p>"},
+   s:{fr:"Source : calendrier de collecte de l'intercommunale (données de démonstration)",de:"Quelle: Abfuhrkalender der Interkommunale (Demo-Daten)"}},
+  {q:{fr:"Où est le service Urbanisme, et quand est-il ouvert ?",de:"Wo ist der Dienst Urbanismus, und wann ist er geöffnet?"},
+   a:{fr:"<p>1er étage, guichet 3. Ouvert du lundi au vendredi de 8 h 30 à 12 h, l'après-midi sur rendez-vous.</p><p>Pour un permis, conseillez la prise de rendez-vous en ligne.</p>",de:"<p>1. Stock, Schalter 3. Geöffnet montags bis freitags von 8:30 bis 12 Uhr, nachmittags nach Termin.</p><p>Für eine Genehmigung die Online-Terminbuchung empfehlen.</p>"},
+   s:{fr:"Source : annuaire interne des services (données de démonstration)",de:"Quelle: internes Dienstverzeichnis (Demo-Daten)"}},
+  {q:{fr:"Un citoyen a trouvé un chien : que faire ?",de:"Ein Bürger hat einen Hund gefunden: was tun?"},
+   a:{fr:"<p>Noter le lieu, l'heure et une description. Prévenir la police locale, qui vérifie l'identification du chien (puce, DogID).</p><p>Sans propriétaire retrouvé, le chien va au refuge avec lequel la commune a une convention.</p>",de:"<p>Ort, Uhrzeit und Beschreibung notieren. Die lokale Polizei informieren, sie prüft die Kennzeichnung des Hundes (Chip, DogID).</p><p>Wird kein Halter gefunden, kommt der Hund ins Tierheim, mit dem die Gemeinde eine Vereinbarung hat.</p>"},
+   s:{fr:"Source : procédure interne « Animaux errants » (données de démonstration)",de:"Quelle: interne Prozedur „Streunende Tiere“ (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:{fr:"Centrale téléphonique",de:"Telefonanlage"},by:{fr:"selon le fournisseur",de:"je nach Anbieter"},d:{fr:"Résumé de l'appel, réponse proposée pendant la conversation, transfert au bon service.",de:"Gesprächszusammenfassung, Antwortvorschlag während des Gesprächs, Weiterleitung an den richtigen Dienst."}},
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Boîte générale de la commune, agendas des salles et des services.",de:"Allgemeines Postfach der Gemeinde, Kalender der Säle und Dienste."}},
+  {l:"c",n:"iA.Smartweb",by:"IMIO",d:{fr:"FAQ, horaires et actualités du site publiés depuis la même base.",de:"FAQ, Öffnungszeiten und Neuigkeiten der Website aus derselben Basis."}},
+  {l:"c",n:"iA.Docs",by:"IMIO",d:{fr:"Courrier entrant scanné, classé par service.",de:"Eingehende Post gescannt, nach Dienst zugeordnet."}},
+  {l:"c",n:{fr:"Prise de rendez-vous en ligne",de:"Online-Terminbuchung"},by:{fr:"selon la commune",de:"je nach Gemeinde"},d:{fr:"Visiteurs annoncés, service prévenu.",de:"Angekündigte Besucher, Dienst informiert."}},
+  {l:"c",n:{fr:"SMS et e-mail citoyens",de:"SMS und E-Mail an Bürger"},by:{fr:"passerelle UE",de:"EU-Gateway"},d:{fr:"Accusés de réception, rappels, calendriers. Après validation.",de:"Eingangsbestätigungen, Erinnerungen, Kalender. Nach Freigabe."}},
+  {l:"e",n:"FixMyStreet Wallonie",by:"Be WaPP",d:{fr:"Signalements de l'espace public. Ceux reçus par téléphone y sont saisis aussi. Couplage par notification ou export.",de:"Meldungen zum öffentlichen Raum. Telefonische Meldungen werden dort ebenfalls erfasst. Kopplung über Benachrichtigung oder Export."}},
+  {l:"e",n:"BetterStreet",by:{fr:"éditeur privé",de:"privater Anbieter"},d:{fr:"Gestion des signalements et des interventions. Couplage à voir avec l'éditeur.",de:"Verwaltung von Meldungen und Einsätzen. Kopplung mit dem Anbieter abzuklären."}},
+  {l:"e",n:{fr:"Gestion de file d'attente",de:"Wartemarkensystem"},by:{fr:"selon le produit",de:"je nach Produkt"},d:{fr:"Tickets et temps d'attente affichés, orientation vers le bon guichet.",de:"Tickets und Wartezeiten, Orientierung zum richtigen Schalter."}},
+  {l:"e",n:{fr:"Calendrier des collectes",de:"Abfuhrkalender"},by:{fr:"intercommunale de gestion des déchets",de:"Abfall-Interkommunale"},d:{fr:"Dates de collecte par rue pour les réponses et les SMS.",de:"Abfuhrtermine je Straße für Antworten und SMS."}},
+  {l:"g",n:{fr:"Éclairage public",de:"Straßenbeleuchtung"},by:{fr:"gestionnaire de réseau",de:"Netzbetreiber"},d:{fr:"Pannes à signaler sur son portail. Nous préparons la fiche, l'agent la dépose.",de:"Störungen sind über dessen Portal zu melden. Wir bereiten die Meldung vor, die Mitarbeiterin reicht sie ein."}},
+  {l:"g",n:{fr:"Police locale",de:"Lokale Polizei"},by:{fr:"zone de police",de:"Polizeizone"},d:{fr:"Animaux errants, objets avec données d'identité. Fiche de transmission prête.",de:"Streunende Tiere, Fundsachen mit Ausweisdaten. Übergabeformular bereit."}},
+  {l:"g",n:"Mon DOSSIER · wallonie.be",by:{fr:"SPF Intérieur · SPW",de:"FÖD Inneres · ÖDW"},d:{fr:"Démarches que le citoyen fait seul : le lien juste dans chaque réponse.",de:"Vorgänge, die Bürger selbst erledigen: der passende Link in jeder Antwort."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Valider en déplacement",de:"Unterwegs freigeben"},d:{fr:"Réponses et transmissions en attente : valider, corriger, refuser.",de:"Wartende Antworten und Weiterleitungen: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--jaune)",t:{fr:"Assistant",de:"Assistent"},d:{fr:"La même base que le site et le guichet, à l'oral ou à l'écrit.",de:"Dieselbe Basis wie Website und Schalter, gesprochen oder geschrieben."}},
+  {i:"var(--rose)",t:{fr:"Qui est présent ?",de:"Wer ist da?"},d:{fr:"Annuaire des services avec présences du jour, pour orienter sans téléphoner.",de:"Dienstverzeichnis mit Anwesenheiten des Tages, zum Weiterleiten ohne Telefonat."}},
+  {i:"var(--jaune)",t:{fr:"Signaler sur le terrain",de:"Vor Ort melden"},d:{fr:"Photo et position, classé et transmis au bon service.",de:"Foto und Standort, zugeordnet und an den richtigen Dienst weitergeleitet."}},
+  {i:"var(--frais)",t:{fr:"Objets trouvés",de:"Fundsachen"},d:{fr:"Photo, description, registre tenu à jour.",de:"Foto, Beschreibung, Fundbuch aktuell gehalten."}},
+  {i:"var(--rose)",t:{fr:"Traduction au guichet",de:"Übersetzung am Schalter"},d:{fr:"Conversation simple avec un visiteur qui ne parle ni FR ni DE.",de:"Einfaches Gespräch mit Besuchern, die weder FR noch DE sprechen."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucune donnée personnelle des citoyens stockée. Connexion via le compte de la commune.",de:"Keine personenbezogenen Bürgerdaten gespeichert. Anmeldung über das Gemeindekonto."}}],
+ PHONE:{bar:{fr:"Mardi · 7 h 50",de:"Dienstag · 7:50"},hello:{fr:"Bonjour !",de:"Guten Morgen!"},
+  cards:[{b:{fr:"4 réponses attendent votre validation",de:"4 Antworten warten auf Freigabe"},p:{fr:"Boîte générale",de:"Allgemeines Postfach"},btn:[[{fr:"Valider",de:"Freigeben"},1],[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Qui est présent aujourd'hui ?",de:"Wer ist heute da?"},p:{fr:"Urbanisme : 2 agents · Travaux : sur chantier",de:"Urbanismus: 2 Personen · Bauhof: auf der Baustelle"},btn:[[{fr:"Annuaire",de:"Verzeichnis"},0]]},
+   {b:{fr:"Signaler un problème",de:"Problem melden"},p:{fr:"Photo et position, classé automatiquement",de:"Foto und Standort, automatisch zugeordnet"},btn:[[{fr:"Signaler",de:"Melden"},1]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Horaires du recyparc ? »",de:"„Öffnungszeiten des Recyclingparks?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigabe"},{fr:"Annuaire",de:"Verzeichnis"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Questions pratiques (collectes, horaires, adresses)",de:"Praktische Fragen (Müllabfuhr, Öffnungszeiten, Adressen)"},{fr:"Réponses prêtes, calendrier par SMS, FAQ du site",de:"Fertige Antworten, Kalender per SMS, FAQ der Website"},{fr:"Les cas particuliers",de:"Die Sonderfälle"}],
+  [0,{fr:"Trier la boîte générale et le courrier",de:"Allgemeines Postfach und Post sortieren"},{fr:"Classement par service, brouillon de réponse",de:"Zuordnung nach Dienst, Antwortentwurf"},{fr:"Relire et valider",de:"Gegenlesen und freigeben"}],
+  [0,{fr:"Enregistrer les signalements",de:"Meldungen erfassen"},{fr:"Fiche complète, localisée, transmise au bon service",de:"Vollständige, verortete Meldung an den richtigen Dienst"},{fr:"Valider la transmission",de:"Weiterleitung freigeben"}],
+  [1,{fr:"Orienter les visiteurs",de:"Besucher orientieren"},{fr:"Annuaire à jour, plan d'accès FR et DE, service prévenu",de:"Aktuelles Verzeichnis, Lageplan FR und DE, Dienst informiert"},{fr:"L'accueil en personne",de:"Den persönlichen Empfang"}],
+  [1,{fr:"Réserver les salles",de:"Säle reservieren"},{fr:"Disponibilité, tarif, formulaire",de:"Verfügbarkeit, Tarif, Formular"},{fr:"La remise des clés",de:"Die Schlüsselübergabe"}],
+  [1,{fr:"Relancer (cautions, objets trouvés, services)",de:"Nachfassen (Kautionen, Fundsachen, Dienste)"},{fr:"Suivi et rappels rédigés",de:"Nachverfolgung und verfasste Erinnerungen"},{fr:"Valider l'envoi",de:"Versand freigeben"}],
+  [2,{fr:"Standard téléphonique",de:"Telefonzentrale"},{fr:"Résumé et réponse proposée pendant l'appel",de:"Zusammenfassung und Antwortvorschlag während des Anrufs"},{fr:"La conversation",de:"Das Gespräch"}],
+  [3,{fr:"Écoute, situations difficiles, accompagnement",de:"Zuhören, schwierige Situationen, Begleitung"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+3:{
+ PM:{sigle:"CO",slug:"03-communication",kpiV:[7,14,11,8],log0:{fr:"Nuit : 4 décisions du collège devenues 7 publications, 11 commentaires classés",de:"Nacht: 4 Kollegiumsbeschlüsse zu 7 Beiträgen gemacht, 11 Kommentare sortiert"}},
+ t:{
+ fr:{wKicker:"Communication",
+  wTitle:"Vous racontez la commune à ses habitants.",
+  wText:"Conseil communal, travaux, fêtes, alertes météo : tout doit sortir vite, juste, en FR et en DE, sur 6 canaux. Nous avons construit un espace qui prépare, adapte et planifie. Le dernier mot reste le vôtre.",
+  imm:[
+   ["8 h 15. Le collège a validé 4 décisions hier soir. Les habitants attendent.",["4 décisions","6 canaux"]],
+   ["Les travaux rue de l'Église commencent lundi. Personne n'a encore prévenu les riverains.",["Travaux"]],
+   ["Le post de jeudi : 46 commentaires, 3 questions sans réponse.",["46 commentaires"]],
+   ["Le bulletin part chez l'imprimeur vendredi. Il manque 4 articles, en FR et en DE.",["Bulletin","FR + DE"]],
+   ["Et si chaque décision devenait un message clair, prêt à publier partout ?",[]]],
+  hello:"Bonjour !",today:"Service Communication",
+  kpi:[["Publications prêtes","à valider, en FR et en DE"],["Planifiées cette semaine","site, réseaux, app, écrans"],["Commentaires à traiter","réponses proposées"],["Articles du bulletin","prêts, sur 12"]],
+  dlTitle:"Calendrier éditorial",rdvTitle:"Agenda de la semaine",askTitle:"Assistant éditorial",
+  tour:[
+   ["Votre semaine, déjà préparée","Les décisions du collège sont devenues des publications prêtes, en FR et en DE."],
+   ["1 décision, 4 formats, 1 clic","Ce texte sur les travaux est adapté au site, à Facebook, à l'app et aux écrans. Appuyez sur « Valider et envoyer »."],
+   ["La bonne règle, tout de suite","Touchez une question : l'assistant répond selon votre charte et les règles en vigueur."],
+   ["Aucune échéance oubliée","Bulletin, conseil communal, événements : le calendrier éditorial se remplit tout seul."],
+   ["Rien ne part sans vous","Chaque publication passe par votre validation et reste au journal. Et nous nous branchons sur vos outils actuels."]],
+  validated:"Planifié sur le site, Facebook, l'app et les écrans (en démo : rien n'est publié). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, même au milieu d'un événement."},
+ de:{wKicker:"Kommunikation",
+  wTitle:"Sie erzählen den Bürgern ihre Gemeinde.",
+  wText:"Gemeinderat, Baustellen, Feste, Unwetterwarnungen: Alles muss schnell und richtig raus, auf FR und DE, über 6 Kanäle. Wir haben eine Umgebung gebaut, die vorbereitet, anpasst und plant. Das letzte Wort bleibt Ihres.",
+  imm:[
+   ["8:15 Uhr. Das Kollegium hat gestern Abend 4 Beschlüsse gefasst. Die Bürger warten.",["4 Beschlüsse","6 Kanäle"]],
+   ["Die Baustelle in der Kirchstraße beginnt Montag. Noch hat niemand die Anwohner informiert.",["Baustelle"]],
+   ["Der Post vom Donnerstag: 46 Kommentare, 3 Fragen ohne Antwort.",["46 Kommentare"]],
+   ["Das Gemeindeblatt geht Freitag in Druck. Es fehlen 4 Artikel, auf FR und DE.",["Gemeindeblatt","FR + DE"]],
+   ["Und wenn jeder Beschluss eine klare Nachricht würde, bereit für alle Kanäle?",[]]],
+  hello:"Guten Morgen!",today:"Dienst Kommunikation",
+  kpi:[["Beiträge bereit","zur Freigabe, auf FR und DE"],["Diese Woche geplant","Website, Netzwerke, App, Bildschirme"],["Offene Kommentare","Antworten vorgeschlagen"],["Artikel Gemeindeblatt","fertig, von 12"]],
+  dlTitle:"Redaktionskalender",rdvTitle:"Termine der Woche",askTitle:"Redaktionsassistent",
+  tour:[
+   ["Ihre Woche, schon vorbereitet","Die Kollegiumsbeschlüsse sind zu fertigen Beiträgen geworden, auf FR und DE."],
+   ["1 Beschluss, 4 Formate, 1 Klick","Dieser Text zur Baustelle ist für Website, Facebook, App und Bildschirme angepasst. Tippen Sie auf „Freigeben und senden“."],
+   ["Die richtige Regel, sofort","Tippen Sie eine Frage an: Der Assistent antwortet nach Ihrer Charta und den geltenden Regeln."],
+   ["Keine Frist vergessen","Gemeindeblatt, Gemeinderat, Veranstaltungen: Der Redaktionskalender füllt sich von selbst."],
+   ["Nichts geht ohne Sie raus","Jeder Beitrag läuft über Ihre Freigabe und bleibt im Protokoll. Und wir docken an Ihre bestehenden Werkzeuge an."]],
+  validated:"Auf Website, Facebook, App und Bildschirmen eingeplant (in der Demo wird nichts veröffentlicht). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, auch mitten in einer Veranstaltung."}},
+ keep:{fr:"Ce qui ne change pas : votre plume, le choix des sujets, le lien avec le collège et la communication de crise.",de:"Was sich nicht ändert: Ihre Feder, die Wahl der Themen, der Draht zum Kollegium und die Krisenkommunikation."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"collège",de:"Kollegium"}],t:{fr:"Travaux rue de l'Église · avis aux riverains",de:"Baustelle Kirchstraße · Anwohnerinfo"},
+   m:{fr:"Décision du collège d'hier · début lundi",de:"Kollegiumsbeschluss von gestern · Beginn Montag"},
+   ai:{fr:"<b>Prêt en 4 formats :</b> actualité du site, post Facebook, notification de l'app, texte court pour les écrans. FR et DE, plan de déviation joint.",de:"<b>Fertig in 4 Formaten:</b> Website-Meldung, Facebook-Post, App-Benachrichtigung, Kurztext für die Bildschirme. FR und DE, Umleitungsplan beigefügt."},main:true},
+  {id:"t2",chip:["warn",{fr:"commentaires",de:"Kommentare"}],t:{fr:"Post « Marché de Noël » · 3 questions",de:"Post „Weihnachtsmarkt“ · 3 Fragen"},
+   m:{fr:"46 commentaires depuis jeudi",de:"46 Kommentare seit Donnerstag"},
+   ai:{fr:"<b>3 réponses proposées</b> (parking, horaires, accès PMR). 1 commentaire injurieux repéré, à masquer selon votre charte.",de:"<b>3 Antworten vorgeschlagen</b> (Parken, Zeiten, Barrierefreiheit). 1 beleidigender Kommentar erkannt, laut Ihrer Charta auszublenden."}},
+  {id:"t3",chip:["pri",{fr:"bulletin",de:"Gemeindeblatt"}],t:{fr:"Bulletin de février · 4 articles manquants",de:"Gemeindeblatt Februar · 4 Artikel fehlen"},
+   m:{fr:"Remise à l'imprimeur vendredi",de:"Abgabe an die Druckerei am Freitag"},
+   ai:{fr:"<b>4 brouillons rédigés</b> à partir des décisions et de l'agenda. Longueur adaptée à la maquette, version DE incluse.",de:"<b>4 Entwürfe verfasst</b> aus Beschlüssen und Terminkalender. Länge passend zum Layout, DE-Fassung inklusive."}},
+  {id:"t4",chip:["pri",{fr:"conseil",de:"Gemeinderat"}],t:{fr:"Conseil communal de jeudi · ordre du jour",de:"Gemeinderat am Donnerstag · Tagesordnung"},
+   m:{fr:"Publication officielle faite par le secrétariat",de:"Amtliche Veröffentlichung durch das Sekretariat"},
+   ai:{fr:"<b>Version lisible</b> pour le site et les réseaux : 5 points en langage clair, avec le lien vers l'ordre du jour officiel.",de:"<b>Lesbare Fassung</b> für Website und Netzwerke: 5 Punkte in einfacher Sprache, mit Link zur amtlichen Tagesordnung."}},
+  {id:"t5",chip:["ok",{fr:"presse",de:"Presse"}],t:{fr:"Demande de presse · nouvelle crèche",de:"Presseanfrage · neue Kinderkrippe"},
+   m:{fr:"Presse régionale, hier à 18 h",de:"Regionalpresse, gestern um 18 Uhr"},
+   ai:{fr:"<b>Réponse rédigée</b> avec les chiffres validés du dossier. À relire par l'échevin avant envoi.",de:"<b>Antwort verfasst</b> mit den freigegebenen Zahlen der Akte. Vor dem Versand vom Schöffen gegenzulesen."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Bulletin : remise à l'imprimeur",de:"Gemeindeblatt: Abgabe an die Druckerei"},s:{fr:"4 articles en brouillon",de:"4 Artikel im Entwurf"}},
+  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Conseil communal : annonce sur les réseaux",de:"Gemeinderat: Ankündigung in den Netzwerken"},s:{fr:"Post FR et DE prêt",de:"Post FR und DE bereit"}},
+  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"Fête de quartier : événement Facebook",de:"Nachbarschaftsfest: Facebook-Veranstaltung"},s:{fr:"Texte prêt, visuel à choisir",de:"Text bereit, Bild auszuwählen"}},
+  {c:"",d:{fr:"J-20",de:"T-20"},t:{fr:"Rapport annuel de la communication",de:"Jahresbericht Kommunikation"},s:{fr:"Chiffres compilés",de:"Zahlen zusammengestellt"}}],
+ RDV:[["Lun",{fr:"Début des travaux · rue de l'Église",de:"Baustellenbeginn · Kirchstraße"},"ok",{fr:"annoncé",de:"angekündigt"}],
+  ["Mar",{fr:"Collège communal",de:"Gemeindekollegium"},"ok",{fr:"suivi",de:"begleitet"}],
+  ["Jeu",{fr:"Conseil communal · 20 h",de:"Gemeinderat · 20 Uhr"},"ok",{fr:"annoncé",de:"angekündigt"}],
+  ["Sam",{fr:"Marché de Noël · place communale",de:"Weihnachtsmarkt · Gemeindeplatz"},"warn",{fr:"photos à prévoir",de:"Fotos einplanen"}],
+  ["Dim",{fr:"Collecte de sang · salle polyvalente",de:"Blutspende · Mehrzweckhalle"},"ok",{fr:"relayé",de:"geteilt"}]],
+ QA:[
+  {q:{fr:"Peut-on publier la photo d'un enfant prise à la fête de l'école ?",de:"Darf man das Foto eines Kindes vom Schulfest veröffentlichen?"},
+   a:{fr:"<p>Seulement avec l'accord écrit des parents. Une photo de foule où personne n'est reconnaissable pose moins de problèmes, mais l'accord reste la règle sûre.</p><p>Je peux préparer le formulaire d'autorisation.</p>",de:"<p>Nur mit schriftlicher Zustimmung der Eltern. Ein Gruppenfoto, auf dem niemand erkennbar ist, ist weniger heikel, aber die Zustimmung bleibt die sichere Regel.</p><p>Ich kann das Einverständnisformular vorbereiten.</p>"},
+   s:{fr:"Sources : RGPD et droit à l'image · procédure interne « Photos » (données de démonstration)",de:"Quellen: DSGVO und Recht am eigenen Bild · interne Prozedur „Fotos“ (Demo-Daten)"}},
+  {q:{fr:"Le site de la commune doit-il être accessible ?",de:"Muss die Website der Gemeinde barrierefrei sein?"},
+   a:{fr:"<p>Oui. Les sites et applications des organismes publics doivent respecter les règles européennes d'accessibilité : textes alternatifs, contrastes, documents lisibles.</p><p>Je signale ce qui manque avant chaque publication.</p>",de:"<p>Ja. Websites und Apps öffentlicher Stellen müssen die europäischen Regeln zur Barrierefreiheit einhalten: Alternativtexte, Kontraste, lesbare Dokumente.</p><p>Ich melde vor jeder Veröffentlichung, was fehlt.</p>"},
+   s:{fr:"Source : directive (UE) 2016/2102 relative à l'accessibilité des sites internet et applications mobiles des organismes du secteur public",de:"Quelle: Richtlinie (EU) 2016/2102 über den barrierefreien Zugang zu Websites und mobilen Anwendungen öffentlicher Stellen"}},
+  {q:{fr:"Comment dire cette décision en langage clair ?",de:"Wie sage ich diesen Beschluss in einfacher Sprache?"},
+   a:{fr:"<p>Phrase courte, ce qui change pour l'habitant, la date, où se renseigner. Par exemple : « Dès lundi, la rue de l'Église est fermée pendant 3 semaines. Déviation par la rue Neuve. »</p>",de:"<p>Kurzer Satz, was sich für die Bürger ändert, das Datum, wo man sich informiert. Zum Beispiel: „Ab Montag ist die Kirchstraße 3 Wochen gesperrt. Umleitung über die Neustraße.“</p>"},
+   s:{fr:"Source : charte éditoriale de la commune (données de démonstration)",de:"Quelle: Redaktionscharta der Gemeinde (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"iA.Smartweb",by:"IMIO",d:{fr:"Actualités et agenda du site, publiés après validation.",de:"Meldungen und Terminkalender der Website, nach Freigabe veröffentlicht."}},
+  {l:"c",n:"Facebook · Instagram",by:"Meta",d:{fr:"Publication planifiée, commentaires et messages privés via l'API de Meta.",de:"Geplante Beiträge, Kommentare und Direktnachrichten über die Meta-API."}},
+  {l:"c",n:"LinkedIn",by:"Microsoft",d:{fr:"Page de la commune : offres d'emploi, projets.",de:"Seite der Gemeinde: Stellenangebote, Projekte."}},
+  {l:"c",n:"Metricool",by:{fr:"outil de planification",de:"Planungswerkzeug"},d:{fr:"File de publication multi-réseaux, déjà utilisée par le Content Studio bits & bots.",de:"Veröffentlichungswarteschlange für mehrere Netzwerke, schon im bits & bots Content Studio im Einsatz."}},
+  {l:"c",n:{fr:"Newsletter",de:"Newsletter"},by:{fr:"Brevo, Mailchimp ou autre",de:"Brevo, Mailchimp oder andere"},d:{fr:"Lettre d'information composée à partir des actualités de la semaine.",de:"Newsletter aus den Meldungen der Woche zusammengestellt."}},
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Demandes de presse, agenda du collège et des événements.",de:"Presseanfragen, Kalender des Kollegiums und der Veranstaltungen."}},
+  {l:"e",n:"iA.Délib",by:"IMIO",d:{fr:"Décisions du collège et du conseil comme point de départ des messages. Accès à confirmer avec IMIO.",de:"Beschlüsse von Kollegium und Gemeinderat als Ausgangspunkt der Nachrichten. Zugang mit IMIO zu klären."}},
+  {l:"e",n:"Wallonie en poche",by:{fr:"application d'information communale",de:"kommunale Info-App"},d:{fr:"Notifications aux habitants. Couplage à voir avec l'éditeur.",de:"Benachrichtigungen an die Bürger. Kopplung mit dem Anbieter abzuklären."}},
+  {l:"e",n:{fr:"Écrans et panneaux d'information",de:"Info-Bildschirme und Anzeigetafeln"},by:{fr:"selon le fournisseur",de:"je nach Anbieter"},d:{fr:"Textes courts adaptés au format de l'écran.",de:"Kurztexte im Format des Bildschirms."}},
+  {l:"e",n:"Canva",by:"Canva",d:{fr:"Gabarits aux couleurs de la commune, remplis automatiquement.",de:"Vorlagen in den Farben der Gemeinde, automatisch befüllt."}},
+  {l:"g",n:"BE-Alert",by:{fr:"Centre de crise national",de:"Nationales Krisenzentrum"},d:{fr:"Alerte à la population. Nous préparons le message, l'envoi se fait dans BE-Alert.",de:"Warnung der Bevölkerung. Wir bereiten die Nachricht vor, der Versand erfolgt in BE-Alert."}},
+  {l:"g",n:{fr:"Imprimeur du bulletin",de:"Druckerei des Gemeindeblatts"},by:{fr:"prestataire",de:"Dienstleister"},d:{fr:"Textes et photos livrés au format de la maquette.",de:"Texte und Fotos im Format des Layouts geliefert."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Valider en déplacement",de:"Unterwegs freigeben"},d:{fr:"Publications en attente : valider, corriger, reporter.",de:"Wartende Beiträge: freigeben, korrigieren, verschieben."}},
+  {i:"var(--rose)",t:{fr:"Photo d'événement",de:"Foto von der Veranstaltung"},d:{fr:"Photo prise sur place, légende FR et DE proposée, accord noté.",de:"Foto vor Ort, Bildunterschrift FR und DE vorgeschlagen, Einverständnis vermerkt."}},
+  {i:"var(--jaune)",t:{fr:"Commentaires",de:"Kommentare"},d:{fr:"Réponses proposées, commentaires injurieux signalés.",de:"Antwortvorschläge, beleidigende Kommentare markiert."}},
+  {i:"var(--frais)",t:{fr:"Calendrier éditorial",de:"Redaktionskalender"},d:{fr:"Ce qui sort aujourd'hui, ce qui attend.",de:"Was heute rausgeht, was wartet."}},
+  {i:"var(--rose)",t:{fr:"Alerte rapide",de:"Schnellwarnung"},d:{fr:"Message de crise préparé pour tous les canaux en 1 minute.",de:"Krisenmeldung für alle Kanäle in 1 Minute vorbereitet."}},
+  {i:"var(--jaune)",t:{fr:"Assistant éditorial",de:"Redaktionsassistent"},d:{fr:"Charte, règles et ton de la commune, avec la source.",de:"Charta, Regeln und Ton der Gemeinde, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Aucun mot de passe sur le téléphone",de:"Keine Passwörter auf dem Handy"},d:{fr:"Les comptes des réseaux restent liés à la commune, pas à l'appareil.",de:"Die Netzwerk-Konten bleiben an die Gemeinde gebunden, nicht an das Gerät."}}],
+ PHONE:{bar:{fr:"Samedi · 14 h 20",de:"Samstag · 14:20"},hello:{fr:"Marché de Noël",de:"Weihnachtsmarkt"},
+  cards:[{b:{fr:"3 publications attendent votre validation",de:"3 Beiträge warten auf Freigabe"},p:{fr:"Travaux, conseil, marché",de:"Baustelle, Gemeinderat, Markt"},btn:[[{fr:"Valider",de:"Freigeben"},1],[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Photo en direct",de:"Foto live"},p:{fr:"Légende FR et DE proposée",de:"Bildunterschrift FR und DE vorgeschlagen"},btn:[[{fr:"Photo",de:"Foto"},1]]},
+   {b:{fr:"5 nouveaux commentaires",de:"5 neue Kommentare"},p:{fr:"2 réponses proposées",de:"2 Antworten vorgeschlagen"},btn:[[{fr:"Répondre",de:"Antworten"},0]]},
+   {b:{fr:"Alerte rapide",de:"Schnellwarnung"},p:{fr:"Message pour tous les canaux",de:"Nachricht für alle Kanäle"},btn:[[{fr:"Préparer",de:"Vorbereiten"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigabe"},{fr:"Réponses",de:"Antworten"},{fr:"Agenda",de:"Kalender"}]},
+ LOAD:[
+  [0,{fr:"Adapter un message à chaque canal",de:"Eine Nachricht für jeden Kanal anpassen"},{fr:"Versions site, réseaux, app, écrans",de:"Fassungen für Website, Netzwerke, App, Bildschirme"},{fr:"Le message de départ",de:"Die Ausgangsnachricht"}],
+  [0,{fr:"Traduire FR et DE",de:"FR und DE übersetzen"},{fr:"Traduction dans le ton de la commune",de:"Übersetzung im Ton der Gemeinde"},{fr:"La relecture",de:"Das Gegenlesen"}],
+  [0,{fr:"Trier commentaires et messages privés",de:"Kommentare und Direktnachrichten sortieren"},{fr:"Classement, réponses proposées, signalements",de:"Zuordnung, Antwortvorschläge, Markierungen"},{fr:"Les réponses sensibles",de:"Die heiklen Antworten"}],
+  [1,{fr:"Rédiger le bulletin communal",de:"Das Gemeindeblatt schreiben"},{fr:"Brouillons à partir des décisions et de l'agenda",de:"Entwürfe aus Beschlüssen und Terminkalender"},{fr:"L'angle et la plume",de:"Blickwinkel und Feder"}],
+  [1,{fr:"Planifier et publier",de:"Planen und veröffentlichen"},{fr:"Calendrier, horaires, rappels",de:"Kalender, Uhrzeiten, Erinnerungen"},{fr:"Les arbitrages",de:"Die Abwägungen"}],
+  [1,{fr:"Vérifier accessibilité et droit à l'image",de:"Barrierefreiheit und Bildrechte prüfen"},{fr:"Contrôle avant publication",de:"Prüfung vor der Veröffentlichung"},{fr:"La décision",de:"Die Entscheidung"}],
+  [2,{fr:"Créer les visuels",de:"Bilder gestalten"},{fr:"Gabarits à la charte de la commune",de:"Vorlagen nach der Charta der Gemeinde"},{fr:"Le choix et la photo",de:"Die Auswahl und das Foto"}],
+  [3,{fr:"Stratégie, crise, relation au collège",de:"Strategie, Krise, Draht zum Kollegium"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+}};
+function loadProfile(id){
+ const P=PROF[id];
+ ({TASKS0,DEADL,RDV,QA,INTS,MOB,LOAD,PHONE,PM}=P);
+ ["fr","de"].forEach(l=>{Object.assign(T[l],P.t[l]);LOAD_T[l].keep=P.keep[l];});
+}
+
+/* ---------- Zustand ---------- */
+let lang=(new URLSearchParams(location.search).get("lang")==="de")?"de":"fr";
+let S;
+/* ?kiosque=1 ou #kiosque : mode salon. Cache le bouton Design et les profils pas encore prêts. */
+const KIOSK=new URLSearchParams(location.search).get("kiosque")==="1"||location.hash==="#kiosque";
+document.body.classList.toggle("kiosk",KIOSK);
+let ds=new URLSearchParams(location.search).get("ds")||(()=>{try{return localStorage.getItem("nm-ds")}catch(e){return null}})()||"bb";
+/* 3 designs : bb (charte partout), mix (charte pour l'accueil et l'immersion, neutre pour la plateforme), neutre. */
+function applyDs(){const eff=ds==="mix"?((S&&S.view==="pf")?"neutre":"bb"):ds;document.getElementById("ds-bb").media=eff==="bb"?"all":"not all";document.getElementById("ds-neutre").media=eff==="neutre"?"all":"not all";const b=document.getElementById("b-ds");if(b)b.textContent=(lang==="fr"?"Design : ":"Design: ")+(ds==="bb"?"bits & bots":ds==="mix"?(lang==="fr"?"mélange":"gemischt"):(lang==="fr"?"neutre":"neutral"));try{localStorage.setItem("nm-ds",ds)}catch(e){}}
+function fresh(){S={view:"pick",tab:"dash",tasks:JSON.parse(JSON.stringify(TASKS0)),kpi0:PM.kpiV[0],cards:PM.kpiV[2],mails:PM.kpiV[3],log:[Object.assign({t:"07:02"},PM.log0)],qa:null,tour:-1};}
+fresh();
+const $=s=>document.querySelector(s);
+const nb=x=>typeof x==="string"?x.replace(/ ([:;?!»])/g,"\u00a0$1").replace(/« /g,"«\u00a0"):x;
+const L=o=>nb(typeof o==="string"?o:o[lang]);
+const t=k=>nb(T[lang][k]);
+function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),3600);}
+function now(){const d=new Date();return String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");}
+
+function band(){document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
+ $("#b-fr").classList.toggle("on",lang==="fr");$("#b-de").classList.toggle("on",lang==="de");$("#b-fr").setAttribute("aria-pressed",lang==="fr");$("#b-de").setAttribute("aria-pressed",lang==="de");
+ $("#b-tour").hidden=S.view!=="pf";applyDs();document.documentElement.lang=lang;setBandH();}
+
+/* ---------- Ansichten ---------- */
+function vPick(){
+ return `<section class="demo-pick"><span class="shape s1" aria-hidden="true"></span><span class="shape s2" aria-hidden="true"></span><h1 class="serif">${t("pickTitle")}</h1><p class="lead">${t("pickLead")}</p>
+ <div class="demo-groups">${GROUPS.map((g,gi)=>({g,gi,p:g.p.filter(p=>!KIOSK||PROF[p[0]])})).filter(x=>x.p.length).map(({g,gi,p:gp})=>`<div class="demo-group"><h2>${gi+1} · ${g[lang]}</h2>
+ ${gp.map(p=>`<button class="demo-prof ${PROF[p[0]]?"live":""}" data-prof="${p[0]}"><span class="n">${p[0]}</span><span class="t">${lang==="fr"?p[1]:p[2]}<br><span class="s">${PROF[p[0]]?t("live"):t("soon")}</span></span></button>`).join("")}</div>`).join("")}</div>
+ <p class="foot">${t("pickFoot")}</p></section>`;}
+function vWelcome(){
+ return `<section class="demo-stage"><span class="dot d1" aria-hidden="true"></span><span class="dot d2" aria-hidden="true"></span><div class="inner"><div class="kicker">${t("wKicker")}</div>
+ <h1 class="serif">${t("wTitle")}</h1><p class="big">${t("wText")}</p>
+ <button class="btn lime big" id="go-imm">${t("wGo")} →</button></div></section>`;}
+function vImm(){
+ return `<section class="demo-stage"><div class="inner"><div class="demo-imm-line out" id="imm-line"></div><div class="demo-imm-meta" id="imm-meta"></div></div>
+ <div class="demo-bar" id="imm-bar"></div><button class="btn ghost demo-skip" id="imm-skip">${t("skip")} →</button></section>`;}
+function vPf(){
+ const n=T[lang].nav, open=S.tasks.length;
+ const nav=[["dash","",n.dash],["tasks","",n.tasks,open],["ask","",n.ask],["dl","",n.dl],["int","",n.int],["mob","",n.mob],["load","",n.load],["sec","",n.sec]];
+ let main="";
+ if(S.tab==="dash")main=dash();
+ if(S.tab==="tasks")main=`<div class="pf-head"><h1>${n.tasks}</h1></div>${tasksPanel()}`;
+ if(S.tab==="ask")main=`<div class="pf-head"><h1>${n.ask}</h1></div>${askPanel()}`;
+ if(S.tab==="dl")main=`<div class="pf-head"><h1>${n.dl}</h1></div>${dlPanel()}`;
+ if(S.tab==="int")main=intView();
+ if(S.tab==="mob")main=mobView();
+ if(S.tab==="load")main=loadView();
+ if(S.tab==="sec")main=secView();
+ return `<div class="pf"><aside class="pf-side"><div class="pf-brand"><div class="sigle">${PM.sigle}</div><div><b>${t("wKicker")}</b><small>${t("pfSub")}</small></div></div>
+ ${nav.map(x=>`<button class="pf-nav ${S.tab===x[0]?"on":""}" data-tab="${x[0]}"${S.tab===x[0]?' aria-current="page"':""}><span class="ic"></span>${x[2]}${x[3]?`<span class="cnt">${x[3]}</span>`:""}</button>`).join("")}
+ <div class="sep"></div><button class="btn lime cta side" data-cta="1">${L(CTA.btn)}</button><button class="pf-nav" id="to-pick"><span class="ic"></span>${n.prof}</button></aside>
+ <main class="pf-main">${main}</main></div>`;}
+function dash(){
+ const k=T[lang].kpi, done=TASKS0.length-S.tasks.length;
+ const vals=[S.kpi0-(S.tasks.find(x=>x.id==="t1")?0:1),PM.kpiV[1],S.cards,S.mails];
+ const d=new Date().toLocaleDateString(lang==="fr"?"fr-BE":"de-BE",{weekday:"long",day:"numeric",month:"long"});
+ return `<div class="pf-head"><div><div class="muted">${d} · ${t("today")}</div><h1 class="serif">${t("hello")}</h1></div><span class="grow"></span><button class="btn lime cta" data-cta="1">${L(CTA.btn)}</button>${done?`<span class="chip acc">${done} ${lang==="fr"?"envoyé(s)":"gesendet"}</span>`:""}</div>
+ <div class="kpis" id="kpis">${k.map((x,i)=>`<div class="kpi ${i===0?"hi":""}"><div class="l">${x[0]}</div><div class="v">${vals[i]}</div><div class="h">${x[1]}</div></div>`).join("")}</div>
+ <div class="grid2"><div>${tasksPanel()}${logPanel()}</div><div>${askPanel()}${dlPanel()}${rdvPanel()}</div></div>`;}
+function tasksPanel(){
+ return `<div class="panel" id="p-tasks"><h2>${t("tasksTitle")}</h2>${S.tasks.map(x=>`<div class="task" id="${x.id}">
+ <div><span class="chip">${L(x.chip[1])}</span> <span class="t">${L(x.t)}</span></div><span class="chip acc">${t("prepared")}</span>
+ <div class="m">${L(x.m)}</div><div class="ai">${L(x.ai)}</div>
+ <div class="acts"><button class="btn pri" data-val="${x.id}">${t("validate")}</button><button class="btn" data-edit="1">${t("edit")}</button><button class="btn" data-open="1">${t("open")}</button></div></div>`).join("")}</div>`;}
+function askPanel(){
+ const a=S.qa;
+ return `<div class="panel" id="p-ask"><h2>${t("askTitle")}</h2>
+ <div class="ask"><input id="ask-in" aria-label="${t("askPh")}" placeholder="${t("askPh")}" enterkeyhint="send" autocomplete="off"><button class="btn pri" id="ask-go">${t("askBtn")}</button></div>
+ <div class="sugg">${QA.map((q,i)=>`<button data-q="${i}">${L(q.q)}</button>`).join("")}</div>
+ ${a?`<div class="answer"><b>${L(QA[a.i].q)}</b><div id="ans-body" aria-live="polite" class="${a.typing?"typing":""}">${a.typing?"":L(QA[a.i].a)}</div>${a.typing?"":`<div class="src">${L(QA[a.i].s)}</div>`}</div>`:""}
+ <div class="src muted" style="font-size:13px;margin-top:8px">${t("askNote")}</div></div>`;}
+function dlPanel(){
+ return `<div class="panel" id="p-dl"><h2>${t("dlTitle")}</h2>${DEADL.map(x=>`<div class="deadline"><span class="d ${x.c}">${L(x.d)}</span><div class="x"><b>${L(x.t)}</b><small>${L(x.s)}</small></div><button class="btn" data-edit="1">${t("validate").split(" ")[0]}</button></div>`).join("")}</div>`;}
+function rdvPanel(){
+ return `<div class="panel"><h2>${t("rdvTitle")}</h2>${RDV.map(r=>`<div class="rdv"><time>${r[0]}</time><span style="flex:1">${L(r[1])}</span><span class="chip ${r[2]==="ok"?"":"acc"}" style="${r[2]==="ok"?"":"background:var(--rose)"}">${r[3]?L(r[3]):(r[2]==="ok"?(lang==="fr"?"complet":"vollständig"):(lang==="fr"?"1 pièce":"1 Beleg"))}</span></div>`).join("")}</div>`;}
+function logPanel(){
+ return `<div class="panel" id="p-log"><h2>${t("logTitle")}</h2><div class="log">${S.log.slice().reverse().map(l=>`<div><time>${l.t}</time><span>${l[lang]}</span></div>`).join("")}</div></div>`;}
+function intView(){
+ const lv=T[lang].lvl,st=T[lang].st,cls={c:"acc",e:"",g:""};
+ return `<div class="pf-head"><div><h1>${t("intTitle")}</h1><div class="muted">${t("intLead")}</div></div></div>
+ ${["c","e","g"].map((l,i)=>`<div class="int-lvl"><h2>${lv[i][0]}</h2><div class="muted">${lv[i][1]}</div><div class="int-grid">
+ ${INTS.filter(x=>x.l===l).map(x=>`<div class="int"><div class="top"><b>${L(x.n)}</b><span class="chip ${cls[l]}">${st[l]}</span></div><div class="by">${L(x.by)}</div><p>${L(x.d)}</p></div>`).join("")}</div></div>`).join("")}`;}
+function mobView(){
+ const P=PHONE;
+ return `<div class="pf-head"><div><h1>${t("mobTitle")}</h1><div class="muted">${t("mobLead")}</div></div></div>
+ <div class="mob"><div class="phone"><div class="scr"><div class="bar"><small>${L(P.bar)}</small><div style="font-size:20px;font-weight:700">${L(P.hello)}</div></div>
+ <div class="body">${P.cards.map(c=>`<div class="card"><b>${L(c.b)}</b>${L(c.p)}<div class="row">${c.btn.map(x=>`<button class="${x[1]?"pri":""}" data-edit="1">${L(x[0])}</button>`).join("")}</div></div>`).join("")}</div>
+ <div class="tabs">${P.tabs.map((x,i)=>`<span class="${i?"":"on"}">${L(x)}</span>`).join("")}</div></div></div>
+ <div class="feat">${MOB.map(m=>`<div class="int"><b><i style="background:${m.i}"></i>${L(m.t)}</b><p>${L(m.d)}</p></div>`).join("")}</div></div>`;}
+
+/* ---------- Render + Ereignisse ---------- */
+function render(){
+ const v={pick:vPick,welcome:vWelcome,imm:vImm,pf:vPf}[S.view]();
+ $("#app").innerHTML=v;band();
+ if(S.view==="imm")runImm();
+ if(S.tour>=0)showTour();
+}
+let immTimers=[];
+function runImm(){
+ immTimers.forEach(clearTimeout);immTimers=[];
+ const lines=T[lang].imm;
+ /* Durée par phrase selon sa longueur : 0,8 s + 38 ms par caractère, entre 3,2 et 4,4 s. */
+ const durs=lines.map(l=>Math.min(4400,Math.max(3200,800+38*l[0].length))),total=durs.reduce((a,b)=>a+b,0),starts=durs.map((d,i)=>durs.slice(0,i).reduce((a,b)=>a+b,0));
+ const bar=$("#imm-bar");bar.style.transition="none";bar.style.width="0";
+ requestAnimationFrame(()=>{bar.style.transition=`width ${total}ms linear`;bar.style.width="100%";});
+ lines.forEach((ln,i)=>immTimers.push(setTimeout(()=>{
+  const el=$("#imm-line");if(!el)return;el.classList.add("out");
+  setTimeout(()=>{if(!$("#imm-meta"))return;el.textContent=ln[0];el.classList.remove("out");$("#imm-meta").innerHTML=ln[1].map((m,j)=>`<span style="animation-delay:${.3+j*.25}s">${m}</span>`).join("");},450);
+ },starts[i])));
+ immTimers.push(setTimeout(()=>enterPf(true),total+400));
+}
+function enterPf(withTour){immTimers.forEach(clearTimeout);S.view="pf";S.tab="dash";S.tour=withTour?0:-1;render();scrollTo(0,0);}
+
+const TOUR_TARGET=["#kpis","#t1","#p-ask","#p-dl","#p-log"];
+function showTour(){
+ document.querySelectorAll(".demo-spot").forEach(e=>e.classList.remove("demo-spot"));
+ document.querySelector(".demo-tour")?.remove();
+ if(S.tour<0)return;
+ if(S.tab!=="dash"){S.tab="dash";render();return;}
+ const st=T[lang].tour[S.tour],tg=$(TOUR_TARGET[S.tour]);
+ if(tg){tg.classList.add("demo-spot");tg.scrollIntoView({behavior:"smooth",block:"center"});}
+ const last=S.tour===T[lang].tour.length-1;
+ const box=document.createElement("div");box.className="demo-tour";box.setAttribute("role","dialog");box.setAttribute("aria-live","polite");
+ box.innerHTML=`<div class="step">${S.tour+1} / ${T[lang].tour.length}</div><h3>${st[0]}</h3><p>${st[1]}</p>
+ <div class="acts"><button class="btn" id="tour-free">${t("free")}</button>${last?`<button class="btn pri" id="tour-int">${T[lang].nav.int} →</button>`:`<button class="btn pri" id="tour-next">${t("next")} →</button>`}</div>`;
+ document.body.appendChild(box);
+}
+function endTour(){S.tour=-1;showTour();}
+
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.cta){ctaOpen();return;}
+ if(b.id==="cta-x"){$("#cta")?.remove();return;}
+ if(b.id==="b-ds"){ds={bb:"mix",mix:"neutre",neutre:"bb"}[ds]||"bb";applyDs();return;}
+ if(b.id==="b-fr"||b.id==="b-de"){lang=b.id==="b-fr"?"fr":"de";render();return;}
+ if(b.id==="b-reset"){fresh();immTimers.forEach(clearTimeout);document.querySelector(".demo-tour")?.remove();render();return;}
+ if(b.id==="b-tour"){S.tab="dash";S.tour=0;render();return;}
+ if(b.dataset.prof){const id=+b.dataset.prof;if(PROF[id]){loadProfile(id);fresh();S.view="welcome";render();scrollTo(0,0);}else toast(t("soonToast"));return;}
+ if(b.id==="go-imm"){S.view="imm";render();return;}
+ if(b.id==="imm-skip"){enterPf(true);return;}
+ if(b.id==="to-pick"){endTour();S.view="pick";render();return;}
+ if(b.dataset.tab){endTour();S.tab=b.dataset.tab;render();return;}
+ if(b.id==="tour-next"){S.tour++;showTour();return;}
+ if(b.id==="tour-free"){endTour();return;}
+ if(b.id==="tour-int"){endTour();S.tab="int";render();return;}
+ if(b.dataset.val){
+  const id=b.dataset.val,el=document.getElementById(id),task=S.tasks.find(x=>x.id===id);
+  el.classList.add("gone");
+  setTimeout(()=>{S.tasks=S.tasks.filter(x=>x.id!==id);
+   S.log.push({t:now(),fr:"Validé et envoyé : "+task.t.fr,de:"Freigegeben und gesendet: "+task.t.de});
+   const tour=S.tour;render();if(tour===1){S.tour=2;showTour();}},380);
+  toast(t("validated"));return;}
+ if(b.dataset.edit){toast(t("edited"));return;}
+ if(b.dataset.open){toast(t("opened"));return;}
+ if(b.dataset.q!==undefined||b.id==="ask-go"){
+  let i=b.dataset.q!==undefined?+b.dataset.q:0;
+  if(b.id==="ask-go"){const v=($("#ask-in").value||"").toLowerCase();i=/carte|karte|eid/.test(v)?1:/notai|notar|décès|sterbe/.test(v)?2:0;}
+  S.qa={i,typing:true};const tour=S.tour;rerenderKeep();
+  setTimeout(()=>{S.qa={i,typing:false};rerenderKeep();},1400);return;}
+});
+function rerenderKeep(){const y=scrollY,tour=S.tour;$("#app").innerHTML=vPf();band();if(tour>=0){const tg=$(TOUR_TARGET[tour]);tg&&tg.classList.add("demo-spot");}scrollTo(0,y);}
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="ask-in")$("#ask-go").click();if(e.key==="Escape")$("#cta")?.remove();});
+
+/* Messe: nach 90 s ohne Aktivität zurück zur Profilwahl */
+let idleT,warnT;
+/* Après 80 s sans activité : avertissement visible, retour à l'accueil 10 s plus tard sauf si le visiteur touche l'écran. */
+function idle(){clearTimeout(idleT);clearTimeout(warnT);$("#idle-warn").hidden=true;
+ warnT=setTimeout(()=>{if(S.view==="pick")return;$("#idle-txt").textContent=lang==="fr"?"Vous êtes toujours là ? Retour à l'accueil dans 10 secondes.":"Sind Sie noch da? In 10 Sekunden geht es zurück zum Start.";$("#idle-stay").textContent=lang==="fr"?"Je continue":"Weiter";$("#idle-warn").hidden=false;},80000);
+ idleT=setTimeout(()=>{$("#idle-warn").hidden=true;if(S.view!=="pick"){$("#cta")?.remove();immTimers.forEach(clearTimeout);fresh();document.querySelector(".demo-tour")?.remove();render();}},90000);}
+["click","touchstart","keydown","scroll"].forEach(ev=>addEventListener(ev,idle,{passive:true}));idle();
+
+const setBandH=()=>document.documentElement.style.setProperty("--bandH",document.querySelector(".demo-band").offsetHeight+"px");
+addEventListener("resize",setBandH);
+render();setBandH();
+</script>
+</body>
+</html>

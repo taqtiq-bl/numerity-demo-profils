@@ -1,0 +1,35 @@
+# Démo Numerity par profils (bits & bots)
+
+Démo pour les tablettes du stand bits & bots au salon Numerity (Liège, 26 janvier 2027).
+Profils actifs : 1 Population & État civil, 2 Accueil citoyen, 3 Communication. Les profils 4 à 20 sont « Bientôt ».
+
+Tout est fictif (commune inspirée de La Calamine / Kelmis). Aucune action ne quitte l'écran.
+
+## Ouvrir la démo
+`index.html` contient toute la démo, sans build. L'ouvrir dans un navigateur suffit.
+
+## Paramètres d'adresse
+- `?lang=fr` / `?lang=de` : langue (FR par défaut).
+- `?ds=bb` / `?ds=clair` / `?ds=mix` : design. bits & bots (par défaut), clair (charte sur fond blanc), ou mélange (bits & bots pour l'accueil, clair pour la plateforme).
+- `?kiosque=1` ou `#kiosque` : mode salon. Cache le bouton Design et les profils pas encore prêts.
+
+## Dossiers
+- `index.html` : la démo.
+- `skill/SKILL.md` : la méthode pour ajouter un profil (skill « numerity-profil-demo »).
+- `propositions-dashboard/` : les 3 pistes de tableau de bord du 17/12. La piste B « Un dossier à la fois » a été retenue le 18/12.
+- `versions/` : versions précédentes, gardées en sauvegarde (dont l'original de Boris du 17/12).
+- `captures/` : captures de contrôle.
+- `logo-ivoire.png`, `logo-vert.png` : logo officiel extrait de la charte (pas redessiné).
+
+## Structure du code (dans index.html)
+- `T` : textes de l'interface, FR et DE.
+- `GROUPS` : les 20 profils (numéros fixes).
+- `PROF[id]` : données d'un profil (TASKS0, DEADL, RDV, QA, INTS, MOB, LOAD, PHONE, PM, t, keep). Un profil est actif dès que `PROF[id]` existe.
+- `SHEETS[id]` : la feuille de chaque dossier du tableau de bord (ce qui a été vérifié, ce qui est proposé).
+- `SEC_P[id]` : les textes de la page Sécurité propres à chaque profil.
+- `loadProfile(id)` charge un profil ; `fresh()` remet l'état à zéro.
+- Feuilles de style : `#ds-bb` (charte bits & bots), `#ds-clair` (se superpose à la première), `#ui-common` (tailles et tablette).
+- Formulaire PDF : leads stockés seulement dans le navigateur de l'appareil (clé `nm-leads`).
+
+## À confirmer (Boris)
+Promesses de la page Sécurité (hébergement UE, itsme, documents DPO), délai de 6 mois pour le mariage, FixMyStreet pour une commune germanophone, Wallonie en poche, nom allemand de la BAEC.
