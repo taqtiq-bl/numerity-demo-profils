@@ -593,7 +593,9 @@ const SEC_P={
 8:{fr:{lead:"Les dossiers sociaux sont parmi les plus sensibles. Ils restent en Europe, dans une base dédiée au CPAS, séparée de celle de la commune.",flow:["Logiciel social, courrier, partenaires","Espace de travail (UE, base dédiée au CPAS)","Validation par la direction","Comité, bénéficiaires, SPP"],never:"Rapports sociaux et données de santé : accès limité aux personnes tenues au secret professionnel, jamais réutilisés ni partagés avec la commune.",role:"Droits par rôle : direction, assistants sociaux, président, membres du comité"},
    de:{lead:"Sozialakten gehören zu den sensibelsten Daten. Sie bleiben in Europa, in einer eigenen Datenbank für das ÖSHZ, getrennt von der Gemeinde.",flow:["Sozialsoftware, Post, Partner","Arbeitsumgebung (EU, eigene Datenbank des ÖSHZ)","Freigabe durch die Leitung","Ausschuss, Antragsteller, ÖPD"],never:"Sozialberichte und Gesundheitsdaten: Zugriff nur für Personen mit Berufsgeheimnis, nie anders genutzt oder mit der Gemeinde geteilt.",role:"Rechte je Rolle: Leitung, Sozialarbeiter, Präsident, Ausschussmitglieder"}},
 9:{fr:{lead:"Courriers des citoyens et notes du bourgmestre restent en Europe, dans une base dédiée à votre commune. Rien ne part sans votre signature.",flow:["Courrier, agenda, services","Espace de travail (UE, base dédiée)","Signature du bourgmestre","Citoyens, services, police"],never:"Données des citoyens et rapports de police : accès limité à vous et à votre secrétariat, jamais réutilisés à d'autres fins.",role:"Droits par rôle : bourgmestre, secrétariat du bourgmestre, direction générale"},
-   de:{lead:"Bürgerbriefe und Vermerke des Bürgermeisters bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Ihre Unterschrift raus.",flow:["Post, Kalender, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Unterschrift des Bürgermeisters","Bürger, Dienste, Polizei"],never:"Bürgerdaten und Polizeiberichte: Zugriff nur für Sie und Ihr Sekretariat, nie anders genutzt.",role:"Rechte je Rolle: Bürgermeister, Sekretariat des Bürgermeisters, Generaldirektion"}}};
+   de:{lead:"Bürgerbriefe und Vermerke des Bürgermeisters bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Ihre Unterschrift raus.",flow:["Post, Kalender, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Unterschrift des Bürgermeisters","Bürger, Dienste, Polizei"],never:"Bürgerdaten und Polizeiberichte: Zugriff nur für Sie und Ihr Sekretariat, nie anders genutzt.",role:"Rechte je Rolle: Bürgermeister, Sekretariat des Bürgermeisters, Generaldirektion"}},
+10:{fr:{lead:"Signalements des habitants et dossiers de l'échevine restent en Europe, dans une base dédiée à votre commune. Rien ne part sans votre accord.",flow:["Courrier, signalements, services","Espace de travail (UE, base dédiée)","Accord de l'échevine","Collège, conseil, habitants"],never:"Coordonnées des habitants : utilisées pour leur répondre, jamais réutilisées à d'autres fins.",role:"Droits par rôle : échevine, service travaux, direction générale"},
+   de:{lead:"Bürgermeldungen und Akten der Schöffin bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Ihre Zustimmung raus.",flow:["Post, Meldungen, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Schöffin","Kollegium, Gemeinderat, Bürger"],never:"Kontaktdaten der Bürger: nur für die Antwort genutzt, nie anders verwendet.",role:"Rechte je Rolle: Schöffin, Bauamt, Generaldirektion"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -690,7 +692,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 avis attendu",de:"1 Stellungnahme ausstehend"},c:[["Avis de la zone de police reçu","Stellungnahme der Polizeizone eingegangen"],["Parcours et horaires arrêtés","Strecke und Zeiten festgelegt"],["Avis de la zone de secours pas encore reçu","Stellungnahme der Hilfeleistungszone fehlt noch",1]],p:{fr:"Rappel courtois à la zone de secours, avant la coordination de jeudi.",de:"Freundliche Erinnerung an die Hilfeleistungszone vor der Koordination am Donnerstag."},go:{fr:"Relancer la zone de secours",de:"Hilfeleistungszone erinnern"}},
  t3:{s:"ok",st:{fr:"Réponses prêtes",de:"Antworten bereit"},c:[["12 lettres classées par sujet","12 Briefe nach Thema zugeordnet"],["Service concerné prévenu pour chacune","Zuständiger Dienst jeweils informiert"],["2 demandes de rendez-vous","2 Terminanfragen"]],p:{fr:"10 réponses à votre nom, à relire. 2 rendez-vous proposés dans votre agenda.",de:"10 Antworten in Ihrem Namen, zum Gegenlesen. 2 Termine in Ihrem Kalender vorgeschlagen."}},
  t4:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["15 points, une page chacun","15 Punkte, je eine Seite"],["2 points sensibles signalés","2 heikle Punkte markiert"],["Vos 3 questions ont une réponse","Ihre 3 Fragen sind beantwortet"]],p:{fr:"Note de la direction générale, à lire avant la séance de 9 h.",de:"Vermerk der Generaldirektion, vor der Sitzung um 9 Uhr zu lesen."},go:{fr:"Marquer comme lue",de:"Als gelesen markieren"}},
- t5:{s:"ok",st:{fr:"Cérémonie prête",de:"Zeremonie vorbereitet"},c:[["Noms et témoins vérifiés avec l'état civil","Namen und Trauzeugen mit dem Standesamt geprüft"],["Déroulé de la cérémonie","Ablauf der Zeremonie"],["Mot d'accueil en FR et DE","Begrüßungsworte auf FR und DE"]],p:{fr:"Mot d'accueil à relire, imprimé pour 11 h.",de:"Begrüßungsworte zum Gegenlesen, für 11 Uhr ausgedruckt."}}}};
+ t5:{s:"ok",st:{fr:"Cérémonie prête",de:"Zeremonie vorbereitet"},c:[["Noms et témoins vérifiés avec l'état civil","Namen und Trauzeugen mit dem Standesamt geprüft"],["Déroulé de la cérémonie","Ablauf der Zeremonie"],["Mot d'accueil en FR et DE","Begrüßungsworte auf FR und DE"]],p:{fr:"Mot d'accueil à relire, imprimé pour 11 h.",de:"Begrüßungsworte zum Gegenlesen, für 11 Uhr ausgedruckt."}}},
+10:{t1:{s:"ok",st:{fr:"Réponse prête",de:"Antwort bereit"},c:[["38 pannes signalées en 2026, 31 réparées","38 Störungen 2026 gemeldet, 31 behoben"],["7 en attente du gestionnaire de réseau","7 warten auf den Netzbetreiber"],["Texte en français et en allemand","Text auf Französisch und Deutsch"]],p:{fr:"Réponse transmise au conseiller et jointe aux pièces du conseil du 8 février.",de:"Antwort an das Ratsmitglied übermittelt und den Unterlagen des Gemeinderats vom 8. Februar beigefügt."},go:{fr:"Valider la réponse",de:"Antwort freigeben"}},
+ t2:{s:"half",st:{fr:"1 avis attendu",de:"1 Gutachten ausstehend"},c:[["Projet de délibération rédigé","Beschlussentwurf verfasst"],["Rapport d'analyse des offres joint","Bericht zur Angebotsprüfung beigefügt"],["Avis de légalité du directeur financier pas encore rendu","Legalitätsgutachten des Finanzdirektors fehlt noch",1]],p:{fr:"Demande au directeur financier : un avis pour vendredi permettrait le collège du 2 février. Sinon, le point passe au collège suivant.",de:"Anfrage an den Finanzdirektor: Ein Gutachten bis Freitag ermöglicht das Kollegium vom 2. Februar. Sonst geht der Punkt ins nächste Kollegium."},go:{fr:"Demander l'avis pour vendredi",de:"Gutachten bis Freitag anfragen"}},
+ t3:{s:"ok",st:{fr:"Présentation prête",de:"Präsentation bereit"},c:[["3 semaines de travaux, déviation par la rue Neuve","3 Wochen Arbeiten, Umleitung über die Neustraße"],["Avis de la police sur la déviation repris","Stellungnahme der Polizei zur Umleitung übernommen"],["Toutes-boîtes du service communication joint","Postwurf des Kommunikationsdienstes beigefügt"]],p:{fr:"Présentation pour mercredi 19 h, avec les réponses aux questions que posent souvent les riverains.",de:"Präsentation für Mittwoch 19 Uhr, mit Antworten auf die Fragen, die Anwohner oft stellen."}},
+ t4:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["15 points, dont 3 dans vos attributions","15 Punkte, davon 3 in Ihrem Bereich"],["Vos 3 points résumés en une page","Ihre 3 Punkte auf je einer Seite"],["Questions probables de vos collègues","Wahrscheinliche Fragen Ihrer Kollegen"]],p:{fr:"Note à lire avant la séance de 9 h.",de:"Vermerk vor der Sitzung um 9 Uhr zu lesen."},go:{fr:"Marquer comme lue",de:"Als gelesen markieren"}},
+ t5:{s:"ok",st:{fr:"Classés",de:"Zugeordnet"},c:[["23 signalements classés par rue","23 Meldungen nach Straße zugeordnet"],["4 urgents transmis au service travaux","4 dringende an das Bauamt weitergeleitet"],["Un accusé de réception par habitant","Eine Eingangsbestätigung je Bürger"]],p:{fr:"19 accusés de réception à envoyer, avec le délai annoncé par le service.",de:"19 Eingangsbestätigungen zu versenden, mit der vom Dienst genannten Frist."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -1604,6 +1611,116 @@ const PROF={
   [1,{fr:"Cérémonies",de:"Zeremonien"},{fr:"Déroulé et mot d'accueil proposés",de:"Ablauf und Begrüßungsworte vorgeschlagen"},{fr:"La présence",de:"Die Präsenz"}],
   [2,{fr:"Gestion de crise",de:"Krisenmanagement"},{fr:"Contacts et premier message prêts",de:"Kontakte und erste Nachricht bereit"},{fr:"Les décisions de crise",de:"Die Krisenentscheidungen"}],
   [3,{fr:"Écoute, terrain, ordre public, décision",de:"Zuhören, Präsenz vor Ort, öffentliche Ordnung, Entscheidung"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+10:{
+ PM:{sigle:"EC",slug:"10-echevin",kpiV:[5,23,1,37],log0:{fr:"Nuit : 5 dossiers préparés, 23 signalements classés",de:"Nacht: 5 Akten vorbereitet, 23 Meldungen zugeordnet"}},
+ t:{
+ fr:{wKicker:"Échevine des travaux et de la mobilité",
+  wTitle:"Vous répondez de chaque rue, et de chaque chantier.",
+  wText:"Points au collège, chantiers, questions des conseillers, signalements des habitants : vous portez les dossiers, mais vous ne les décidez pas seule. Nous avons construit un espace qui prépare vos points et vos réponses. Le collège décide, et vous gardez la main sur ce que vous présentez.",
+  imm:[
+   ["7 h 30. Collège à 9 h. Le marché de voirie de la rue du Moulin doit passer au collège du 2 février.",["rue du Moulin"]],
+   ["Mais l'avis du directeur financier n'est pas encore rendu, et les points se clôturent vendredi.",["vendredi"]],
+   ["Lundi, le chantier de la rue de l'Église commence. Les riverains vous attendent mercredi soir.",["rue de l'Église"]],
+   ["Un conseiller vous a posé une question écrite sur l'éclairage public. Et 23 signalements d'habitants attendent.",["23 signalements"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Travaux et mobilité",
+  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Signalements","voirie, éclairage, propreté"],["Question de conseiller","réponse attendue au conseil"],["E-mails triés","habitants, services, entreprises"]],
+  dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant de l'échevine",
+  tour:[
+   ["Votre matinée, déjà triée","5 dossiers préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Vérifié, prêt, à vous de valider","La réponse au conseiller reprend les chiffres du service travaux, en FR et en DE. Appuyez sur « Valider la réponse »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite le Code de la démocratie locale."],
+   ["Les échéances sont suivies","Dépôt des points, avis, chantiers : rien ne se perd entre deux réunions."],
+   ["Rien ne part sans vous","Chaque envoi passe par votre accord et reste au journal. Et nous nous branchons sur les outils de la commune."]],
+  validated:"Validé et transmis après votre accord (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, sur un chantier ou entre deux réunions, sans y stocker de dossier."},
+ de:{wKicker:"Schöffin für öffentliche Arbeiten und Mobilität",
+  wTitle:"Sie stehen für jede Straße ein, und für jede Baustelle.",
+  wText:"Kollegiumspunkte, Baustellen, Fragen der Ratsmitglieder, Meldungen der Bürger: Sie tragen die Akten, aber Sie entscheiden sie nicht allein. Wir haben eine Umgebung gebaut, die Ihre Punkte und Antworten vorbereitet. Das Kollegium entscheidet, und Sie behalten im Griff, was Sie vorlegen.",
+  imm:[
+   ["7:30 Uhr. Kollegium um 9 Uhr. Der Straßenbauauftrag Mühlenstraße soll ins Kollegium vom 2. Februar.",["Mühlenstraße"]],
+   ["Aber das Gutachten des Finanzdirektors liegt noch nicht vor, und die Punkte schließen am Freitag.",["Freitag"]],
+   ["Montag beginnt die Baustelle in der Kirchstraße. Die Anwohner erwarten Sie Mittwochabend.",["Kirchstraße"]],
+   ["Ein Ratsmitglied hat Ihnen eine schriftliche Frage zur öffentlichen Beleuchtung gestellt. Und 23 Bürgermeldungen warten.",["23 Bürgermeldungen"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Öffentliche Arbeiten und Mobilität",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Meldungen","Straßen, Beleuchtung, Sauberkeit"],["Frage eines Ratsmitglieds","Antwort im Gemeinderat erwartet"],["E-Mails sortiert","Bürger, Dienste, Unternehmen"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Assistent der Schöffin",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Akten über Nacht vorbereitet. Sie warten hier auf Ihre Zustimmung."],
+   ["Geprüft, fertig, Sie geben frei","Die Antwort an das Ratsmitglied übernimmt die Zahlen des Bauamts, auf FR und DE. Tippen Sie auf „Antwort freigeben“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt die Rechtsgrundlage."],
+   ["Fristen im Blick","Abgabe der Punkte, Gutachten, Baustellen: Nichts geht zwischen zwei Sitzungen verloren."],
+   ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Zustimmung und bleibt im Protokoll. Und wir docken an die Werkzeuge der Gemeinde an."]],
+  validated:"Nach Ihrer Zustimmung freigegeben und übermittelt (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, auf der Baustelle oder zwischen zwei Sitzungen, ohne dort Akten zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : la décision du collège, le terrain, le dialogue avec les riverains et la défense de vos dossiers.",de:"Was sich nicht ändert: die Entscheidung des Kollegiums, die Präsenz vor Ort, der Dialog mit den Anwohnern und das Vertreten Ihrer Akten."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"conseil",de:"Gemeinderat"}],t:{fr:"Question écrite · éclairage public",de:"Schriftliche Frage · öffentliche Beleuchtung"},
+   m:{fr:"Posée par un conseiller · réponse au conseil du 8 février",de:"Von einem Ratsmitglied gestellt · Antwort im Gemeinderat vom 8. Februar"},
+   ai:{fr:"<b>Réponse prête :</b> 38 pannes signalées en 2026, 31 réparées, 7 en attente du gestionnaire de réseau. Chiffres du service travaux, texte en FR et en DE.",de:"<b>Antwort bereit:</b> 38 Störungen 2026 gemeldet, 31 behoben, 7 warten auf den Netzbetreiber. Zahlen des Bauamts, Text auf FR und DE."},main:true},
+  {id:"t2",chip:["warn",{fr:"collège",de:"Kollegium"}],t:{fr:"Point au collège · voirie rue du Moulin",de:"Kollegiumspunkt · Mühlenstraße"},
+   m:{fr:"186 000 € · collège du 2 février · 1 avis attendu",de:"186.000 € · Kollegium vom 2. Februar · 1 Gutachten ausstehend"},
+   ai:{fr:"<b>Projet de délibération prêt.</b> L'avis de légalité du directeur financier n'est pas encore rendu. Demande rédigée.",de:"<b>Beschlussentwurf bereit.</b> Das Legalitätsgutachten des Finanzdirektors liegt noch nicht vor. Anfrage verfasst."}},
+  {id:"t3",chip:["pri",{fr:"chantier",de:"Baustelle"}],t:{fr:"Chantier rue de l'Église · réunion des riverains",de:"Baustelle Kirchstraße · Anwohnerversammlung"},
+   m:{fr:"Mercredi 19 h · début des travaux lundi",de:"Mittwoch 19 Uhr · Baubeginn Montag"},
+   ai:{fr:"<b>Présentation prête :</b> 3 semaines de travaux, déviation par la rue Neuve, accès des commerces maintenu. Toutes-boîtes du service communication joint.",de:"<b>Präsentation bereit:</b> 3 Wochen Arbeiten, Umleitung über die Neustraße, Zugang zu den Geschäften bleibt. Postwurf des Kommunikationsdienstes beigefügt."}},
+  {id:"t4",chip:["ok",{fr:"collège",de:"Kollegium"}],t:{fr:"Collège de 9 h · votre note",de:"Kollegium um 9 Uhr · Ihr Vermerk"},
+   m:{fr:"15 points · 3 dans vos attributions",de:"15 Punkte · 3 in Ihrem Zuständigkeitsbereich"},
+   ai:{fr:"<b>Prête :</b> vos 3 points résumés en une page chacun, avec les questions que vos collègues risquent de poser.",de:"<b>Fertig:</b> Ihre 3 Punkte auf je einer Seite zusammengefasst, mit den Fragen, die Ihre Kollegen stellen könnten."}},
+  {id:"t5",chip:["pri",{fr:"habitants",de:"Bürger"}],t:{fr:"Signalements · 23 cette semaine",de:"Meldungen · 23 diese Woche"},
+   m:{fr:"Nids-de-poule, éclairage, propreté",de:"Schlaglöcher, Beleuchtung, Sauberkeit"},
+   ai:{fr:"<b>Classés</b> par rue et par urgence. 4 urgents déjà transmis au service travaux, un accusé de réception prêt pour chaque habitant.",de:"<b>Zugeordnet</b> nach Straße und Dringlichkeit. 4 dringende bereits an das Bauamt weitergeleitet, eine Eingangsbestätigung für jeden Bürger bereit."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"Dépôt des points · collège du 2 février",de:"Abgabe der Punkte · Kollegium vom 2. Februar"},s:{fr:"Avis du directeur financier attendu",de:"Gutachten des Finanzdirektors ausstehend"}},
+  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Réunion des riverains mercredi",de:"Anwohnerversammlung am Mittwoch"}},
+  {c:"",d:{fr:"J-8",de:"T-8"},t:{fr:"Avis de légalité · voirie rue du Moulin",de:"Legalitätsgutachten · Mühlenstraße"},s:{fr:"Délai du directeur financier",de:"Frist des Finanzdirektors"}},
+  {c:"",d:{fr:"J-13",de:"T-13"},t:{fr:"Conseil du 8 février",de:"Gemeinderat vom 8. Februar"},s:{fr:"Réponse à la question écrite prête",de:"Antwort auf die schriftliche Frage bereit"}}],
+ RDV:[["Lun",{fr:"Service travaux · réunion de la semaine",de:"Bauamt · Wochenbesprechung"},"ok",{fr:"ordre du jour prêt",de:"Tagesordnung bereit"}],
+  ["Mar",{fr:"Collège · 9 h",de:"Kollegium · 9 Uhr"},"ok",{fr:"note prête",de:"Vermerk bereit"}],
+  ["Mer",{fr:"Riverains rue de l'Église · 19 h",de:"Anwohner Kirchstraße · 19 Uhr"},"ok",{fr:"présentation prête",de:"Präsentation bereit"}],
+  ["Jeu",{fr:"Commerçant rue de l'Église · avec le bourgmestre · 16 h",de:"Geschäftsinhaber Kirchstraße · mit dem Bürgermeister · 16 Uhr"},"ok",{fr:"dossier du chantier joint",de:"Baustellenakte beigefügt"}],
+  ["Ven",{fr:"Visite de terrain · rue du Moulin",de:"Ortsbesichtigung · Mühlenstraße"},"warn",{fr:"avis du directeur financier attendu",de:"Gutachten des Finanzdirektors ausstehend"}]],
+ QA:[
+  {q:{fr:"Puis-je décider seule dans mes attributions ?",de:"Kann ich in meinem Zuständigkeitsbereich allein entscheiden?"},
+   a:{fr:"<p>Non. La répartition des matières entre échevins est une organisation interne du collège. Elle ne vous donne <b>aucun pouvoir propre</b>.</p><p>Vous préparez et présentez le dossier, le <b>collège décide</b> ensemble.</p>",de:"<p>Nein. Die Verteilung der Sachbereiche unter den Schöffen ist eine interne Organisation des Kollegiums. Sie gibt Ihnen <b>keine eigene Befugnis</b>.</p><p>Sie bereiten die Akte vor und legen sie vor, das <b>Kollegium entscheidet</b> gemeinsam.</p>"},
+   s:{fr:"Source : CDLD, art. L1123-23 · UVCW. En Communauté germanophone : décret communal du 23/04/2018 (données de démonstration)",de:"Quelle: Gemeindedekret vom 23. April 2018; in der Wallonie: CDLD, Art. L1123-23 (Demo-Daten)"}},
+  {q:{fr:"Un conseiller me pose une question écrite : quelles règles ?",de:"Ein Ratsmitglied stellt mir eine schriftliche Frage: Welche Regeln gelten?"},
+   a:{fr:"<p>Les conseillers peuvent poser des questions écrites et des questions orales d'actualité au collège, sur toute matière de la commune.</p><p>Le <b>délai et la forme de la réponse</b> sont fixés par le règlement d'ordre intérieur du conseil.</p>",de:"<p>Ratsmitglieder können dem Kollegium schriftliche Fragen und mündliche Aktualitätsfragen zu allen Gemeindeangelegenheiten stellen.</p><p><b>Frist und Form der Antwort</b> regelt die Geschäftsordnung des Gemeinderats.</p>"},
+   s:{fr:"Source : CDLD, art. L1122-10, §3 · règlement d'ordre intérieur (données de démonstration)",de:"Quelle: Gemeindedekret und Geschäftsordnung des Gemeinderats; in der Wallonie: CDLD, Art. L1122-10 §3 (Demo-Daten)"}},
+  {q:{fr:"Un conseiller veut consulter le dossier du marché. Puis-je refuser ?",de:"Ein Ratsmitglied will die Akte des Auftrags einsehen. Darf ich ablehnen?"},
+   a:{fr:"<p>Non. Aucun acte ni pièce de l'administration ne peut être soustrait à l'examen des conseillers. C'est leur <b>droit de regard</b>.</p><p>Ils peuvent en obtenir copie, pour un prix qui ne dépasse pas le coût.</p>",de:"<p>Nein. Kein Dokument der Verwaltung darf der Prüfung durch die Ratsmitglieder entzogen werden. Das ist ihr <b>Einsichtsrecht</b>.</p><p>Sie können eine Kopie erhalten, zu einem Preis, der die Kosten nicht übersteigt.</p>"},
+   s:{fr:"Source : CDLD, art. L1122-10, §2 · UVCW (données de démonstration)",de:"Quelle: Gemeindedekret; in der Wallonie: CDLD, Art. L1122-10 §2 (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Agenda de l'échevine, demandes des habitants et des entreprises.",de:"Kalender der Schöffin, Anfragen von Bürgern und Unternehmen."}},
+  {l:"c",n:"iA.Docs",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Courrier et questions des conseillers, réponses suivies.",de:"Post und Fragen der Ratsmitglieder, Antworten nachverfolgt."}},
+  {l:"e",n:"iA.Délib",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Points du collège : projets de délibération préparés.",de:"Kollegiumspunkte: Beschlussentwürfe vorbereitet."}},
+  {l:"e",n:{fr:"Outil de signalement",de:"Meldewerkzeug"},by:{fr:"selon la commune",de:"je nach Gemeinde"},d:{fr:"Signalements des habitants classés et transmis au service travaux.",de:"Bürgermeldungen zugeordnet und an das Bauamt weitergeleitet."}},
+  {l:"e",n:{fr:"Marchés publics",de:"Öffentliche Aufträge"},by:{fr:"selon la commune",de:"je nach Gemeinde"},d:{fr:"Étapes du marché et avis suivis, du cahier des charges à l'attribution.",de:"Schritte und Gutachten des Auftrags verfolgt, vom Lastenheft bis zur Vergabe."}},
+  {l:"g",n:"WalOnMap",by:{fr:"Service public de Wallonie",de:"Öffentlicher Dienst der Wallonie"},d:{fr:"Plans et cartes pour situer les chantiers et les signalements.",de:"Pläne und Karten, um Baustellen und Meldungen zu verorten."}},
+  {l:"g",n:{fr:"Zone de police",de:"Polizeizone"},by:{fr:"police locale",de:"lokale Polizei"},d:{fr:"Avis sur les déviations et la signalisation des chantiers.",de:"Stellungnahmen zu Umleitungen und Baustellenbeschilderung."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Valider en déplacement",de:"Unterwegs freigeben"},d:{fr:"Réponses et points en attente : valider, corriger, refuser.",de:"Wartende Antworten und Punkte: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--rose)",t:{fr:"Sur le chantier",de:"Auf der Baustelle"},d:{fr:"Photo, adresse et note : le signalement part au service travaux.",de:"Foto, Adresse und Notiz: Die Meldung geht an das Bauamt."}},
+  {i:"var(--jaune)",t:{fr:"Notes de séance",de:"Sitzungsvermerke"},d:{fr:"Collège et conseil, point par point, sur tablette.",de:"Kollegium und Gemeinderat, Punkt für Punkt, auf dem Tablet."}},
+  {i:"var(--frais)",t:{fr:"Agenda du jour",de:"Tagesplan"},d:{fr:"Chaque réunion avec sa fiche : qui, pourquoi, où en est le dossier.",de:"Jede Sitzung mit Kurzinfo: wer, warum, Stand der Akte."}},
+  {i:"var(--jaune)",t:{fr:"Assistant de l'échevine",de:"Assistent der Schöffin"},d:{fr:"Le Code de la démocratie locale et les règlements communaux, avec la source.",de:"Gemeinderecht und Gemeindeverordnungen, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun dossier stocké. Connexion via le compte de la commune.",de:"Keine Akten gespeichert. Anmeldung über das Gemeindekonto."}}],
+ PHONE:{bar:{fr:"Vendredi · 10 h 15",de:"Freitag · 10:15"},hello:{fr:"Visite rue du Moulin",de:"Besichtigung Mühlenstraße"},
+  cards:[{b:{fr:"Plan du chantier",de:"Baustellenplan"},p:{fr:"Rue du Moulin · 186 000 €",de:"Mühlenstraße · 186.000 €"},btn:[[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Signalement",de:"Meldung"},p:{fr:"Nid-de-poule devant le n° 12",de:"Schlagloch vor Nr. 12"},btn:[[{fr:"Envoyer au service",de:"An den Dienst senden"},1]]},
+   {b:{fr:"Réponse au conseiller",de:"Antwort an das Ratsmitglied"},p:{fr:"Éclairage public · prête",de:"Öffentliche Beleuchtung · bereit"},btn:[[{fr:"Valider",de:"Freigeben"},1],[{fr:"Lire",de:"Lesen"},0]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Puis-je refuser l'accès au dossier ? »",de:"„Darf ich die Akteneinsicht verweigern?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigeben"},{fr:"Agenda",de:"Termine"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Répondre aux questions des conseillers",de:"Fragen der Ratsmitglieder beantworten"},{fr:"Chiffres des services réunis, réponse rédigée",de:"Zahlen der Dienste gesammelt, Antwort verfasst"},{fr:"Le ton et la position",de:"Ton und Position"}],
+  [0,{fr:"Préparer les points du collège",de:"Kollegiumspunkte vorbereiten"},{fr:"Projet de délibération, avis suivis",de:"Beschlussentwurf, Gutachten verfolgt"},{fr:"La défense du dossier",de:"Das Vertreten der Akte"}],
+  [0,{fr:"Traiter les signalements",de:"Meldungen bearbeiten"},{fr:"Classement, transmission, accusé de réception",de:"Zuordnung, Weiterleitung, Eingangsbestätigung"},{fr:"Les priorités",de:"Die Prioritäten"}],
+  [1,{fr:"Informer les riverains",de:"Anwohner informieren"},{fr:"Présentation et toutes-boîtes préparés",de:"Präsentation und Postwurf vorbereitet"},{fr:"Le dialogue",de:"Der Dialog"}],
+  [1,{fr:"Lire les notes de séance",de:"Sitzungsvermerke lesen"},{fr:"Vos points résumés, questions anticipées",de:"Ihre Punkte zusammengefasst, Fragen vorweggenommen"},{fr:"Le débat au collège",de:"Die Diskussion im Kollegium"}],
+  [2,{fr:"Suivre les chantiers",de:"Baustellen verfolgen"},{fr:"Étapes et retards signalés",de:"Schritte und Verzögerungen gemeldet"},{fr:"Le terrain",de:"Die Präsenz vor Ort"}],
+  [3,{fr:"Terrain, dialogue, arbitrage, décision du collège",de:"Präsenz vor Ort, Dialog, Abwägung, Entscheidung des Kollegiums"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
