@@ -587,7 +587,9 @@ const SEC_P={
 5:{fr:{lead:"Décisions, procès-verbaux et courriers restent en Europe, dans une base dédiée à votre commune. Rien ne part sans validation.",flow:["iA.Délib, iA.Docs, courrier","Espace de travail (UE, base dédiée)","Validation par le secrétariat","Services, élus, tutelle"],never:"Points à huis clos et données personnelles des dossiers : accès limité aux rôles autorisés, jamais réutilisés.",role:"Droits par rôle : secrétariat, directeur général, bourgmestre et échevins"},
    de:{lead:"Beschlüsse, Protokolle und Post bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["iA.Délib, iA.Docs, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch das Sekretariat","Dienste, Mandatare, Aufsicht"],never:"Nichtöffentliche Punkte und personenbezogene Daten der Akten: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Sekretariat, Generaldirektor, Bürgermeister und Schöffen"}},
 6:{fr:{lead:"Notes, rapports et informations des services restent en Europe, dans une base dédiée à votre commune. Rien ne part sans validation.",flow:["Services, iA.Délib, courrier","Espace de travail (UE, base dédiée)","Validation par la direction","Collège, conseil, services"],never:"Dossiers du personnel et points à huis clos : accès limité aux rôles autorisés, jamais réutilisés.",role:"Droits par rôle : direction générale, chefs de service, collège"},
-   de:{lead:"Vermerke, Berichte und Informationen der Dienste bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["Dienste, iA.Délib, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Direktion","Kollegium, Gemeinderat, Dienste"],never:"Personalakten und nichtöffentliche Punkte: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Generaldirektion, Dienstleiter, Kollegium"}}};
+   de:{lead:"Vermerke, Berichte und Informationen der Dienste bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["Dienste, iA.Délib, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Direktion","Kollegium, Gemeinderat, Dienste"],never:"Personalakten und nichtöffentliche Punkte: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Generaldirektion, Dienstleiter, Kollegium"}},
+7:{fr:{lead:"Factures, comptes et données financières restent en Europe, dans une base dédiée à votre commune. Aucun paiement ne part de l'espace de travail.",flow:["Logiciel comptable, factures, banque","Espace de travail (UE, base dédiée)","Validation par la direction financière","Collège, services, tutelle"],never:"Paiements : jamais lancés par l'espace de travail. Données des fournisseurs et du personnel : accès limité aux rôles autorisés, jamais réutilisées.",role:"Droits par rôle : direction financière, service des finances, direction générale"},
+   de:{lead:"Rechnungen, Rechnungslegung und Finanzdaten bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Aus der Arbeitsumgebung geht keine Zahlung raus.",flow:["Buchhaltung, Rechnungen, Bank","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Finanzdirektion","Kollegium, Dienste, Aufsicht"],never:"Zahlungen: nie aus der Arbeitsumgebung ausgelöst. Daten von Lieferanten und Personal: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Finanzdirektion, Finanzdienst, Generaldirektion"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -669,7 +671,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"4 services sans retour",de:"4 Dienste ohne Rückmeldung"},c:[["5 services sur 9 ont envoyé leurs points","5 von 9 Diensten haben ihre Punkte geschickt"],["Ordre du jour provisoire mis en forme","Vorläufige Tagesordnung in Form gebracht"],["4 services sans retour","4 Dienste ohne Rückmeldung",1]],p:{fr:"Rappel court aux 4 services, avec l'heure limite de mercredi midi.",de:"Kurze Erinnerung an die 4 Dienste, mit Frist Mittwoch 12 Uhr."},go:{fr:"Relancer les services",de:"Dienste erinnern"}},
  t3:{s:"ok",st:{fr:"Point d'avancement prêt",de:"Sachstand bereit"},c:[["42 actions reprises des 14 notes des services","42 Maßnahmen aus den 14 Vermerken der Dienste übernommen"],["7 actions en retard, avec leur cause","7 verspätete Maßnahmen, mit Ursache"],["Service responsable indiqué pour chacune","Zuständiger Dienst jeweils angegeben"]],p:{fr:"Point d'avancement du PST pour le collège du 2 février.",de:"PST-Sachstand für das Kollegium am 2. Februar."},go:{fr:"Joindre au collège",de:"Dem Kollegium beifügen"}},
  t4:{s:"half",st:{fr:"3 anomalies",de:"3 Auffälligkeiten"},c:[["112 bons de commande du trimestre relus","112 Bestellscheine des Quartals gesichtet"],["Services concernés identifiés","Betroffene Dienste ermittelt"],["3 bons sans engagement préalable","3 Bestellscheine ohne vorherige Mittelbindung",1]],p:{fr:"Note de rappel de la procédure aux 3 services, en copie au directeur financier. À présenter au comité de jeudi.",de:"Hinweis zum Verfahren an die 3 Dienste, in Kopie an den Finanzdirektor. Im Ausschuss am Donnerstag vorzustellen."},go:{fr:"Envoyer la note",de:"Hinweis senden"}},
- t5:{s:"ok",st:{fr:"Résumé prêt",de:"Zusammenfassung bereit"},c:[["Budget 2027 approuvé","Haushalt 2027 genehmigt"],["1 remarque : dépenses de personnel","1 Anmerkung: Personalausgaben"],["Aucune échéance de réponse imposée","Keine Antwortfrist vorgegeben"]],p:{fr:"Note au collège et au directeur financier, avec l'arrêté en annexe.",de:"Vermerk an Kollegium und Finanzdirektor, mit dem Erlass im Anhang."}}}};
+ t5:{s:"ok",st:{fr:"Résumé prêt",de:"Zusammenfassung bereit"},c:[["Budget 2027 approuvé","Haushalt 2027 genehmigt"],["1 remarque : dépenses de personnel","1 Anmerkung: Personalausgaben"],["Aucune échéance de réponse imposée","Keine Antwortfrist vorgegeben"]],p:{fr:"Note au collège et au directeur financier, avec l'arrêté en annexe.",de:"Vermerk an Kollegium und Finanzdirektor, mit dem Erlass im Anhang."}}},
+7:{t1:{s:"ok",st:{fr:"Projet d'avis prêt",de:"Gutachtenentwurf bereit"},c:[["Crédit disponible au budget extraordinaire 2027","Mittel im außerordentlichen Haushalt 2027 verfügbar"],["Mode de passation conforme au montant","Vergabeverfahren passend zum Betrag"],["Délibération et cahier des charges vérifiés","Beschluss und Lastenheft geprüft"]],p:{fr:"Projet d'avis favorable, à relire et signer, puis joint au dossier du collège.",de:"Entwurf eines positiven Gutachtens, gegenzulesen und zu unterschreiben, dann der Kollegiumsakte beigefügt."}},
+ t2:{s:"half",st:{fr:"3 factures bloquées",de:"3 Rechnungen blockiert"},c:[["45 factures rapprochées","45 Rechnungen abgeglichen"],["Services concernés identifiés","Betroffene Dienste ermittelt"],["3 factures sans engagement préalable","3 Rechnungen ohne vorherige Mittelbindung",1]],p:{fr:"Demande de régularisation aux 3 services, en copie à la direction générale.",de:"Bitte um Bereinigung an die 3 Dienste, in Kopie an die Generaldirektion."},go:{fr:"Demander la régularisation",de:"Bereinigung anfordern"}},
+ t3:{s:"ok",st:{fr:"Prévision à jour",de:"Vorschau aktuell"},c:[["Extraits de la banque repris","Kontoauszüge übernommen"],["Échéances connues ajoutées","Bekannte Fälligkeiten ergänzt"],["Point le plus bas mi-mars, sans crédit de caisse","Tiefster Stand Mitte März, ohne Kassenkredit"]],p:{fr:"Prévision à 3 mois, avec ses hypothèses, envoyée au collège pour information.",de:"Vorschau auf 3 Monate mit Annahmen, zur Information an das Kollegium."}},
+ t4:{s:"half",st:{fr:"2 pièces manquent",de:"2 Unterlagen fehlen"},c:[["Factures et preuves de paiement réunies","Rechnungen und Zahlungsnachweise gesammelt"],["Procès-verbal de réception des travaux absent","Abnahmeprotokoll fehlt",1],["1 facture absente","1 Rechnung fehlt",1]],p:{fr:"Relance au service Travaux. Le dossier part dès que les 2 pièces sont là.",de:"Nachfrage an den Bauhof. Der Antrag geht raus, sobald die 2 Unterlagen da sind."},go:{fr:"Relancer le service Travaux",de:"Bauhof erinnern"}},
+ t5:{s:"ok",st:{fr:"Réponse prête",de:"Antwort bereit"},c:[["Budget 2027 approuvé","Haushalt 2027 genehmigt"],["1 remarque : dépenses de personnel","1 Anmerkung: Personalausgaben"],["Chiffres repris du budget voté","Zahlen aus dem beschlossenen Haushalt übernommen"]],p:{fr:"Projet de réponse à la tutelle, joint aux points du collège du 2 février.",de:"Antwortentwurf an die Aufsicht, den Punkten des Kollegiums am 2. Februar beigefügt."},go:{fr:"Joindre au collège",de:"Dem Kollegium beifügen"}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -1248,6 +1255,118 @@ const PROF={
   [1,{fr:"Lire la tutelle et les circulaires",de:"Aufsicht und Rundschreiben lesen"},{fr:"Résumé et échéances",de:"Zusammenfassung und Fristen"},{fr:"La lecture juridique",de:"Die rechtliche Einschätzung"}],
   [2,{fr:"Gestion du personnel",de:"Personalführung"},{fr:"Planning des évaluations et des formations",de:"Planung von Beurteilungen und Weiterbildungen"},{fr:"Les entretiens et les décisions",de:"Die Gespräche und Entscheidungen"}],
   [3,{fr:"Conduite des équipes, arbitrages, responsabilité",de:"Teamführung, Entscheidungen, Verantwortung"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+7:{
+ PM:{sigle:"DF",slug:"07-directeur-financier",kpiV:[5,48,4,38],log0:{fr:"Nuit : 5 documents préparés, 48 factures rapprochées",de:"Nacht: 5 Dokumente vorbereitet, 48 Rechnungen abgeglichen"}},
+ t:{
+ fr:{wKicker:"Direction financière",
+  wTitle:"Chaque euro de la commune passe sous votre regard.",
+  wText:"Budget, comptes, avis de légalité, factures, trésorerie, subsides : vous garantissez que chaque dépense est permise et payée à temps. Nous avons construit un espace qui rapproche, vérifie et prépare. L'avis et la signature restent les vôtres.",
+  imm:[
+   ["8 h 00. 48 factures sont arrivées. Chacune doit retrouver son bon de commande.",["48 factures"]],
+   ["Un marché de voirie de 186 000 € attend votre avis de légalité.",["186 000 €"]],
+   ["La tutelle a une remarque sur le budget 2027. Le collège veut une réponse mardi prochain.",["budget 2027"]],
+   ["Et un subside pour l'école risque d'attendre, faute de 2 pièces.",["2 pièces"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Direction financière",
+  kpi:[["Prêts à valider","documents préparés cette nuit"],["Factures du jour","rapprochées des engagements"],["Avis de légalité","en cours"],["E-mails triés","fournisseurs, services, tutelle"]],
+  dlTitle:"Délais",rdvTitle:"Agenda de la semaine",askTitle:"Assistant financier",
+  tour:[
+   ["Votre matinée, déjà triée","5 documents préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Vérifié, prêt, à vous de signer","Le projet d'avis de légalité est prêt : crédit, mode de passation et délibération vérifiés. L'avis reste le vôtre : appuyez sur « Valider et envoyer »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite le code, le décret ou la circulaire."],
+   ["Les délais sont suivis","Avis de légalité, tutelle, subsides, comptes : chaque échéance est calculée, les rappels sont prêts."],
+   ["Rien ne part sans vous","Aucun paiement ne part de l'espace de travail. Chaque envoi passe par votre validation et reste au journal."]],
+  validated:"Envoyé après votre validation (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, sans y stocker de données financières ni lancer de paiement."},
+ de:{wKicker:"Finanzdirektion",
+  wTitle:"Jeder Euro der Gemeinde geht über Ihren Tisch.",
+  wText:"Haushalt, Rechnungslegung, Legalitätsgutachten, Rechnungen, Kassenlage, Zuschüsse: Sie sorgen dafür, dass jede Ausgabe zulässig ist und pünktlich bezahlt wird. Wir haben eine Umgebung gebaut, die abgleicht, prüft und vorbereitet. Gutachten und Unterschrift bleiben Ihre.",
+  imm:[
+   ["8:00 Uhr. 48 Rechnungen sind eingegangen. Jede muss zu ihrem Bestellschein finden.",["48 Rechnungen"]],
+   ["Ein Straßenbauauftrag über 186.000 € wartet auf Ihr Legalitätsgutachten.",["186.000 €"]],
+   ["Die Aufsicht hat eine Anmerkung zum Haushalt 2027. Das Kollegium will nächsten Dienstag eine Antwort.",["Haushalt 2027"]],
+   ["Und ein Zuschuss für die Schule droht liegenzubleiben, weil 2 Unterlagen fehlen.",["2 Unterlagen"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Finanzdirektion",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Dokumente"],["Rechnungen des Tages","mit den Mittelbindungen abgeglichen"],["Legalitätsgutachten","in Bearbeitung"],["E-Mails sortiert","Lieferanten, Dienste, Aufsicht"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Finanzassistent",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Dokumente über Nacht vorbereitet. Sie warten hier auf Ihre Freigabe."],
+   ["Geprüft, fertig, Sie unterschreiben","Der Entwurf des Legalitätsgutachtens ist fertig: Mittel, Vergabeverfahren und Beschluss geprüft. Das Gutachten bleibt Ihres: Tippen Sie auf „Freigeben und senden“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt Gesetzbuch, Dekret oder Rundschreiben."],
+   ["Fristen im Blick","Legalitätsgutachten, Aufsicht, Zuschüsse, Rechnungslegung: Jede Frist ist berechnet, die Erinnerungen sind bereit."],
+   ["Nichts geht ohne Sie raus","Aus der Arbeitsumgebung geht keine Zahlung raus. Jeder Versand läuft über Ihre Freigabe und bleibt im Protokoll."]],
+  validated:"Nach Ihrer Freigabe gesendet (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, ohne dort Finanzdaten zu speichern oder Zahlungen auszulösen."}},
+ keep:{fr:"Ce qui ne change pas : votre avis de légalité, votre indépendance, le conseil au collège et la responsabilité des comptes.",de:"Was sich nicht ändert: Ihr Legalitätsgutachten, Ihre Unabhängigkeit, die Beratung des Kollegiums und die Verantwortung für die Rechnungslegung."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"avis",de:"Gutachten"}],t:{fr:"Avis de légalité · voirie rue du Moulin",de:"Legalitätsgutachten · Straßenbau Mühlenstraße"},
+   m:{fr:"186 000 € HTVA · reçu le 20 janvier · avis dû le 3 février",de:"186.000 € zzgl. MwSt. · eingegangen am 20. Januar · Gutachten fällig am 3. Februar"},
+   ai:{fr:"<b>Préparé :</b> crédit disponible au budget extraordinaire, mode de passation conforme au montant, délibération et cahier des charges vérifiés. Projet d'avis favorable rédigé.",de:"<b>Vorbereitet:</b> Mittel im außerordentlichen Haushalt verfügbar, Vergabeverfahren passend zum Betrag, Beschluss und Lastenheft geprüft. Entwurf eines positiven Gutachtens verfasst."},main:true},
+  {id:"t2",chip:["warn",{fr:"factures",de:"Rechnungen"}],t:{fr:"Factures du jour · 3 à régulariser",de:"Rechnungen des Tages · 3 zu bereinigen"},
+   m:{fr:"48 factures reçues · 45 rapprochées",de:"48 Rechnungen eingegangen · 45 abgeglichen"},
+   ai:{fr:"<b>3 factures sans engagement préalable</b>, les mêmes que celles repérées au contrôle interne. Demande de régularisation aux services rédigée.",de:"<b>3 Rechnungen ohne vorherige Mittelbindung</b>, dieselben wie bei der internen Kontrolle. Bitte um Bereinigung an die Dienste verfasst."}},
+  {id:"t3",chip:["pri",{fr:"trésorerie",de:"Kasse"}],t:{fr:"Trésorerie · prévision à 3 mois",de:"Kassenlage · Vorschau auf 3 Monate"},
+   m:{fr:"Mise à jour de la semaine",de:"Wöchentliche Aktualisierung"},
+   ai:{fr:"<b>Mise à jour</b> avec les extraits de la banque et les échéances connues. Point le plus bas mi-mars, sans recours au crédit de caisse.",de:"<b>Aktualisiert</b> mit den Kontoauszügen und den bekannten Fälligkeiten. Tiefster Stand Mitte März, ohne Kassenkredit."}},
+  {id:"t4",chip:["warn",{fr:"subside",de:"Zuschuss"}],t:{fr:"Subside · rénovation de l'école",de:"Zuschuss · Schulrenovierung"},
+   m:{fr:"Dossier de liquidation · 2 pièces manquent",de:"Auszahlungsantrag · 2 Unterlagen fehlen"},
+   ai:{fr:"<b>Préparé :</b> factures et preuves de paiement réunies. Manquent le procès-verbal de réception des travaux et 1 facture. Relance au service Travaux rédigée.",de:"<b>Vorbereitet:</b> Rechnungen und Zahlungsnachweise gesammelt. Es fehlen das Abnahmeprotokoll der Arbeiten und 1 Rechnung. Nachfrage an den Bauhof verfasst."}},
+  {id:"t5",chip:["pri",{fr:"tutelle",de:"Aufsicht"}],t:{fr:"Budget 2027 · remarque de la tutelle",de:"Haushalt 2027 · Anmerkung der Aufsicht"},
+   m:{fr:"Arrêté reçu hier · dépenses de personnel",de:"Erlass gestern eingegangen · Personalausgaben"},
+   ai:{fr:"<b>Analysé :</b> la tutelle demande de mieux justifier l'évolution des dépenses de personnel. Projet de réponse rédigé pour le collège du 2 février.",de:"<b>Ausgewertet:</b> Die Aufsicht bittet, die Entwicklung der Personalausgaben besser zu begründen. Antwortentwurf für das Kollegium am 2. Februar verfasst."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"Collège du 2 février : réponse à la tutelle",de:"Kollegium 2. Februar: Antwort an die Aufsicht"},s:{fr:"Projet de réponse prêt",de:"Antwortentwurf bereit"}},
+  {c:"w",d:{fr:"J-5",de:"T-5"},t:{fr:"Subside de l'école : dossier de liquidation",de:"Zuschuss Schule: Auszahlungsantrag"},s:{fr:"2 pièces manquent",de:"2 Unterlagen fehlen"}},
+  {c:"w",d:{fr:"J-8",de:"T-8"},t:{fr:"Avis de légalité · voirie rue du Moulin",de:"Legalitätsgutachten · Mühlenstraße"},s:{fr:"10 jours ouvrables · projet d'avis prêt",de:"10 Werktage · Gutachtenentwurf bereit"}},
+  {c:"",d:{fr:"J-13",de:"T-13"},t:{fr:"Conseil du 8 février : 2 points financiers",de:"Gemeinderat 8. Februar: 2 Finanzpunkte"},s:{fr:"Avis en préparation",de:"Gutachten in Vorbereitung"}}],
+ RDV:[["Lun",{fr:"Paiements de la semaine",de:"Zahlungen der Woche"},"ok",{fr:"validés",de:"freigegeben"}],
+  ["Mar",{fr:"Collège communal · 9 h",de:"Gemeindekollegium · 9 Uhr"},"ok",{fr:"avis transmis",de:"Gutachten übermittelt"}],
+  ["Mer",{fr:"Service Travaux · subside de l'école",de:"Bauhof · Zuschuss Schule"},"warn",{fr:"2 pièces manquantes",de:"2 Unterlagen fehlen"}],
+  ["Jeu",{fr:"Comité de direction · 14 h",de:"Direktionsausschuss · 14 Uhr"},"ok",{fr:"point factures prêt",de:"Punkt Rechnungen bereit"}],
+  ["Ven",{fr:"Clôture des points du collège",de:"Schluss der Kollegiumspunkte"},"ok",{fr:"réponse à la tutelle jointe",de:"Antwort an die Aufsicht beigefügt"}]],
+ QA:[
+  {q:{fr:"Quand mon avis de légalité est-il obligatoire ?",de:"Wann ist mein Legalitätsgutachten Pflicht?"},
+   a:{fr:"<p>Pour tout projet de décision du collège ou du conseil dont l'incidence financière dépasse <b>22 000 € HTVA</b>. L'avis est écrit, préalable et motivé, rendu dans les <b>10 jours ouvrables</b> qui suivent la réception du dossier complet.</p><p>En dessous de ce montant, vous pouvez rendre un avis d'initiative.</p>",de:"<p>Für jeden Beschlussentwurf von Kollegium oder Gemeinderat mit finanziellen Auswirkungen über <b>22.000 € zzgl. MwSt.</b> Das Gutachten ist schriftlich, vorab und begründet, innerhalb von <b>10 Werktagen</b> nach Eingang der vollständigen Akte.</p><p>Unterhalb dieses Betrags können Sie aus eigener Initiative ein Gutachten abgeben.</p>"},
+   s:{fr:"Source : CDLD, art. L1124-40 · en Communauté germanophone : décret communal du 23 avril 2018, art. 102 (données de démonstration)",de:"Quelle: KDDG, Art. L1124-40 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018, Art. 102 (Demo-Daten)"}},
+  {q:{fr:"Quand le conseil doit-il voter le budget et les comptes ?",de:"Wann muss der Gemeinderat Haushalt und Rechnung beschließen?"},
+   a:{fr:"<p>Le budget au plus tard le <b>31 décembre</b>, puis il est transmis à la tutelle au plus tard le 15 janvier.</p><p>Le compte de l'année écoulée au plus tard le <b>1er juin</b>.</p>",de:"<p>Den Haushalt spätestens am <b>31. Dezember</b>, danach geht er spätestens am 15. Januar an die Aufsicht.</p><p>Die Rechnung des Vorjahres spätestens am <b>1. Juni</b>.</p>"},
+   s:{fr:"Source : CDLD et règlement général de la comptabilité communale (Wallonie) · en Communauté germanophone : décret communal du 23 avril 2018 et ses arrêtés (données de démonstration)",de:"Quelle: KDDG und Allgemeine Gemeindebuchhaltungsordnung (Wallonie) · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 und Ausführungserlasse (Demo-Daten)"}},
+  {q:{fr:"Le budget n'est pas approuvé : peut-on payer ?",de:"Der Haushalt ist nicht genehmigt: Dürfen wir zahlen?"},
+   a:{fr:"<p>Oui, en <b>douzièmes provisoires</b> : seulement les dépenses ordinaires strictement nécessaires, dans la limite d'un douzième par mois des crédits de l'année précédente.</p><p>Aucun nouvel investissement ne peut être engagé.</p>",de:"<p>Ja, mit <b>vorläufigen Zwölfteln</b>: nur die unbedingt notwendigen ordentlichen Ausgaben, höchstens ein Zwölftel der Vorjahresmittel pro Monat.</p><p>Neue Investitionen dürfen nicht gebunden werden.</p>"},
+   s:{fr:"Source : règlement général de la comptabilité communale et circulaire budgétaire 2027 (Wallonie) · en Communauté germanophone : règles de la Communauté (données de démonstration)",de:"Quelle: Allgemeine Gemeindebuchhaltungsordnung und Haushaltsrundschreiben 2027 (Wallonie) · in der Deutschsprachigen Gemeinschaft: Regeln der Gemeinschaft (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Boîte des finances, questions des fournisseurs et des services.",de:"Postfach der Finanzen, Fragen von Lieferanten und Diensten."}},
+  {l:"c",n:"iA.Docs",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Courrier et pièces justificatives classés par dossier.",de:"Post und Belege nach Akte abgelegt."}},
+  {l:"e",n:{fr:"Logiciel comptable",de:"Buchhaltungssoftware"},by:{fr:"Civadis, ou l'éditeur de la commune",de:"Civadis, oder der Anbieter der Gemeinde"},d:{fr:"Engagements, crédits et mandats lus pour le rapprochement. Aucune écriture passée par nous.",de:"Mittelbindungen, Kredite und Zahlungsanweisungen für den Abgleich gelesen. Wir buchen nichts."}},
+  {l:"e",n:"iA.Délib",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Projets de décision à incidence financière repérés, avis joint au dossier.",de:"Beschlussentwürfe mit finanziellen Auswirkungen erkannt, Gutachten der Akte beigefügt."}},
+  {l:"e",n:{fr:"Factures électroniques",de:"Elektronische Rechnungen"},by:{fr:"Mercurius / Peppol",de:"Mercurius / Peppol"},d:{fr:"Factures reçues lues et rapprochées des bons de commande.",de:"Eingegangene Rechnungen gelesen und mit den Bestellscheinen abgeglichen."}},
+  {l:"g",n:{fr:"Banque",de:"Bank"},by:{fr:"organisme financier de la commune",de:"Bank der Gemeinde"},d:{fr:"Extraits lus pour la trésorerie. Aucun paiement lancé par nous.",de:"Kontoauszüge für die Kassenlage gelesen. Wir lösen keine Zahlung aus."}},
+  {l:"g",n:{fr:"Tutelle",de:"Aufsicht"},by:{fr:"Communauté germanophone (en Wallonie : SPW Intérieur)",de:"Deutschsprachige Gemeinschaft (in der Wallonie: ÖDW Inneres)"},d:{fr:"Budgets, comptes et arrêtés : échéances suivies, réponses préparées.",de:"Haushalte, Rechnungen und Erlasse: Fristen verfolgt, Antworten vorbereitet."}},
+  {l:"g",n:{fr:"Pouvoirs subsidiants",de:"Zuschussgeber"},by:{fr:"Communauté, Région, Fédéral",de:"Gemeinschaft, Region, Föderalstaat"},d:{fr:"Dossiers de liquidation préparés, échéances suivies. Le service les introduit.",de:"Auszahlungsanträge vorbereitet, Fristen verfolgt. Der Dienst reicht sie ein."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Valider en déplacement",de:"Unterwegs freigeben"},d:{fr:"Avis, notes et relances en attente : valider, corriger, refuser.",de:"Wartende Gutachten, Vermerke und Nachfragen: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--rose)",t:{fr:"Factures à régulariser",de:"Zu bereinigende Rechnungen"},d:{fr:"Ce qui bloque et quel service doit agir.",de:"Was hängt und welcher Dienst handeln muss."}},
+  {i:"var(--jaune)",t:{fr:"Trésorerie du jour",de:"Kassenlage des Tages"},d:{fr:"Solde prévu et prochaines échéances.",de:"Erwarteter Stand und nächste Fälligkeiten."}},
+  {i:"var(--frais)",t:{fr:"Délais du jour",de:"Fristen des Tages"},d:{fr:"Notification le matin : avis, tutelle, subsides.",de:"Morgens eine Mitteilung: Gutachten, Aufsicht, Zuschüsse."}},
+  {i:"var(--jaune)",t:{fr:"Assistant financier",de:"Finanzassistent"},d:{fr:"Le code, le règlement comptable et les circulaires, avec la source.",de:"Gesetzbuch, Buchhaltungsordnung und Rundschreiben, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucune donnée bancaire stockée, aucun paiement possible. Connexion via le compte de la commune.",de:"Keine Bankdaten gespeichert, keine Zahlung möglich. Anmeldung über das Gemeindekonto."}}],
+ PHONE:{bar:{fr:"Mardi · 7 h 55",de:"Dienstag · 7:55"},hello:{fr:"Bonjour !",de:"Guten Morgen!"},
+  cards:[{b:{fr:"Projet d'avis prêt",de:"Gutachtenentwurf bereit"},p:{fr:"Voirie rue du Moulin · 186 000 €",de:"Mühlenstraße · 186.000 €"},btn:[[{fr:"Lire",de:"Lesen"},0]]},
+   {b:{fr:"3 factures à régulariser",de:"3 Rechnungen zu bereinigen"},p:{fr:"Sans engagement préalable",de:"Ohne vorherige Mittelbindung"},btn:[[{fr:"Valider la relance",de:"Nachfrage freigeben"},1]]},
+   {b:{fr:"Trésorerie",de:"Kassenlage"},p:{fr:"Point le plus bas : mi-mars",de:"Tiefster Stand: Mitte März"},btn:[[{fr:"Ouvrir",de:"Öffnen"},0]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Quand mon avis est-il obligatoire ? »",de:"„Wann ist mein Gutachten Pflicht?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigabe"},{fr:"Trésorerie",de:"Kasse"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Rapprocher les factures",de:"Rechnungen abgleichen"},{fr:"Facture, bon de commande et engagement reliés, écarts signalés",de:"Rechnung, Bestellschein und Mittelbindung verknüpft, Abweichungen markiert"},{fr:"Les cas litigieux",de:"Die strittigen Fälle"}],
+  [0,{fr:"Préparer les avis de légalité",de:"Legalitätsgutachten vorbereiten"},{fr:"Crédits, mode de passation et pièces vérifiés, projet d'avis",de:"Mittel, Vergabeverfahren und Unterlagen geprüft, Gutachtenentwurf"},{fr:"L'avis et la signature",de:"Gutachten und Unterschrift"}],
+  [0,{fr:"Trier les e-mails",de:"E-Mails sortieren"},{fr:"Fournisseurs, services, tutelle : classés, réponses en brouillon",de:"Lieferanten, Dienste, Aufsicht: zugeordnet, Antwortentwürfe"},{fr:"Relire et valider",de:"Gegenlesen und freigeben"}],
+  [1,{fr:"Suivre la trésorerie",de:"Kassenlage verfolgen"},{fr:"Prévision mise à jour chaque semaine",de:"Vorschau wöchentlich aktualisiert"},{fr:"Les placements et emprunts",de:"Anlagen und Kredite"}],
+  [1,{fr:"Subsides",de:"Zuschüsse"},{fr:"Dossiers de liquidation préparés, pièces manquantes repérées",de:"Auszahlungsanträge vorbereitet, fehlende Unterlagen erkannt"},{fr:"La relation avec le pouvoir subsidiant",de:"Der Kontakt zum Zuschussgeber"}],
+  [1,{fr:"Répondre à la tutelle",de:"Der Aufsicht antworten"},{fr:"Remarques analysées, projet de réponse",de:"Anmerkungen ausgewertet, Antwortentwurf"},{fr:"La position de la commune",de:"Die Position der Gemeinde"}],
+  [2,{fr:"Budget et comptes",de:"Haushalt und Rechnung"},{fr:"Tableaux et annexes préparés",de:"Tabellen und Anlagen vorbereitet"},{fr:"Les choix et le rapport",de:"Die Entscheidungen und der Bericht"}],
+  [3,{fr:"Avis indépendant, conseil au collège, responsabilité des comptes",de:"Unabhängiges Gutachten, Beratung des Kollegiums, Verantwortung für die Rechnung"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
