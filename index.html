@@ -53,6 +53,7 @@ h1,h2,h3{margin:0;font-weight:700}
 .demo-stage .inner{max-width:900px;position:relative}
 .demo-stage .kicker{display:inline-block;background:var(--jaune);color:var(--vert);border-radius:999px;padding:4px 16px;font-weight:500;font-size:15px}
 .demo-stage h1{font-size:clamp(34px,4.6vw,58px);line-height:1.12;margin:20px 0}
+.demo-stage p.ai-line{display:inline-block;font-weight:600;font-size:clamp(17px,1.6vw,20px);border:1.5px solid currentColor;padding:8px 18px;border-radius:24px;margin:0 auto 18px;text-wrap:balance;max-width:740px}
 .demo-stage p.big{font-size:clamp(18px,1.8vw,22px);margin:0 auto 34px;max-width:740px}
 .demo-stage .dot{position:absolute;border-radius:50%}
 .demo-stage .d1{width:200px;height:200px;background:var(--frais);left:-70px;bottom:-70px}
@@ -381,7 +382,7 @@ soonToast:"Ce profil arrive bientôt. Aujourd'hui, essayez « Population & État
 wKicker:"Population & État civil",
 wTitle:"Vous êtes la première personne que les citoyens voient quand leur vie change.",
 wText:"Une naissance, un mariage, un déménagement, un décès : tout passe par votre guichet. Vous connaissez les règles, les délais, les exceptions. Nous avons construit un espace qui vous fait gagner du temps sur tout le reste.",
-wGo:"Voir ma journée",
+wGo:"Voir ma journée",aiLine:"Chaque nuit, l'IA prépare vos dossiers. Le matin, vous vérifiez et vous validez.",
 skip:"Passer",
 imm:[
  ["8 h 30. La file d'attente commence déjà devant le guichet.",["18 rendez-vous","9 demandes en ligne"]],
@@ -403,7 +404,7 @@ logTitle:"Journal : rien ne part sans vous",
 intTitle:"Intégrations",intLead:"Nous ne remplaçons pas vos logiciels. Nous nous branchons dessus, au niveau que chaque système permet.",
 mobTitle:"Application mobile",mobLead:"Ce que vous faites depuis votre téléphone, sans jamais y stocker de données du Registre national.",
 tour:[
- ["Votre matinée, déjà triée","9 demandes en ligne vérifiées cette nuit. Les 5 qui attendent votre accord sont ici."],
+ ["Votre matinée, déjà triée","Cette nuit, 9 demandes en ligne et 37 e-mails passés au crible. Les 5 dossiers qui ont besoin de vous sont ici."],
  ["Contrôlé, prêt, à vous de valider","Cette composition de ménage est contrôlée et prête. Il ne manque que votre accord : appuyez sur « Valider et envoyer »."],
  ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite sa source, comme une collègue expérimentée."],
  ["Les cartes à retirer sont suivies","Les échéances sont surveillées. Les rappels aux citoyens sont rédigés, il ne reste qu'à valider."],
@@ -428,7 +429,7 @@ soonToast:"Dieses Profil folgt bald. Probieren Sie heute „Bevölkerung & Stand
 wKicker:"Bevölkerung & Standesamt",
 wTitle:"Sie sind die erste Person, die Bürger sehen, wenn sich ihr Leben verändert.",
 wText:"Eine Geburt, eine Hochzeit, ein Umzug, ein Todesfall: Alles geht über Ihren Schalter. Sie kennen die Regeln, die Fristen, die Ausnahmen. Wir haben eine Umgebung gebaut, die Ihnen bei allem anderen Zeit spart.",
-wGo:"Meinen Tag ansehen",
+wGo:"Meinen Tag ansehen",aiLine:"Nachts bereitet die KI Ihre Vorgänge vor. Morgens prüfen Sie und geben frei.",
 skip:"Überspringen",
 imm:[
  ["8:30 Uhr. Vor dem Schalter bildet sich schon die Schlange.",["18 Termine","9 Online-Anträge"]],
@@ -450,7 +451,7 @@ logTitle:"Protokoll: nichts geht ohne Sie raus",
 intTitle:"Integrationen",intLead:"Wir ersetzen Ihre Software nicht. Wir docken an, so weit jedes System es zulässt.",
 mobTitle:"Handy-App",mobLead:"Was Sie vom Handy aus erledigen, ohne dort je Daten aus dem Nationalregister zu speichern.",
 tour:[
- ["Ihr Vormittag, schon sortiert","9 Online-Anträge über Nacht geprüft. Die 5, die auf Ihre Freigabe warten, stehen hier."],
+ ["Ihr Vormittag, schon sortiert","Über Nacht 9 Online-Anträge und 37 E-Mails durchgesehen. Die 5 Vorgänge, die Sie brauchen, stehen hier."],
  ["Geprüft, fertig, Sie geben frei","Diese Haushaltszusammensetzung ist geprüft und fertig. Es fehlt nur Ihre Freigabe: Tippen Sie auf „Freigeben und senden“."],
  ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt seine Quelle, wie eine erfahrene Kollegin."],
  ["Abzuholende Karten im Blick","Die Fristen werden überwacht. Die Erinnerungen an die Bürger sind geschrieben, Sie geben nur frei."],
@@ -493,8 +494,8 @@ let TASKS0=[
   ai:{fr:"<b>Check-list envoyée</b> en polonais et en anglais hier. Il a déjà téléversé contrat de travail et passeport.",de:"<b>Checkliste gestern</b> auf Polnisch und Englisch geschickt. Arbeitsvertrag und Pass sind schon hochgeladen."}}
 ];
 let DEADL=[
- {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"5 cartes eID non retirées",de:"5 nicht abgeholte eID-Karten"},s:{fr:"Dernier rappel · SMS prêts à valider",de:"Letzte Erinnerung · SMS zur Freigabe bereit"}},
- {c:"w",d:{fr:"J-9",de:"T-9"},t:{fr:"Titre de séjour de M. Ferreira expire",de:"Aufenthaltstitel von Herrn Ferreira läuft ab"},s:{fr:"Convocation rédigée",de:"Vorladung verfasst"}},
+ {c:"r",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"5 cartes eID non retirées",de:"5 nicht abgeholte eID-Karten"},s:{fr:"Dernier rappel · SMS prêts à valider",de:"Letzte Erinnerung · SMS zur Freigabe bereit"}},
+ {c:"w",d:{fr:"J-9",de:"in 9 Tagen"},t:{fr:"Titre de séjour de M. Ferreira expire",de:"Aufenthaltstitel von Herrn Ferreira läuft ab"},s:{fr:"Convocation rédigée",de:"Vorladung verfasst"}},
  {c:"w",d:{fr:"J-14",de:"T-14"},t:{fr:"Mariage Haas / Brandt : dossier à compléter",de:"Ehe Haas / Brandt: Akte vervollständigen"},s:{fr:"1 pièce manquante",de:"1 Dokument fehlt"}},
  {c:"",d:{fr:"J-21",de:"T-21"},t:{fr:"Révision des listes électorales",de:"Überarbeitung der Wählerlisten"},s:{fr:"Liste des mutations préparée",de:"Liste der Änderungen vorbereitet"}}
 ];
@@ -602,7 +603,7 @@ const SEC_P={
    de:{lead:"Die Umgebung liest Protokolle und Listen, sie hat keine Administratorrechte. Nichts wird ohne Ihre Zustimmung geändert.",flow:["Konten, Tickets, Sicherungen","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung des IT-Verantwortlichen","Konten und Anwendungen der Gemeinde"],never:"Passwörter und Schlüssel: nie gelesen oder gespeichert. Die Umgebung schlägt vor, Sie setzen um.",role:"Rechte je Rolle: IT-Verantwortlicher, Helpdesk, Generaldirektion (Vermerke lesen)"}},
 13:{fr:{lead:"Les dossiers du DPO restent en Europe, dans une base dédiée à votre commune, séparée par administration. Rien ne part sans votre avis.",flow:["Services, citoyens, fournisseurs","Espace de travail (UE, base dédiée)","Avis du DPO","Commune, citoyen, Autorité"],never:"Données rassemblées pour une demande : effacées de l'espace une fois la réponse envoyée.",role:"Droits par rôle : DPO, direction générale (lecture des avis)"},
    de:{lead:"Die Akten des DSB bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde, getrennt je Verwaltung. Nichts geht ohne Ihre Stellungnahme raus.",flow:["Dienste, Bürger, Lieferanten","Arbeitsumgebung (EU, eigene Datenbank)","Stellungnahme des DSB","Gemeinde, Bürger, Behörde"],never:"Für ein Ersuchen gesammelte Daten: nach Versand der Antwort aus der Umgebung gelöscht.",role:"Rechte je Rolle: DSB, Generaldirektion (Stellungnahmen lesen)"}},
-14:{fr:{lead:"L'espace lit les journaux d'accès, il ne voit pas le contenu des dossiers. Rien ne part sans votre accord.",flow:["Journaux, incidents, services","Espace de travail (UE, base dédiée)","Accord de la conseillère en sécurité","Direction, agents, DPO"],never:"Contenu des dossiers sociaux et du Registre national : jamais lu. Seuls les journaux d'accès sont analysés.",role:"Droits par rôle : conseillère en sécurité, DPO, direction générale (lecture des rapports)"},
+14:{fr:{lead:"L'espace lit les journaux d'accès, il ne voit pas le contenu des dossiers. Rien ne part sans votre accord.",flow:["Journaux, incidents, services","Espace de travail (UE, base dédiée)","Accord de la conseillère en sécurité","Direction, agents, DPO"],never:"Contenu des dossiers sociaux et du Registre national : jamais lu. Seuls les journaux d'accès et la liste des dossiers ouverts (numéro, agent, date) sont analysés.",role:"Droits par rôle : conseillère en sécurité, DPO, direction générale (lecture des rapports)"},
    de:{lead:"Die Umgebung liest die Zugriffsprotokolle, nicht den Inhalt der Akten. Nichts geht ohne Ihre Zustimmung raus.",flow:["Protokolle, Vorfälle, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Sicherheitsberaterin","Leitung, Mitarbeitende, DSB"],never:"Inhalt der Sozialakten und des Nationalregisters: nie gelesen. Nur Zugriffsprotokolle werden ausgewertet.",role:"Rechte je Rolle: Sicherheitsberaterin, DSB, Generaldirektion (Berichte lesen)"}},
 15:{fr:{lead:"Les dossiers sociaux restent en Europe, dans une base propre au CPAS, séparée de celle de la commune. Rien ne part sans votre relecture.",flow:["Notes, pièces, Banque Carrefour","Espace de travail (UE, base du CPAS)","Relecture de l'assistante sociale","Comité spécial, personne aidée"],never:"Dossiers sociaux : jamais visibles par la commune, jamais utilisés pour entraîner un modèle. Chaque accès est journalisé.",role:"Droits par rôle : assistante sociale (ses dossiers), responsable du service social, conseillère en sécurité (journaux)"},
    de:{lead:"Sozialakten bleiben in Europa, in einer eigenen Datenbank des ÖSHZ, getrennt von der Gemeinde. Nichts geht ohne Ihre Durchsicht raus.",flow:["Notizen, Unterlagen, ZDSS","Arbeitsumgebung (EU, ÖSHZ-Datenbank)","Durchsicht der Sozialarbeiterin","Sonderausschuss, unterstützte Person"],never:"Sozialakten: nie für die Gemeinde sichtbar, nie zum Training eines Modells genutzt. Jeder Zugriff wird protokolliert.",role:"Rechte je Rolle: Sozialarbeiterin (eigene Akten), Leitung des Sozialdienstes, Sicherheitsberaterin (Protokolle)"}},
@@ -665,8 +666,8 @@ function ctaOpen(){
 
 /* ---------- Feuilles de dossier du tableau de bord (piste B) ---------- */
 /* c : [fr, de, 1 si point d'attention] */
-const DT={fr:{q:"À valider",chk:"Ce qui a été vérifié",prop:"Ce qui est proposé",of:"Dossier {i} sur {n}",next:"Dossier suivant",sent:"Envoyé",endH:"Tout est traité pour ce matin.",endP:"Les prochains dossiers arrivent avec les demandes de la journée.",waiting:"{n} dossiers attendent votre accord.",night:"Cette nuit : "},
- de:{q:"Zur Freigabe",chk:"Was geprüft wurde",prop:"Was vorgeschlagen wird",of:"Akte {i} von {n}",next:"Nächste Akte",sent:"Gesendet",endH:"Für heute Morgen ist alles erledigt.",endP:"Die nächsten Akten kommen mit den Anfragen des Tages.",waiting:"{n} Akten warten auf Ihre Freigabe.",night:"Heute Nacht: "}};
+const DT={fr:{q:"À valider",chk:"Ce qui a été vérifié",prop:"Ce qui se passe si vous validez",of:"Dossier {i} sur {n}",next:"Dossier suivant",sent:"Envoyé",endH:"Tout est traité pour ce matin.",endP:"Les prochains dossiers arrivent avec les demandes de la journée.",waiting:"{n} dossiers préparés pour vous.",night:"Cette nuit : "},
+ de:{q:"Zur Freigabe",chk:"Was geprüft wurde",prop:"Was nach Ihrer Freigabe passiert",of:"Vorgang {i} von {n}",next:"Nächster Vorgang",sent:"Gesendet",endH:"Für heute Morgen ist alles erledigt.",endP:"Die nächsten Vorgänge kommen mit den Anfragen des Tages.",waiting:"{n} Vorgänge für Sie vorbereitet.",night:"Heute Nacht: "}};
 const SHEETS={
 1:{t1:{s:"ok",st:{fr:"Prêt à signer",de:"Bereit zur Unterschrift"},c:[["Identité confirmée via itsme","Identität über itsme bestätigt"],["Domicile à jour dans le registre","Wohnsitz im Register aktuell"],["Ménage de 3 personnes","Haushalt mit 3 Personen"],["Gratuit selon le règlement communal (usage CPAS)","Gebührenfrei laut Gemeindereglement (Verwendung ÖSHZ)"]],p:{fr:"Composition de ménage générée, prête à signer. Envoi par iA.Téléservices, avec accusé de réception au citoyen.",de:"Haushaltszusammensetzung erstellt, bereit zur Unterschrift. Versand über iA.Téléservices, mit Eingangsbestätigung an den Bürger."}},
  t2:{s:"half",st:{fr:"1 pièce manque",de:"1 Dokument fehlt"},c:[["Mme Haas : acte trouvé dans la BAEC","Frau Haas: Urkunde in der BAEC gefunden"],["M. Brandt : né à Aix-la-Chapelle, acte absent de la BAEC","Herr Brandt: in Aachen geboren, Urkunde nicht in der BAEC",1],["Délai de 14 jours avant le 19 juin : tenable","14-Tage-Frist vor dem 19. Juni: einhaltbar"]],p:{fr:"Mail au couple, en allemand et en français, qui demande l'extrait plurilingue de l'acte de naissance.",de:"E-Mail an das Paar, auf Deutsch und Französisch, mit der Bitte um den mehrsprachigen Auszug aus dem Geburtsregister."},go:{fr:"Envoyer la demande",de:"Anfrage senden"}},
@@ -687,18 +688,18 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 pièce manque",de:"1 Dokument fehlt"},c:[["Formulaire, plans et photos présents","Formular, Pläne und Fotos vorhanden"],["Plan d'implantation absent","Lageplan fehlt",1],["Aucune zone protégée sur la parcelle","Keine Schutzzone auf der Parzelle"]],p:{fr:"Courrier au demandeur avec la liste des pièces manquantes. Le délai de décision commencera une fois le dossier complet.",de:"Schreiben an den Antragsteller mit der Liste der fehlenden Unterlagen. Die Entscheidungsfrist beginnt, sobald die Akte vollständig ist."},go:{fr:"Envoyer le relevé",de:"Liste senden"}},
  t3:{s:"ok",st:{fr:"Synthèse prête",de:"Zusammenfassung bereit"},c:[["14 réclamations reçues pendant l'enquête","14 Beschwerden während der Untersuchung eingegangen"],["4 thèmes : mobilité, eau, densité, arbres","4 Themen: Mobilität, Wasser, Dichte, Bäume"],["Chaque réclamation reliée à son auteur","Jede Beschwerde mit ihrem Verfasser verknüpft"]],p:{fr:"Synthèse pour le collège du 2 février, avec le texte intégral des réclamations en annexe.",de:"Zusammenfassung für das Kollegium am 2. Februar, mit dem vollständigen Text der Beschwerden im Anhang."},go:{fr:"Joindre au collège",de:"Dem Kollegium beifügen"}},
  t4:{s:"ok",st:{fr:"Réponse prête",de:"Antwort bereit"},c:[["Dossier complet, accusé de réception envoyé","Akte vollständig, Empfangsbestätigung verschickt"],["2 avis demandés, 1 reçu","2 Stellungnahmen angefragt, 1 eingegangen"]],p:{fr:"Réponse au bureau d'architecture : où en est le dossier, ce qui reste attendu et la date limite de décision.",de:"Antwort an das Architekturbüro: Stand der Akte, was noch aussteht und die Entscheidungsfrist."}},
- t5:{s:"half",st:{fr:"Visite à faire",de:"Ortstermin offen"},c:[["Aucun permis trouvé pour l'abri","Keine Genehmigung für das Gartenhaus gefunden"],["Photos aériennes comparées (2019, 2024)","Luftbilder verglichen (2019, 2024)"],["Constat à faire sur place par un agent","Feststellung vor Ort durch eine Mitarbeiterin",1]],p:{fr:"Fiche de visite pour jeudi. Le constat reste fait sur place, par l'agent.",de:"Besuchsformular für Donnerstag. Die Feststellung erfolgt weiterhin vor Ort, durch die Mitarbeiterin."},go:{fr:"Préparer la visite",de:"Ortstermin vorbereiten"}}},
+ t5:{s:"half",st:{fr:"Visite à faire",de:"Ortstermin offen"},c:[["Aucun permis trouvé pour l'abri","Keine Genehmigung für das Gartenhaus gefunden"],["Photos aériennes comparées (2019, 2024)","Luftbilder verglichen (2019, 2024)"],["Constat à faire sur place par un agent assermenté","Feststellung vor Ort durch eine vereidigte Bedienstete",1]],p:{fr:"Fiche de visite pour jeudi. Le constat reste fait sur place, par un agent assermenté.",de:"Besuchsformular für Donnerstag. Die Feststellung erfolgt weiterhin vor Ort, durch eine vereidigte Bedienstete."},go:{fr:"Préparer la visite",de:"Ortstermin vorbereiten"}}},
 5:{t1:{s:"half",st:{fr:"1 avis manque",de:"1 Stellungnahme fehlt"},c:[["12 points classés par service","12 Punkte nach Dienst geordnet"],["Projets de délibération joints","Beschlussentwürfe beigefügt"],["Point 7 : avis du directeur financier absent","Punkt 7: Stellungnahme des Finanzdirektors fehlt",1]],p:{fr:"Demande d'avis au directeur financier pour le point 7. L'ordre du jour part au bourgmestre et au directeur général dès sa réponse.",de:"Anfrage an den Finanzdirektor zu Punkt 7. Die Tagesordnung geht an Bürgermeister und Generaldirektor, sobald er antwortet."},go:{fr:"Demander l'avis",de:"Stellungnahme anfordern"}},
  t2:{s:"half",st:{fr:"2 dossiers manquent",de:"2 Akten fehlen"},c:[["Ordre du jour arrêté par le collège","Tagesordnung vom Kollegium festgelegt"],["Délai : envoi au plus tard vendredi","Frist: Versand spätestens Freitag"],["2 dossiers pas encore consultables","2 Akten noch nicht einsehbar",1]],p:{fr:"Relance aux 2 services concernés. La convocation part dès que les dossiers sont complets.",de:"Nachfrage an die 2 betroffenen Dienste. Die Einberufung geht raus, sobald die Akten vollständig sind."},go:{fr:"Relancer les services",de:"Dienste erinnern"}},
  t3:{s:"ok",st:{fr:"Extraits prêts",de:"Auszüge bereit"},c:[["7 extraits générés depuis iA.Delib","7 Auszüge aus iA.Delib erstellt"],["Destinataires proposés pour chacun","Empfänger je Auszug vorgeschlagen"],["2 actes soumis à la tutelle repérés","2 aufsichtspflichtige Akten erkannt"]],p:{fr:"Extraits envoyés aux services après signature. Les 2 actes pour la tutelle sont préparés.",de:"Auszüge nach Unterschrift an die Dienste. Die 2 Akten für die Aufsicht sind vorbereitet."}},
  t4:{s:"ok",st:{fr:"Répartition prête",de:"Verteilung bereit"},c:[["23 plis classés par service","23 Briefe nach Dienst zugeordnet"],["2 urgences repérées, dont un recours","2 dringende Fälle, darunter ein Widerspruch"],["1 courrier en allemand résumé en français","1 französischer Brief auf Deutsch zusammengefasst"]],p:{fr:"Répartition aux services, urgences signalées au directeur général.",de:"Verteilung an die Dienste, dringende Fälle dem Generaldirektor gemeldet."}},
  t5:{s:"half",st:{fr:"3 passages à vérifier",de:"3 Stellen zu prüfen"},c:[["Brouillon rédigé à partir des notes de séance","Entwurf aus den Sitzungsnotizen verfasst"],["Votes et présences repris","Abstimmungen und Anwesenheiten übernommen"],["3 interventions à vérifier","3 Wortmeldungen zu prüfen",1]],p:{fr:"Projet de procès-verbal à relire. Les passages incertains sont surlignés.",de:"Protokollentwurf zum Gegenlesen. Unsichere Stellen sind markiert."},go:{fr:"Ouvrir pour relecture",de:"Zum Gegenlesen öffnen"}}},
-6:{t1:{s:"ok",st:{fr:"Prête à envoyer",de:"Versandbereit"},c:[["15 points résumés, une page chacun","15 Punkte zusammengefasst, je eine Seite"],["Avis juridiques et financiers repris","Rechtliche und finanzielle Stellungnahmen übernommen"],["2 points sensibles signalés","2 heikle Punkte markiert"]],p:{fr:"Note de synthèse envoyée au bourgmestre et aux échevins avant la séance de 9 h.",de:"Kurzvermerk vor der Sitzung um 9 Uhr an Bürgermeister und Schöffen gesendet."}},
+6:{t1:{s:"ok",st:{fr:"Prête à envoyer",de:"Versandbereit"},c:[["15 points en 2 pages, 3 lignes chacun","15 Punkte auf 2 Seiten, je 3 Zeilen"],["Avis juridiques et financiers repris","Rechtliche und finanzielle Stellungnahmen übernommen"],["2 points sensibles signalés","2 heikle Punkte markiert"]],p:{fr:"Note de 2 pages envoyée dès 8 h au bourgmestre et aux échevins, les 2 points sensibles en tête.",de:"Vermerk von 2 Seiten ab 8 Uhr an Bürgermeister und Schöffen gesendet, die 2 heiklen Punkte zuerst."}},
  t2:{s:"half",st:{fr:"4 services sans retour",de:"4 Dienste ohne Rückmeldung"},c:[["5 services sur 9 ont envoyé leurs points","5 von 9 Diensten haben ihre Punkte geschickt"],["Ordre du jour provisoire mis en forme","Vorläufige Tagesordnung in Form gebracht"],["4 services sans retour","4 Dienste ohne Rückmeldung",1]],p:{fr:"Rappel court aux 4 services, avec l'heure limite de mercredi midi.",de:"Kurze Erinnerung an die 4 Dienste, mit Frist Mittwoch 12 Uhr."},go:{fr:"Relancer les services",de:"Dienste erinnern"}},
  t3:{s:"ok",st:{fr:"Point d'avancement prêt",de:"Sachstand bereit"},c:[["42 actions reprises des 14 notes des services","42 Maßnahmen aus den 14 Vermerken der Dienste übernommen"],["7 actions en retard, avec leur cause","7 verspätete Maßnahmen, mit Ursache"],["Service responsable indiqué pour chacune","Zuständiger Dienst jeweils angegeben"]],p:{fr:"Point d'avancement du PST pour le collège du 2 février.",de:"PST-Sachstand für das Kollegium am 2. Februar."},go:{fr:"Joindre au collège",de:"Dem Kollegium beifügen"}},
  t4:{s:"half",st:{fr:"3 anomalies",de:"3 Auffälligkeiten"},c:[["112 bons de commande du trimestre relus","112 Bestellscheine des Quartals gesichtet"],["Services concernés identifiés","Betroffene Dienste ermittelt"],["3 bons sans engagement préalable","3 Bestellscheine ohne vorherige Mittelbindung",1]],p:{fr:"Note de rappel de la procédure aux 3 services, en copie au directeur financier. À présenter au comité de jeudi.",de:"Hinweis zum Verfahren an die 3 Dienste, in Kopie an den Finanzdirektor. Im Ausschuss am Donnerstag vorzustellen."},go:{fr:"Envoyer la note",de:"Hinweis senden"}},
  t5:{s:"ok",st:{fr:"Résumé prêt",de:"Zusammenfassung bereit"},c:[["Budget 2027 approuvé","Haushalt 2027 genehmigt"],["1 remarque : dépenses de personnel","1 Anmerkung: Personalausgaben"],["Aucune échéance de réponse imposée","Keine Antwortfrist vorgegeben"]],p:{fr:"Note au collège et au directeur financier, avec l'arrêté en annexe.",de:"Vermerk an Kollegium und Finanzdirektor, mit dem Erlass im Anhang."}}},
-7:{t1:{s:"ok",st:{fr:"Projet d'avis prêt",de:"Gutachtenentwurf bereit"},c:[["Crédit disponible au budget extraordinaire 2027","Mittel im außerordentlichen Haushalt 2027 verfügbar"],["Mode de passation conforme au montant","Vergabeverfahren passend zum Betrag"],["Délibération et cahier des charges vérifiés","Beschluss und Lastenheft geprüft"]],p:{fr:"Projet d'avis favorable, à relire et signer, puis joint au dossier du collège.",de:"Entwurf eines positiven Gutachtens, gegenzulesen und zu unterschreiben, dann der Kollegiumsakte beigefügt."}},
+7:{t1:{s:"ok",st:{fr:"Projet d'avis prêt",de:"Gutachtenentwurf bereit"},c:[["Crédit disponible au budget extraordinaire 2027","Mittel im außerordentlichen Haushalt 2027 verfügbar"],["Mode de passation conforme au montant","Vergabeverfahren passend zum Betrag"],["Délibération et cahier des charges vérifiés","Beschluss und Lastenheft geprüft"]],p:{fr:"Projet d'avis avec les points contrôlés. Vous concluez et signez, puis il est joint au dossier du collège.",de:"Gutachtenentwurf mit den geprüften Punkten. Sie ziehen die Schlussfolgerung und unterschreiben, dann wird er der Kollegiumsakte beigefügt."}},
  t2:{s:"half",st:{fr:"3 factures bloquées",de:"3 Rechnungen blockiert"},c:[["45 factures rapprochées","45 Rechnungen abgeglichen"],["Services concernés identifiés","Betroffene Dienste ermittelt"],["3 factures sans engagement préalable","3 Rechnungen ohne vorherige Mittelbindung",1]],p:{fr:"Demande de régularisation aux 3 services, en copie à la direction générale.",de:"Bitte um Bereinigung an die 3 Dienste, in Kopie an die Generaldirektion."},go:{fr:"Demander la régularisation",de:"Bereinigung anfordern"}},
  t3:{s:"ok",st:{fr:"Prévision à jour",de:"Vorschau aktuell"},c:[["Extraits de la banque repris","Kontoauszüge übernommen"],["Échéances connues ajoutées","Bekannte Fälligkeiten ergänzt"],["Point le plus bas mi-mars, sans crédit de caisse","Tiefster Stand Mitte März, ohne Kassenkredit"]],p:{fr:"Prévision à 3 mois, avec ses hypothèses, envoyée au collège pour information.",de:"Vorschau auf 3 Monate mit Annahmen, zur Information an das Kollegium."}},
  t4:{s:"half",st:{fr:"2 pièces manquent",de:"2 Unterlagen fehlen"},c:[["Factures et preuves de paiement réunies","Rechnungen und Zahlungsnachweise gesammelt"],["Procès-verbal de réception des travaux absent","Abnahmeprotokoll fehlt",1],["1 facture absente","1 Rechnung fehlt",1]],p:{fr:"Relance au service Travaux. Le dossier part dès que les 2 pièces sont là.",de:"Nachfrage an den Bauhof. Der Antrag geht raus, sobald die 2 Unterlagen da sind."},go:{fr:"Relancer le service Travaux",de:"Bauhof erinnern"}},
@@ -711,9 +712,9 @@ const SHEETS={
 9:{t1:{s:"ok",st:{fr:"Prêt à signer",de:"Bereit zur Unterschrift"},c:[["Rues et horaires repris de l'avis de la police","Straßen und Zeiten aus der Stellungnahme der Polizei"],["Plan de déviation joint","Umleitungsplan beigefügt"],["Texte en français et en allemand","Text auf Französisch und Deutsch"]],p:{fr:"Arrêté signé, puis affiché et transmis à la zone de police et au service communication.",de:"Erlass unterschrieben, dann ausgehängt und an Polizeizone und Kommunikationsdienst übermittelt."},go:{fr:"Signer l'arrêté",de:"Erlass unterschreiben"}},
  t2:{s:"half",st:{fr:"1 avis attendu",de:"1 Stellungnahme ausstehend"},c:[["Avis de la zone de police reçu","Stellungnahme der Polizeizone eingegangen"],["Parcours et horaires arrêtés","Strecke und Zeiten festgelegt"],["Avis de la zone de secours pas encore reçu","Stellungnahme der Hilfeleistungszone fehlt noch",1]],p:{fr:"Rappel courtois à la zone de secours, avant la coordination de jeudi.",de:"Freundliche Erinnerung an die Hilfeleistungszone vor der Koordination am Donnerstag."},go:{fr:"Relancer la zone de secours",de:"Hilfeleistungszone erinnern"}},
  t3:{s:"ok",st:{fr:"Réponses prêtes",de:"Antworten bereit"},c:[["12 lettres classées par sujet","12 Briefe nach Thema zugeordnet"],["Service concerné prévenu pour chacune","Zuständiger Dienst jeweils informiert"],["2 demandes de rendez-vous","2 Terminanfragen"]],p:{fr:"10 réponses à votre nom, à relire. 2 rendez-vous proposés dans votre agenda.",de:"10 Antworten in Ihrem Namen, zum Gegenlesen. 2 Termine in Ihrem Kalender vorgeschlagen."}},
- t4:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["15 points, une page chacun","15 Punkte, je eine Seite"],["2 points sensibles signalés","2 heikle Punkte markiert"],["Vos 3 questions ont une réponse","Ihre 3 Fragen sind beantwortet"]],p:{fr:"Note de la direction générale, à lire avant la séance de 9 h.",de:"Vermerk der Generaldirektion, vor der Sitzung um 9 Uhr zu lesen."},go:{fr:"Marquer comme lue",de:"Als gelesen markieren"}},
+ t4:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["15 points en 2 pages, 3 lignes chacun","15 Punkte auf 2 Seiten, je 3 Zeilen"],["2 points sensibles signalés","2 heikle Punkte markiert"],["Vos 3 questions ont une réponse","Ihre 3 Fragen sind beantwortet"]],p:{fr:"Note de la direction générale, à lire avant la séance de 9 h.",de:"Vermerk der Generaldirektion, vor der Sitzung um 9 Uhr zu lesen."},go:{fr:"Marquer comme lue",de:"Als gelesen markieren"}},
  t5:{s:"ok",st:{fr:"Cérémonie prête",de:"Zeremonie vorbereitet"},c:[["Noms et témoins vérifiés avec l'état civil","Namen und Trauzeugen mit dem Standesamt geprüft"],["Déroulé de la cérémonie","Ablauf der Zeremonie"],["Mot d'accueil en FR et DE","Begrüßungsworte auf FR und DE"]],p:{fr:"Mot d'accueil à relire, imprimé pour 11 h.",de:"Begrüßungsworte zum Gegenlesen, für 11 Uhr ausgedruckt."}}},
-10:{t1:{s:"ok",st:{fr:"Réponse prête",de:"Antwort bereit"},c:[["38 pannes signalées en 2026, 31 réparées","38 Störungen 2026 gemeldet, 31 behoben"],["7 en attente du gestionnaire de réseau","7 warten auf den Netzbetreiber"],["Texte en français et en allemand","Text auf Französisch und Deutsch"]],p:{fr:"Réponse transmise au conseiller et jointe aux pièces du conseil du 8 février.",de:"Antwort an das Ratsmitglied übermittelt und den Unterlagen des Gemeinderats vom 8. Februar beigefügt."},go:{fr:"Valider la réponse",de:"Antwort freigeben"}},
+10:{t1:{s:"ok",st:{fr:"Réponse prête",de:"Antwort bereit"},c:[["38 pannes signalées en 2026, 31 réparées","38 Störungen 2026 gemeldet, 31 behoben"],["7 en attente du gestionnaire de réseau","7 warten auf den Netzbetreiber"],["Texte en français et en allemand","Text auf Französisch und Deutsch"]],p:{fr:"Réponse soumise au collège du 2 février, puis transmise au conseiller et jointe aux pièces du conseil du 8 février.",de:"Antwort dem Kollegium vom 2. Februar vorgelegt, dann an das Ratsmitglied übermittelt und den Unterlagen des Gemeinderats vom 8. Februar beigefügt."},go:{fr:"Valider la réponse",de:"Antwort freigeben"}},
  t2:{s:"half",st:{fr:"1 avis attendu",de:"1 Gutachten ausstehend"},c:[["Projet de délibération rédigé","Beschlussentwurf verfasst"],["Rapport d'analyse des offres joint","Bericht zur Angebotsprüfung beigefügt"],["Avis de légalité du directeur financier pas encore rendu","Legalitätsgutachten des Finanzdirektors fehlt noch",1]],p:{fr:"Demande au directeur financier : si l'avis est rendu vendredi, le point peut passer au collège du 2 février. Sinon, le point passe au collège suivant.",de:"Anfrage an den Finanzdirektor: Ein Gutachten bis Freitag ermöglicht das Kollegium vom 2. Februar. Sonst geht der Punkt ins nächste Kollegium."},go:{fr:"Demander l'avis pour vendredi",de:"Gutachten bis Freitag anfragen"}},
  t3:{s:"ok",st:{fr:"Présentation prête",de:"Präsentation bereit"},c:[["3 semaines de travaux, déviation par la rue Neuve","3 Wochen Arbeiten, Umleitung über die Neustraße"],["Avis de la police sur la déviation repris","Stellungnahme der Polizei zur Umleitung übernommen"],["Toutes-boîtes du service communication joint","Postwurf des Kommunikationsdienstes beigefügt"]],p:{fr:"Présentation pour mercredi 19 h, avec les réponses aux questions que posent souvent les riverains.",de:"Präsentation für Mittwoch 19 Uhr, mit Antworten auf die Fragen, die Anwohner oft stellen."}},
  t4:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["15 points, dont 3 dans vos attributions","15 Punkte, davon 3 in Ihrem Bereich"],["Vos 3 points résumés en une page","Ihre 3 Punkte auf je einer Seite"],["Questions probables de vos collègues","Wahrscheinliche Fragen Ihrer Kollegen"]],p:{fr:"Note à lire avant la séance de 9 h.",de:"Vermerk vor der Sitzung um 9 Uhr zu lesen."},go:{fr:"Marquer comme lue",de:"Als gelesen markieren"}},
@@ -723,7 +724,7 @@ const SHEETS={
  t3:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["Dotation de l'an dernier reprise","Dotation des Vorjahres übernommen"],["Trajectoire fixée par la Wallonie","Von der Wallonie festgelegter Verlauf"],["Questions probables des bourgmestres","Wahrscheinliche Fragen der Bürgermeister"]],p:{fr:"Note pour porter la position du collège au conseil de zone du 3 février.",de:"Vermerk, um die Position des Kollegiums im Zonenrat am 3. Februar zu vertreten."}},
  t4:{s:"ok",st:{fr:"Réponses prêtes",de:"Antworten bereit"},c:[["9 courriers classés par sujet","9 Schreiben nach Thema zugeordnet"],["Service provincial prévenu pour chacun","Zuständiger Provinzdienst jeweils informiert"],["2 demandes de rendez-vous, dont 1 en allemand","2 Terminanfragen, davon 1 auf Deutsch"]],p:{fr:"7 réponses à votre nom, à relire. 2 rendez-vous proposés dans votre agenda.",de:"7 Antworten in Ihrem Namen, zum Gegenlesen. 2 Termine in Ihrem Kalender vorgeschlagen."}},
  t5:{s:"ok",st:{fr:"Bilan prêt",de:"Bilanz bereit"},c:[["Projets soutenus classés par domaine","Unterstützte Projekte nach Bereich geordnet"],["Chiffres des services provinciaux","Zahlen der Provinzdienste"],["Version allemande relue","Deutsche Fassung gegengelesen"]],p:{fr:"Bilan à envoyer aux membres du comité d'accompagnement, en FR et en DE.",de:"Bilanz an die Mitglieder des Begleitausschusses, auf FR und DE."}}},
-12:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["3 départs confirmés par la liste du personnel","3 Abgänge durch die Personalliste bestätigt"],["Comptes, licences et logiciels métier listés","Konten, Lizenzen und Fachanwendungen aufgelistet"],["Boîtes à transférer à leur service","Postfächer an ihren Dienst zu übertragen"]],p:{fr:"Comptes désactivés, licences libérées, boîtes confiées au chef de service. Chaque étape au journal.",de:"Konten deaktiviert, Lizenzen freigegeben, Postfächer der Dienstleitung übergeben. Jeder Schritt im Protokoll."},go:{fr:"Retirer les accès",de:"Zugänge entziehen"}},
+12:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["3 départs confirmés par la liste du personnel","3 Abgänge durch die Personalliste bestätigt"],["Comptes, licences et logiciels métier listés","Konten, Lizenzen und Fachanwendungen aufgelistet"],["Boîtes à transférer à leur service","Postfächer an ihren Dienst zu übertragen"]],p:{fr:"Comptes désactivés par le compte de service que vous contrôlez, licences libérées, boîtes partagées transférées au service. Chaque étape au journal.",de:"Konten über das von Ihnen kontrollierte Dienstkonto deaktiviert, Lizenzen freigegeben, Gruppenpostfächer an den Dienst übertragen. Jeder Schritt im Protokoll."},go:{fr:"Retirer les accès",de:"Zugänge entziehen"}},
  t2:{s:"half",st:{fr:"1 information manque",de:"1 Angabe fehlt"},c:[["Note de 2 pages pour le comité de direction","2-seitiger Vermerk für den Direktionsausschuss"],["Plus de 50 agents : la taille est atteinte","Über 50 Mitarbeitende: Größe erreicht"],["Réinjection des panneaux solaires sur le réseau : à confirmer","Einspeisung der Solaranlage ins Netz: zu bestätigen",1]],p:{fr:"Question au service énergie, pour que la note soit complète avant jeudi 14 h.",de:"Frage an den Energiedienst, damit der Vermerk vor Donnerstag 14 Uhr vollständig ist."},go:{fr:"Demander au service énergie",de:"Energiedienst fragen"}},
  t3:{s:"ok",st:{fr:"Contenu",de:"Eingedämmt"},c:[["Message retiré des 27 boîtes","Nachricht aus 27 Postfächern entfernt"],["Mot de passe changé, connexion bloquée","Passwort geändert, Anmeldung blockiert"],["Aucune autre activité suspecte","Keine weitere verdächtige Aktivität"]],p:{fr:"Court message aux agents, avec une capture de l'e-mail et ce qu'il faut faire.",de:"Kurze Nachricht an die Mitarbeitenden, mit Bild der E-Mail und dem, was zu tun ist."}},
  t4:{s:"ok",st:{fr:"Avis prêt",de:"Stellungnahme bereit"},c:[["Conditions de l'outil lues","Nutzungsbedingungen gelesen"],["Données envoyées hors d'Europe","Daten werden außerhalb Europas verarbeitet"],["Solution interne possible","Interne Lösung möglich"]],p:{fr:"Avis au service communication : pas de document interne dans cet outil, et une alternative qui garde les données en Europe.",de:"Stellungnahme an den Kommunikationsdienst: keine internen Dokumente in diesem Werkzeug, und eine Alternative, die die Daten in Europa hält."}},
@@ -733,7 +734,7 @@ const SHEETS={
  t3:{s:"ok",st:{fr:"Avis prêt",de:"Stellungnahme bereit"},c:[["Conditions de l'outil lues","Nutzungsbedingungen gelesen"],["Pas de clause de sous-traitance","Keine Auftragsverarbeitungsklausel"],["Avis du service informatique joint","Stellungnahme der IT beigefügt"]],p:{fr:"Avis pour la réunion de demain : pas de document interne dans cet outil, et une alternative en Europe.",de:"Stellungnahme für die Besprechung morgen: keine internen Dokumente in diesem Werkzeug, und eine Alternative in Europa."}},
  t4:{s:"ok",st:{fr:"Brouillons prêts",de:"Entwürfe bereit"},c:[["4 fiches rédigées","4 Einträge verfasst"],["Finalités et durées de conservation reprises","Zwecke und Aufbewahrungsfristen übernommen"],["2 questions pour les services","2 Fragen an die Dienste"]],p:{fr:"Fiches envoyées aux services pour relecture, puis ajoutées au registre.",de:"Einträge zur Prüfung an die Dienste, danach ins Verzeichnis übernommen."}},
  t5:{s:"ok",st:{fr:"Relu",de:"Geprüft"},c:[["Clauses de l'article 28 vérifiées","Klauseln nach Artikel 28 geprüft"],["2 clauses manquantes","2 fehlende Klauseln"],["Texte de remplacement proposé","Ersatztext vorgeschlagen"]],p:{fr:"Remarques envoyées au service des marchés, à transmettre au fournisseur.",de:"Anmerkungen an den Vergabedienst, zur Weitergabe an den Anbieter."}}},
-14:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["20 accès tirés au hasard","20 Zugriffe zufällig ausgewählt"],["19 liés à un dossier ouvert","19 mit offener Akte verknüpft"],["1 demande de justification rédigée","1 Begründungsanfrage verfasst"]],p:{fr:"Contrôle validé et inscrit au journal. La demande de justification part à l'agent, avec copie à son chef de service.",de:"Kontrolle freigegeben und protokolliert. Die Begründungsanfrage geht an den Mitarbeitenden, in Kopie an die Dienstleitung."},go:{fr:"Valider le contrôle",de:"Kontrolle freigeben"}},
+14:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["20 accès tirés au hasard","20 Zugriffe zufällig ausgewählt"],["19 liés à un dossier ouvert","19 mit offener Akte verknüpft"],["1 demande de justification rédigée","1 Begründungsanfrage verfasst"]],p:{fr:"Contrôle validé et inscrit au journal. La demande de justification part à l'agent seul. Son chef de service n'est informé que si l'accès reste injustifié.",de:"Kontrolle freigegeben und protokolliert. Die Begründungsanfrage geht an den Mitarbeitenden, in Kopie an die Dienstleitung."},go:{fr:"Valider le contrôle",de:"Kontrolle freigeben"}},
  t2:{s:"half",st:{fr:"1 contact manque",de:"1 Kontakt fehlt"},c:[["Scénario de panne rédigé","Ausfallszenario verfasst"],["Sauvegardes à restaurer identifiées","Wiederherzustellende Sicherungen bestimmt"],["Contact d'urgence du fournisseur pas à jour","Notfallkontakt des Anbieters nicht aktuell",1]],p:{fr:"Demande au fournisseur du logiciel social, pour un contact joignable vendredi.",de:"Anfrage an den Anbieter der Sozialsoftware, für einen am Freitag erreichbaren Kontakt."},go:{fr:"Demander au fournisseur",de:"Anbieter fragen"}},
  t3:{s:"ok",st:{fr:"Fiche prête",de:"Bericht bereit"},c:[["Chronologie de l'informatique reprise","Chronologie der IT übernommen"],["Avis du DPO joint","Stellungnahme des DSB beigefügt"],["2 mesures proposées","2 Maßnahmen vorgeschlagen"]],p:{fr:"Fiche d'incident à classer, mesures à présenter au comité de direction.",de:"Vorfallsbericht abzulegen, Maßnahmen dem Direktionsausschuss vorzustellen."}},
  t4:{s:"ok",st:{fr:"Projet prêt",de:"Entwurf bereit"},c:[["Chapitre télétravail ajouté","Kapitel Telearbeit ergänzt"],["Chapitre outils d'IA en ligne ajouté","Kapitel Online-KI-Werkzeuge ergänzt"],["Relu avec l'informatique et le DPO","Mit IT und DSB gegengelesen"]],p:{fr:"Projet à présenter jeudi au comité de direction pour approbation.",de:"Entwurf am Donnerstag dem Direktionsausschuss zur Genehmigung vorzulegen."}},
@@ -756,7 +757,7 @@ const SHEETS={
 18:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Tarif voté pour les associations locales","Beschlossener Tarif für örtliche Vereine"],["Attestation d'assurance du comité jointe","Versicherungsnachweis des Komitees beigefügt"],["Capacité et consignes de sécurité reprises","Kapazität und Sicherheitsvorgaben übernommen"]],p:{fr:"Contrat envoyé au comité des fêtes pour signature, état des lieux prévu le samedi 6 février.",de:"Vertrag zur Unterschrift an das Festkomitee, Übergabe am Samstag, 6. Februar."},go:{fr:"Envoyer le contrat",de:"Vertrag senden"}},
  t2:{s:"half",st:{fr:"1 montant manque",de:"1 Betrag fehlt"},c:[["Objectifs repris du contrat de gestion","Ziele aus dem Geschäftsführungsvertrag übernommen"],["Chiffres 2026 et tarifs 2027","Zahlen 2026 und Tarife 2027"],["Dotation communale 2027 pas encore confirmée par écrit","Gemeindedotation 2027 noch nicht schriftlich bestätigt",1]],p:{fr:"Demande au directeur financier de la commune, pour une réponse avant le conseil d'administration de jeudi.",de:"Anfrage an den Finanzdirektor der Gemeinde, mit Antwort vor dem Verwaltungsrat am Donnerstag."},go:{fr:"Demander la confirmation",de:"Bestätigung anfragen"}},
  t3:{s:"ok",st:{fr:"Croisé",de:"Abgeglichen"},c:[["12 demandes tiennent dans le planning","12 Anfragen passen in den Plan"],["2 clubs sur le même créneau du mardi","2 Vereine für dieselbe Dienstagszeit"],["Règles d'attribution du conseil d'administration appliquées","Vergaberegeln des Verwaltungsrats angewendet"]],p:{fr:"Planning envoyé aux 12 clubs, et 2 solutions pour la réunion de mercredi.",de:"Plan an die 12 Vereine, und 2 Lösungen für das Treffen am Mittwoch."}},
- t4:{s:"ok",st:{fr:"Vérifiée",de:"Geprüft"},c:[["Index de compteur corrects","Zählerstände korrekt"],["2 week-ends de tournoi en plus","2 zusätzliche Turnierwochenenden"],["Chauffage en mode jour pendant les congés","Heizung im Tagbetrieb während der Ferien"]],p:{fr:"Facture payée, et réglage du chauffage revu avec le concierge.",de:"Rechnung bezahlt, Heizungseinstellung mit dem Hausmeister überprüft."}},
+ t4:{s:"ok",st:{fr:"Vérifiée",de:"Geprüft"},c:[["Index de compteur corrects","Zählerstände korrekt"],["2 week-ends de tournoi en plus","2 zusätzliche Turnierwochenenden"],["Chauffage en mode jour pendant les congés","Heizung im Tagbetrieb während der Ferien"]],p:{fr:"Facture validée pour paiement, et réglage du chauffage revu avec le concierge.",de:"Rechnung zur Zahlung freigegeben, Heizungseinstellung mit dem Hausmeister überprüft."}},
  t5:{s:"ok",st:{fr:"Calculés",de:"Berechnet"},c:[["Taux d'occupation des salles","Belegungsquote der Säle"],["Recettes de location","Mieteinnahmen"],["5 indicateurs sur 6 dans l'objectif","5 von 6 Kennzahlen im Ziel"]],p:{fr:"Tableau joint au dossier du conseil d'administration.",de:"Tabelle zu den Unterlagen des Verwaltungsrats."}}},
 19:{t1:{s:"ok",st:{fr:"Prêtes",de:"Bereit"},c:[["Ordre du jour et note de synthèse","Tagesordnung und Synthesevermerk"],["Une proposition de décision par point","Ein Beschlussvorschlag je Punkt"],["Statuts coordonnés en annexe","Koordinierte Statuten als Anlage"]],p:{fr:"Convocations envoyées aux 24 communes, pour que chaque conseil communal puisse délibérer avant l'assemblée.",de:"Einladungen an die 24 Gemeinden, damit jeder Gemeinderat vor der Versammlung Stellung nehmen kann."},go:{fr:"Envoyer les convocations",de:"Einladungen senden"}},
  t2:{s:"half",st:{fr:"1 relevé manque",de:"1 Aufstellung fehlt"},c:[["Décisions du comité reprises","Ausschussbeschlüsse übernommen"],["Montants repris de la comptabilité","Beträge aus der Buchhaltung"],["Présences du 4e trimestre au conseil d'administration","Anwesenheiten im Verwaltungsrat, 4. Quartal",1]],p:{fr:"Demande au service juridique, pour compléter le rapport avant le comité de jeudi.",de:"Anfrage an den Rechtsdienst, um den Bericht vor dem Ausschuss am Donnerstag zu ergänzen."},go:{fr:"Demander le relevé",de:"Aufstellung anfragen"}},
@@ -764,7 +765,7 @@ const SHEETS={
  t4:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Dates du chantier reprises de la commune","Baustellendaten von der Gemeinde übernommen"],["Point de collecte rue Neuve","Sammelpunkt Neustraße"],["Message en FR et en DE","Nachricht auf FR und DE"]],p:{fr:"Tournée modifiée et message envoyé à la commune pour ses habitants.",de:"Tour geändert und Nachricht an die Gemeinde für ihre Einwohner."}},
  t5:{s:"ok",st:{fr:"Calculés",de:"Berechnet"},c:[["Tonnages et taux de tri 2026","Tonnagen und Sortierquote 2026"],["Coût par habitant","Kosten je Einwohner"],["7 objectifs sur 9 tenus","7 von 9 Zielen erreicht"]],p:{fr:"Note d'évaluation jointe au dossier du conseil d'administration.",de:"Bewertungsvermerk zu den Unterlagen des Verwaltungsrats."}}},
 20:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Parcours et rues fermées repris de l'arrêté","Strecke und gesperrte Straßen aus dem Erlass"],["Horaires du comité des fêtes","Zeiten des Festkomitees"],["Liaison avec la zone de secours","Verbindung zur Hilfeleistungszone"]],p:{fr:"Ordre de service diffusé aux officiers, et copie au bourgmestre.",de:"Dienstanweisung an die Offiziere, mit Kopie an den Bürgermeister."},go:{fr:"Valider l'ordre de service",de:"Dienstanweisung freigeben"}},
- t2:{s:"half",st:{fr:"1 série manque",de:"1 Reihe fehlt"},c:[["Objectifs repris du plan zonal","Ziele aus dem zonalen Sicherheitsplan"],["Rapports des 3 premiers trimestres","Berichte der ersten 3 Quartale"],["Statistiques du 4e trimestre pas encore reçues","Statistiken des 4. Quartals noch nicht erhalten",1]],p:{fr:"Relance à la police fédérale, pour une évaluation complète avant le conseil zonal de sécurité.",de:"Erinnerung an die föderale Polizei, für eine vollständige Bewertung vor dem zonalen Sicherheitsrat."},go:{fr:"Relancer la demande",de:"Anfrage erinnern"}},
+ t2:{s:"half",st:{fr:"1 série manque",de:"1 Reihe fehlt"},c:[["Objectifs repris du plan zonal","Ziele aus dem zonalen Sicherheitsplan"],["Rapports des 3 premiers trimestres","Berichte der ersten 3 Quartale"],["Statistiques du 4e trimestre pas encore reçues","Statistiken des 4. Quartals noch nicht erhalten",1]],p:{fr:"Relance à la police fédérale, pour une évaluation complète avant le conseil zonal de sécurité.",de:"Erinnerung an die föderale Polizei, für eine vollständige Bewertung vor dem zonalen Sicherheitsrat."},go:{fr:"Relancer la demande",de:"Erinnerung senden"}},
  t3:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Signalisation reprise du service travaux","Beschilderung vom Bauamt übernommen"],["Déviation par la rue Neuve","Umleitung über die Neustraße"],["Contrôles aux heures d'école","Kontrollen zu Schulzeiten"]],p:{fr:"Plan de contrôles transmis à l'inspecteur de quartier.",de:"Kontrollplan an den Bezirksinspektor."}},
  t4:{s:"ok",st:{fr:"Prête",de:"Bereit"},c:[["Clé de répartition de la zone","Verteilungsschlüssel der Zone"],["Comparaison avec 2026","Vergleich mit 2026"],["Dotation fédérale intégrée","Föderale Dotation berücksichtigt"]],p:{fr:"Note jointe au dossier du collège de police.",de:"Vermerk zu den Unterlagen des Polizeikollegiums."}},
  t5:{s:"ok",st:{fr:"Rédigées",de:"Verfasst"},c:[["Informations publiques de la zone","Öffentliche Informationen der Zone"],["Aucune donnée d'enquête","Keine Ermittlungsdaten"],["3 renvois vers la commune","3 Verweise an die Gemeinde"]],p:{fr:"19 réponses envoyées depuis la boîte de la zone après votre accord.",de:"19 Antworten nach Ihrer Zustimmung aus dem Postfach der Zone versendet."}}}};
@@ -835,9 +836,9 @@ const PROF={
    m:{fr:"Message vocal de 8 h 12",de:"Sprachnachricht von 8:12 Uhr"},
    ai:{fr:"<b>Réponse prête :</b> collecte PMC le mardi, calendrier de l'intercommunale joint. SMS de rappel proposé.",de:"<b>Antwort bereit:</b> PMK-Abfuhr dienstags, Kalender der Interkommunale beigefügt. Erinnerungs-SMS vorgeschlagen."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-1",de:"T-1"},t:{fr:"Nid-de-poule : pas de retour des Travaux",de:"Schlagloch: keine Rückmeldung vom Bauhof"},s:{fr:"Relance rédigée",de:"Nachfrage verfasst"}},
-  {c:"w",d:{fr:"J-2",de:"T-2"},t:{fr:"Salle polyvalente : caution non reçue",de:"Mehrzweckhalle: Kaution nicht eingegangen"},s:{fr:"Rappel prêt",de:"Erinnerung bereit"}},
-  {c:"w",d:{fr:"J-5",de:"T-5"},t:{fr:"3 objets trouvés à remettre",de:"3 Fundsachen zurückzugeben"},s:{fr:"Avis aux propriétaires rédigés",de:"Benachrichtigungen verfasst"}},
+  {c:"r",d:{fr:"J-1",de:"morgen"},t:{fr:"Nid-de-poule : pas de retour des Travaux",de:"Schlagloch: keine Rückmeldung vom Bauhof"},s:{fr:"Relance rédigée",de:"Nachfrage verfasst"}},
+  {c:"w",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Salle polyvalente : caution non reçue",de:"Mehrzweckhalle: Kaution nicht eingegangen"},s:{fr:"Rappel prêt",de:"Erinnerung bereit"}},
+  {c:"w",d:{fr:"J-5",de:"in 5 Tagen"},t:{fr:"3 objets trouvés à remettre",de:"3 Fundsachen zurückzugeben"},s:{fr:"Avis aux propriétaires rédigés",de:"Benachrichtigungen verfasst"}},
   {c:"",d:{fr:"J-12",de:"T-12"},t:{fr:"Horaires du congé de carnaval à publier sur le site",de:"Öffnungszeiten in den Karnevalsferien auf der Website veröffentlichen"},s:{fr:"Texte FR et DE rédigé",de:"Text auf FR und DE verfasst"}}],
  RDV:[["9:00",{fr:"Livraison de mobilier · salle du conseil",de:"Möbellieferung · Ratssaal"},"ok",{fr:"prévenu",de:"informiert"}],
   ["9:30",{fr:"M. Hennen · Population",de:"Herr Hennen · Bevölkerung"},"ok",{fr:"prévenu",de:"informiert"}],
@@ -953,9 +954,9 @@ const PROF={
    m:{fr:"Presse régionale, hier à 18 h",de:"Regionalpresse, gestern um 18 Uhr"},
    ai:{fr:"<b>Réponse rédigée</b> avec les chiffres validés du dossier. À relire par l'échevin avant envoi.",de:"<b>Antwort verfasst</b> mit den freigegebenen Zahlen der Akte. Vor dem Versand vom Schöffen gegenzulesen."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"Bulletin : remise à l'imprimeur",de:"Gemeindeblatt: Abgabe an die Druckerei"},s:{fr:"4 articles en brouillon",de:"4 Artikel im Entwurf"}},
-  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Conseil communal : annonce sur les réseaux",de:"Gemeinderat: Ankündigung in den Netzwerken"},s:{fr:"Post FR et DE prêt",de:"Post FR und DE bereit"}},
-  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"Cortège du carnaval : rues fermées à annoncer",de:"Karnevalsumzug: Straßensperrungen ankündigen"},s:{fr:"Texte FR et DE prêt, plan à joindre",de:"Text FR und DE bereit, Plan beizufügen"}},
+  {c:"r",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Bulletin : remise à l'imprimeur",de:"Gemeindeblatt: Abgabe an die Druckerei"},s:{fr:"4 articles en brouillon",de:"4 Artikel im Entwurf"}},
+  {c:"w",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Conseil communal : annonce sur les réseaux",de:"Gemeinderat: Ankündigung in den Netzwerken"},s:{fr:"Post FR et DE prêt",de:"Post FR und DE bereit"}},
+  {c:"w",d:{fr:"J-6",de:"in 6 Tagen"},t:{fr:"Cortège du carnaval : rues fermées à annoncer",de:"Karnevalsumzug: Straßensperrungen ankündigen"},s:{fr:"Texte FR et DE prêt, plan à joindre",de:"Text FR und DE bereit, Plan beizufügen"}},
   {c:"",d:{fr:"J-20",de:"T-20"},t:{fr:"Rapport annuel de la communication",de:"Jahresbericht Kommunikation"},s:{fr:"Chiffres compilés",de:"Zahlen zusammengestellt"}}],
  RDV:[["Lun",{fr:"Décisions du collège du 19 reçues",de:"Kollegiumsbeschlüsse vom 19. erhalten"},"ok",{fr:"traitées",de:"bearbeitet"}],
   ["Mar",{fr:"Collège communal",de:"Gemeindekollegium"},"ok",{fr:"suivi",de:"begleitet"}],
@@ -1016,7 +1017,7 @@ const PROF={
   wTitle:"Chaque maison, chaque rue de la commune passe un jour par votre bureau.",
   wText:"Permis, renseignements aux notaires, enquêtes publiques, infractions : vous appliquez des règles complexes, avec des délais de rigueur. Nous avons construit un espace qui prépare les dossiers et suit les délais. L'avis reste le vôtre.",
   imm:[
-   ["8 h 30. Trois notaires attendent des renseignements urbanistiques avant une vente.",["3 notaires","Délai de 30 jours"]],
+   ["8 h 30. Un notaire attend des renseignements urbanistiques avant une vente, et le délai de 30 jours court.",["Notaire","Délai de 30 jours"]],
    ["Un permis pour une véranda est arrivé hier. Il manque une pièce. Personne ne l'a encore vu.",["Dossier incomplet"]],
    ["Le bureau d'architecture appelle pour la 3e fois : « Où en est notre dossier ? »",["Suivi des dossiers"]],
    ["Une enquête publique se termine vendredi. 14 réclamations à résumer pour le collège.",["14 réclamations"]],
@@ -1036,7 +1037,7 @@ const PROF={
   wTitle:"Jedes Haus, jede Straße der Gemeinde kommt irgendwann über Ihren Schreibtisch.",
   wText:"Genehmigungen, Auskünfte an Notare, öffentliche Untersuchungen, Verstöße: Sie wenden komplexe Regeln mit strengen Fristen an. Wir haben eine Umgebung gebaut, die Akten vorbereitet und Fristen überwacht. Die Stellungnahme geben Sie ab.",
   imm:[
-   ["8:30 Uhr. Drei Notare warten vor einem Verkauf auf städtebauliche Auskünfte.",["3 Notare","Frist von 30 Tagen"]],
+   ["8:30 Uhr. Ein Notar wartet vor einem Verkauf auf städtebauliche Auskünfte, und die 30-Tage-Frist läuft.",["Notar","Frist von 30 Tagen"]],
    ["Gestern kam ein Antrag für einen Wintergarten. Ein Dokument fehlt. Noch hat es niemand bemerkt.",["Akte unvollständig"]],
    ["Das Architekturbüro ruft zum 3. Mal an: „Wie steht es um unsere Akte?“",["Aktenstand"]],
    ["Am Freitag endet eine öffentliche Untersuchung. 14 Beschwerden sind für das Kollegium zusammenzufassen.",["14 Beschwerden"]],
@@ -1070,9 +1071,9 @@ const PROF={
    m:{fr:"Signalé par un voisin · visite de terrain jeudi",de:"Von einem Nachbarn gemeldet · Ortstermin am Donnerstag"},
    ai:{fr:"<b>Dossier de départ :</b> aucun permis trouvé, photos aériennes de 2019 et 2024 comparées. Fiche de visite prête.",de:"<b>Ausgangsakte:</b> keine Genehmigung gefunden, Luftbilder von 2019 und 2024 verglichen. Besuchsformular bereit."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"Renseignements · Étude Me Lambert",de:"Auskünfte · Notariat Lambert"},s:{fr:"Délai de 30 jours · formulaire prêt",de:"Frist von 30 Tagen · Formular bereit"}},
-  {c:"w",d:{fr:"J-4",de:"T-4"},t:{fr:"Véranda Schmitz : complétude à notifier",de:"Wintergarten Schmitz: Vollständigkeit mitteilen"},s:{fr:"Relevé des pièces prêt",de:"Liste der Unterlagen bereit"}},
-  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Enquête publique du Bois : clôture",de:"Untersuchung Am Wald: Abschluss"},s:{fr:"Synthèse rédigée",de:"Zusammenfassung verfasst"}},
+  {c:"r",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Renseignements · Étude Me Lambert",de:"Auskünfte · Notariat Lambert"},s:{fr:"Délai de 30 jours · formulaire prêt",de:"Frist von 30 Tagen · Formular bereit"}},
+  {c:"w",d:{fr:"J-4",de:"in 4 Tagen"},t:{fr:"Véranda Schmitz : complétude à notifier",de:"Wintergarten Schmitz: Vollständigkeit mitteilen"},s:{fr:"Relevé des pièces prêt",de:"Liste der Unterlagen bereit"}},
+  {c:"w",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Enquête publique du Bois : clôture",de:"Untersuchung Am Wald: Abschluss"},s:{fr:"Synthèse rédigée",de:"Zusammenfassung verfasst"}},
   {c:"",d:{fr:"J-18",de:"T-18"},t:{fr:"Rue du Casino : date limite de décision",de:"Kasinostraße: Entscheidungsfrist"},s:{fr:"Projet de note au collège à préparer",de:"Entwurf für das Kollegium vorzubereiten"}}],
  RDV:[["9:00",{fr:"Architecte · avant-projet rue Neuve",de:"Architektin · Vorentwurf Neustraße"},"ok",{fr:"plans reçus",de:"Pläne erhalten"}],
   ["10:00",{fr:"Citoyen · question sur un car-port",de:"Bürger · Frage zu einem Carport"},"ok",{fr:"fiche prête",de:"Merkblatt bereit"}],
@@ -1082,13 +1083,13 @@ const PROF={
  QA:[
   {q:{fr:"Dans quel délai envoyer des renseignements urbanistiques ?",de:"Innerhalb welcher Frist sind städtebauliche Auskünfte zu erteilen?"},
    a:{fr:"<p>Dans les <b>30 jours</b> qui suivent la réception de la demande.</p><p>La demande peut venir du notaire, du vendeur ou de son mandataire.</p>",de:"<p>Innerhalb von <b>30 Tagen</b> nach Eingang der Anfrage.</p><p>Die Anfrage kann vom Notar, vom Verkäufer oder von dessen Bevollmächtigtem kommen.</p>"},
-   s:{fr:"Source : CoDT, art. R.IV.105-1 (en Communauté germanophone : GRE) · procédure interne « Renseignements » (données de démonstration)",de:"Quelle: CoDT, Art. R.IV.105-1 (in der Deutschsprachigen Gemeinschaft: GRE) · interne Prozedur „Auskünfte“ (Demo-Daten)"}},
+   s:{fr:"Source : CoDT, art. R.IV.105-1 (en Communauté germanophone : GRE) · procédure interne « Renseignements » (données de démonstration)",de:"Quelle: GRE der DG · in der Wallonie: CoDT, Art. R.IV.105-1 · interne Prozedur „Auskünfte“ (Demo-Daten)"}},
   {q:{fr:"Le dossier est incomplet : que faut-il envoyer ?",de:"Die Akte ist unvollständig: Was ist zu schicken?"},
    a:{fr:"<p>Un relevé des pièces manquantes, dans le délai prévu pour l'accusé de réception.</p><p>Le délai de décision ne commence qu'une fois le dossier complet.</p>",de:"<p>Eine Liste der fehlenden Unterlagen, innerhalb der Frist für die Empfangsbestätigung.</p><p>Die Entscheidungsfrist beginnt erst, wenn die Akte vollständig ist.</p>"},
-   s:{fr:"Source : CoDT, art. D.IV.33 (en Communauté germanophone : GRE) · procédure interne « Complétude » (données de démonstration)",de:"Quelle: CoDT, Art. D.IV.33 (in der Deutschsprachigen Gemeinschaft: GRE) · interne Prozedur „Vollständigkeit“ (Demo-Daten)"}},
+   s:{fr:"Source : CoDT, art. D.IV.33 (en Communauté germanophone : GRE) · procédure interne « Complétude » (données de démonstration)",de:"Quelle: GRE der DG · in der Wallonie: CoDT, Art. D.IV.33 · interne Prozedur „Vollständigkeit“ (Demo-Daten)"}},
   {q:{fr:"Faut-il un permis pour un abri de jardin ?",de:"Braucht ein Gartenhaus eine Genehmigung?"},
    a:{fr:"<p>Pas toujours. Certains petits abris sont dispensés de permis, sous conditions de taille, de hauteur et d'implantation.</p><p>Vérifiez la liste des actes dispensés et le guide communal avant de répondre.</p>",de:"<p>Nicht immer. Manche kleinen Gartenhäuser sind genehmigungsfrei, unter Bedingungen zu Größe, Höhe und Lage.</p><p>Prüfen Sie vor der Antwort die Liste der befreiten Handlungen und den kommunalen Leitfaden.</p>"},
-   s:{fr:"Source : CoDT, art. R.IV.1-1 (actes et travaux dispensés de permis ; en Communauté germanophone : GRE) · guide communal d'urbanisme (données de démonstration)",de:"Quelle: CoDT, Art. R.IV.1-1 (genehmigungsfreie Handlungen und Arbeiten; in der Deutschsprachigen Gemeinschaft: GRE) · kommunaler Städtebauleitfaden (Demo-Daten)"}}],
+   s:{fr:"Source : CoDT, art. R.IV.1-1 (actes et travaux dispensés de permis ; en Communauté germanophone : GRE) · guide communal d'urbanisme (données de démonstration)",de:"Quelle: GRE der DG (genehmigungsfreie Handlungen und Arbeiten) · in der Wallonie: CoDT, Art. R.IV.1-1 · kommunaler Städtebauleitfaden (Demo-Daten)"}}],
  INTS:[
   {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Boîte du service, demandes des notaires et des architectes, agenda des visites.",de:"Postfach des Dienstes, Anfragen von Notaren und Architekten, Kalender der Ortstermine."}},
   {l:"c",n:"iA.Docs",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Courrier entrant et sortant, classé par dossier.",de:"Ein- und ausgehende Post, nach Akte abgelegt."}},
@@ -1184,9 +1185,9 @@ const PROF={
    m:{fr:"À approuver à la prochaine séance",de:"In der nächsten Sitzung zu genehmigen"},
    ai:{fr:"<b>Brouillon rédigé</b> à partir des notes de séance. 3 passages à vérifier sont surlignés.",de:"<b>Entwurf verfasst</b> aus den Sitzungsnotizen. 3 zu prüfende Stellen sind markiert."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"Collège du 2 février : clôture des points",de:"Kollegium 2. Februar: Annahmeschluss der Punkte"},s:{fr:"1 avis manque",de:"1 Stellungnahme fehlt"}},
-  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Conseil : envoi de la convocation",de:"Gemeinderat: Versand der Einberufung"},s:{fr:"2 dossiers à compléter",de:"2 Akten zu vervollständigen"}},
-  {c:"w",d:{fr:"J-8",de:"T-8"},t:{fr:"Actes à transmettre à la tutelle",de:"Akte an die Aufsicht zu übermitteln"},s:{fr:"2 actes préparés",de:"2 Akten vorbereitet"}},
+  {c:"r",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Collège du 2 février : clôture des points",de:"Kollegium 2. Februar: Annahmeschluss der Punkte"},s:{fr:"1 avis manque",de:"1 Stellungnahme fehlt"}},
+  {c:"w",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Conseil : envoi de la convocation",de:"Gemeinderat: Versand der Einberufung"},s:{fr:"2 dossiers à compléter",de:"2 Akten zu vervollständigen"}},
+  {c:"w",d:{fr:"J-8",de:"in 8 Tagen"},t:{fr:"Actes à transmettre à la tutelle",de:"Akte an die Aufsicht zu übermitteln"},s:{fr:"2 actes préparés",de:"2 Akten vorbereitet"}},
   {c:"",d:{fr:"J-13",de:"T-13"},t:{fr:"Procès-verbal de décembre : approbation",de:"Protokoll Dezember: Genehmigung"},s:{fr:"Brouillon à relire",de:"Entwurf gegenzulesen"}}],
  RDV:[["Lun",{fr:"Affichage des règlements du 19",de:"Aushang der Verordnungen vom 19."},"ok",{fr:"registre à jour",de:"Register aktuell"}],
   ["Mar",{fr:"Collège communal · 9 h",de:"Gemeindekollegium · 9 Uhr"},"ok",{fr:"ordre du jour prêt",de:"Tagesordnung bereit"}],
@@ -1196,13 +1197,13 @@ const PROF={
  QA:[
   {q:{fr:"Dans quel délai convoquer le conseil communal ?",de:"Mit welcher Frist ist der Gemeinderat einzuberufen?"},
    a:{fr:"<p>Au moins <b>7 jours francs</b> avant la séance : ni le jour de réception, ni le jour de la séance ne comptent.</p><p>Les dossiers doivent être consultables dès l'envoi de l'ordre du jour.</p>",de:"<p>Mindestens <b>7 volle Tage</b> vor der Sitzung: Weder der Tag des Empfangs noch der Sitzungstag zählen.</p><p>Die Akten müssen ab dem Versand der Tagesordnung einsehbar sein.</p>"},
-   s:{fr:"Source : CDLD, art. L1122-13 · en Communauté germanophone : décret communal du 23 avril 2018 · règlement d'ordre intérieur (données de démonstration)",de:"Quelle: KDLD, Art. L1122-13 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 · Geschäftsordnung (Demo-Daten)"}},
+   s:{fr:"Source : CDLD, art. L1122-13 · en Communauté germanophone : décret communal du 23 avril 2018 · règlement d'ordre intérieur (données de démonstration)",de:"Quelle: Gemeindedekret vom 23. April 2018 · in der Wallonie: KDLD, Art. L1122-13 · Geschäftsordnung (Demo-Daten)"}},
   {q:{fr:"Qui signe les extraits de délibération ?",de:"Wer unterschreibt die Beschlussauszüge?"},
    a:{fr:"<p>Le bourgmestre, avec le contreseing du directeur général.</p><p>Vérifiez les délégations de signature prévues dans votre commune.</p>",de:"<p>Der Bürgermeister, gegengezeichnet vom Generaldirektor.</p><p>Prüfen Sie die in Ihrer Gemeinde vorgesehenen Unterschriftsvollmachten.</p>"},
-   s:{fr:"Source : CDLD, art. L1132-3 · en Communauté germanophone : décret communal du 23 avril 2018 · délégations internes (données de démonstration)",de:"Quelle: KDLD, Art. L1132-3 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 · interne Vollmachten (Demo-Daten)"}},
+   s:{fr:"Source : CDLD, art. L1132-3 · en Communauté germanophone : décret communal du 23 avril 2018 · délégations internes (données de démonstration)",de:"Quelle: Gemeindedekret vom 23. April 2018 · in der Wallonie: KDLD, Art. L1132-3 · interne Vollmachten (Demo-Daten)"}},
   {q:{fr:"Quand un règlement communal entre-t-il en vigueur ?",de:"Wann tritt eine Gemeindeverordnung in Kraft?"},
    a:{fr:"<p>Après sa publication par affichage, dont la date est inscrite au registre.</p><p>Sauf mention contraire, il devient obligatoire le <b>5e jour</b> qui suit la publication.</p>",de:"<p>Nach ihrer Veröffentlichung durch Aushang, deren Datum ins Register eingetragen wird.</p><p>Sofern nicht anders angegeben, wird sie am <b>5. Tag</b> nach der Veröffentlichung verbindlich.</p>"},
-   s:{fr:"Source : CDLD, art. L1133-1 et L1133-2 · en Communauté germanophone : décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: KDLD, Art. L1133-1 und L1133-2 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 (Demo-Daten)"}}],
+   s:{fr:"Source : CDLD, art. L1133-1 et L1133-2 · en Communauté germanophone : décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: Gemeindedekret vom 23. April 2018 · in der Wallonie: KDLD, Art. L1133-1 und L1133-2 (Demo-Daten)"}}],
  INTS:[
   {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Boîte du secrétariat, agendas du collège et du conseil.",de:"Postfach des Sekretariats, Kalender von Kollegium und Gemeinderat."}},
   {l:"c",n:"iA.Docs",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Courrier entrant scanné, classé par service, suivi des réponses.",de:"Eingehende Post gescannt, nach Dienst zugeordnet, Antworten nachverfolgt."}},
@@ -1252,7 +1253,7 @@ const PROF={
   dlTitle:"Délais",rdvTitle:"Agenda de la semaine",askTitle:"Assistant de direction",
   tour:[
    ["Votre matinée, déjà triée","5 documents préparés cette nuit. Ils attendent votre accord, ici."],
-   ["Contrôlé, prêt, à vous de valider","La note pour le collège de 9 h est prête : 15 points, une page chacun. Il ne manque que votre accord : appuyez sur « Valider et envoyer »."],
+   ["Contrôlé, prêt, à vous de valider","La note pour le collège de 9 h est prête : 15 points en 2 pages, 3 lignes chacun. Il ne manque que votre accord : appuyez sur « Valider et envoyer »."],
    ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite le code ou le décret communal."],
    ["Les délais sont suivis","Collège, comité de direction, conseil, contrôle interne : chaque échéance est suivie, les rappels sont prêts."],
    ["Rien ne part sans vous","Chaque envoi passe par votre validation et reste au journal. Et nous nous branchons sur vos logiciels actuels."]],
@@ -1272,7 +1273,7 @@ const PROF={
   dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Direktionsassistent",
   tour:[
    ["Ihr Vormittag, schon sortiert","5 Dokumente über Nacht vorbereitet. Sie warten hier auf Ihre Freigabe."],
-   ["Geprüft, fertig, Sie geben frei","Der Vermerk für das Kollegium um 9 Uhr ist fertig: 15 Punkte, je eine Seite. Es fehlt nur Ihre Freigabe: Tippen Sie auf „Freigeben und senden“."],
+   ["Geprüft, fertig, Sie geben frei","Der Vermerk für das Kollegium um 9 Uhr ist fertig: 15 Punkte auf 2 Seiten, je 3 Zeilen. Es fehlt nur Ihre Freigabe: Tippen Sie auf „Freigeben und senden“."],
    ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt das Gesetzbuch oder das Gemeindedekret."],
    ["Fristen im Blick","Kollegium, Direktionsausschuss, Gemeinderat, interne Kontrolle: Jede Frist wird verfolgt, die Erinnerungen sind bereit."],
    ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Freigabe und bleibt im Protokoll. Und wir docken an Ihre bestehende Software an."]],
@@ -1282,7 +1283,7 @@ const PROF={
  TASKS0:[
   {id:"t1",chip:["ok",{fr:"collège",de:"Kollegium"}],t:{fr:"Collège de 9 h · note de synthèse",de:"Kollegium um 9 Uhr · Kurzvermerk"},
    m:{fr:"15 points à l'ordre du jour · séance ce matin",de:"15 Punkte auf der Tagesordnung · Sitzung heute Morgen"},
-   ai:{fr:"<b>Prête :</b> 15 points résumés en une page chacun, décision proposée et avis repris. 2 points sensibles signalés.",de:"<b>Fertig:</b> 15 Punkte auf je einer Seite zusammengefasst, Beschlussvorschlag und Stellungnahmen übernommen. 2 heikle Punkte markiert."},main:true},
+   ai:{fr:"<b>Prête :</b> 15 points résumés en 2 pages, décision proposée et avis repris. 2 points sensibles signalés.",de:"<b>Fertig:</b> 15 Punkte auf je einer Seite zusammengefasst, Beschlussvorschlag und Stellungnahmen übernommen. 2 heikle Punkte markiert."},main:true},
   {id:"t2",chip:["warn",{fr:"comité",de:"Ausschuss"}],t:{fr:"Comité de direction · ordre du jour",de:"Direktionsausschuss · Tagesordnung"},
    m:{fr:"Jeudi 14 h · 4 services sans retour",de:"Donnerstag 14 Uhr · 4 Dienste ohne Rückmeldung"},
    ai:{fr:"<b>5 services sur 9</b> ont envoyé leurs points. Rappel aux 4 autres rédigé.",de:"<b>5 von 9 Diensten</b> haben ihre Punkte geschickt. Erinnerung an die 4 übrigen verfasst."}},
@@ -1296,8 +1297,8 @@ const PROF={
    m:{fr:"Arrêté reçu hier",de:"Erlass gestern eingegangen"},
    ai:{fr:"<b>Résumé :</b> budget approuvé, 1 remarque sur les dépenses de personnel. Note au collège et au directeur financier rédigée.",de:"<b>Zusammengefasst:</b> Haushalt genehmigt, 1 Anmerkung zu den Personalausgaben. Vermerk an Kollegium und Finanzdirektor verfasst."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Comité de direction : ordre du jour",de:"Direktionsausschuss: Tagesordnung"},s:{fr:"4 services sans retour",de:"4 Dienste ohne Rückmeldung"}},
-  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Collège du 2 février : clôture des points",de:"Kollegium 2. Februar: Annahmeschluss der Punkte"},s:{fr:"Point d'avancement du PST à joindre",de:"PST-Sachstand beizufügen"}},
+  {c:"r",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Comité de direction : ordre du jour",de:"Direktionsausschuss: Tagesordnung"},s:{fr:"4 services sans retour",de:"4 Dienste ohne Rückmeldung"}},
+  {c:"w",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Collège du 2 février : clôture des points",de:"Kollegium 2. Februar: Annahmeschluss der Punkte"},s:{fr:"Point d'avancement du PST à joindre",de:"PST-Sachstand beizufügen"}},
   {c:"w",d:{fr:"J-10",de:"T-10"},t:{fr:"Contrôle interne : rapport du trimestre",de:"Interne Kontrolle: Quartalsbericht"},s:{fr:"3 anomalies à commenter",de:"3 Auffälligkeiten zu kommentieren"}},
   {c:"",d:{fr:"J-13",de:"T-13"},t:{fr:"Conseil du 8 février",de:"Gemeinderat am 8. Februar"},s:{fr:"Notes prêtes pour 4 points sur 6",de:"Vermerke für 4 von 6 Punkten bereit"}}],
  RDV:[["Lun",{fr:"Réunion des chefs de service",de:"Sitzung der Dienstleiter"},"ok",{fr:"compte rendu prêt",de:"Bericht bereit"}],
@@ -1308,13 +1309,13 @@ const PROF={
  QA:[
   {q:{fr:"Qui siège au comité de direction ?",de:"Wer gehört dem Direktionsausschuss an?"},
    a:{fr:"<p>Le directeur général, le directeur financier et les membres du personnel désignés parmi les responsables de service.</p><p>Le directeur général le préside.</p>",de:"<p>Der Generaldirektor, der Finanzdirektor und die aus den Dienstleitern bestimmten Personalmitglieder.</p><p>Den Vorsitz führt der Generaldirektor.</p>"},
-   s:{fr:"Source : CDLD, art. L1211-3 · en Communauté germanophone : décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: KDLD, Art. L1211-3 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 (Demo-Daten)"}},
+   s:{fr:"Source : CDLD, art. L1211-3 · en Communauté germanophone : décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: Gemeindedekret vom 23. April 2018 · in der Wallonie: KDLD, Art. L1211-3 (Demo-Daten)"}},
   {q:{fr:"Qui est chargé du contrôle interne ?",de:"Wer ist für die interne Kontrolle zuständig?"},
    a:{fr:"<p>Le directeur général met en œuvre et suit le système de contrôle interne du fonctionnement des services.</p><p>Il en rend compte au collège et au conseil.</p>",de:"<p>Der Generaldirektor setzt das interne Kontrollsystem für die Arbeit der Dienste um und verfolgt es.</p><p>Er berichtet darüber an Kollegium und Gemeinderat.</p>"},
-   s:{fr:"Source : CDLD, art. L1124-4 · en Communauté germanophone : décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: KDLD, Art. L1124-4 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 (Demo-Daten)"}},
+   s:{fr:"Source : CDLD, art. L1124-4 · en Communauté germanophone : décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: Gemeindedekret vom 23. April 2018 · in der Wallonie: KDLD, Art. L1124-4 (Demo-Daten)"}},
   {q:{fr:"Quand présenter le PST au conseil ?",de:"Wann ist der PST dem Gemeinderat vorzulegen?"},
    a:{fr:"<p>Dans les <b>6 mois</b> qui suivent la désignation des échevins.</p><p>Il est ensuite évalué, au moins à mi-législature et en fin de législature.</p>",de:"<p>Innerhalb von <b>6 Monaten</b> nach der Bestellung der Schöffen.</p><p>Danach wird er bewertet, mindestens zur Mitte und am Ende der Legislaturperiode.</p>"},
-   s:{fr:"Source : CDLD, art. L1123-27 · en Communauté germanophone : règles propres du décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: KDLD, Art. L1123-27 · in der Deutschsprachigen Gemeinschaft: eigene Regeln im Gemeindedekret vom 23. April 2018 (Demo-Daten)"}}],
+   s:{fr:"Source : CDLD, art. L1123-27 · en Communauté germanophone : règles propres du décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: Eigene Regeln im Gemeindedekret vom 23. April 2018 · in der Wallonie: KDLD, Art. L1123-27 (Demo-Daten)"}}],
  INTS:[
   {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Boîte de direction, agendas du collège, du comité et du conseil.",de:"Postfach der Direktion, Kalender von Kollegium, Ausschuss und Gemeinderat."}},
   {l:"c",n:"iA.Docs",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Courrier et notes des services, classés et suivis.",de:"Post und Vermerke der Dienste, abgelegt und nachverfolgt."}},
@@ -1408,9 +1409,9 @@ const PROF={
    m:{fr:"Arrêté reçu hier · dépenses de personnel",de:"Erlass gestern eingegangen · Personalausgaben"},
    ai:{fr:"<b>Analysé :</b> la tutelle demande de mieux justifier l'évolution des dépenses de personnel. Projet de réponse rédigé pour le collège du 2 février.",de:"<b>Ausgewertet:</b> Die Aufsicht bittet, die Entwicklung der Personalausgaben besser zu begründen. Antwortentwurf für das Kollegium am 2. Februar verfasst."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"Collège du 2 février : réponse à la tutelle",de:"Kollegium 2. Februar: Antwort an die Aufsicht"},s:{fr:"Projet de réponse prêt",de:"Antwortentwurf bereit"}},
-  {c:"w",d:{fr:"J-5",de:"T-5"},t:{fr:"Subside de l'école : dossier de liquidation",de:"Zuschuss Schule: Auszahlungsantrag"},s:{fr:"2 pièces manquent",de:"2 Unterlagen fehlen"}},
-  {c:"w",d:{fr:"J-8",de:"T-8"},t:{fr:"Avis de légalité · voirie rue du Moulin",de:"Legalitätsgutachten · Mühlenstraße"},s:{fr:"10 jours ouvrables · projet d'avis prêt",de:"10 Werktage · Gutachtenentwurf bereit"}},
+  {c:"r",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Collège du 2 février : réponse à la tutelle",de:"Kollegium 2. Februar: Antwort an die Aufsicht"},s:{fr:"Projet de réponse prêt",de:"Antwortentwurf bereit"}},
+  {c:"w",d:{fr:"J-5",de:"in 5 Tagen"},t:{fr:"Subside de l'école : dossier de liquidation",de:"Zuschuss Schule: Auszahlungsantrag"},s:{fr:"2 pièces manquent",de:"2 Unterlagen fehlen"}},
+  {c:"w",d:{fr:"J-8",de:"in 8 Tagen"},t:{fr:"Avis de légalité · voirie rue du Moulin",de:"Legalitätsgutachten · Mühlenstraße"},s:{fr:"10 jours ouvrables · projet d'avis prêt",de:"10 Werktage · Gutachtenentwurf bereit"}},
   {c:"",d:{fr:"J-13",de:"T-13"},t:{fr:"Conseil du 8 février : 2 points financiers",de:"Gemeinderat 8. Februar: 2 Finanzpunkte"},s:{fr:"Avis en préparation",de:"Gutachten in Vorbereitung"}}],
  RDV:[["Lun",{fr:"Paiements de la semaine",de:"Zahlungen der Woche"},"ok",{fr:"validés",de:"freigegeben"}],
   ["Mar",{fr:"Collège communal · 9 h",de:"Gemeindekollegium · 9 Uhr"},"ok",{fr:"avis transmis",de:"Gutachten übermittelt"}],
@@ -1420,10 +1421,10 @@ const PROF={
  QA:[
   {q:{fr:"Quand mon avis de légalité est-il obligatoire ?",de:"Wann ist mein Legalitätsgutachten Pflicht?"},
    a:{fr:"<p>Pour tout projet de décision du collège ou du conseil dont l'incidence financière dépasse <b>22 000 € HTVA</b>. L'avis est écrit, préalable et motivé, rendu dans les <b>10 jours ouvrables</b> qui suivent la réception du dossier complet.</p><p>En dessous de ce montant, vous pouvez rendre un avis d'initiative.</p>",de:"<p>Für jeden Beschlussentwurf von Kollegium oder Gemeinderat mit finanziellen Auswirkungen über <b>22.000 € zzgl. MwSt.</b> Das Gutachten ist schriftlich, vorab und begründet, innerhalb von <b>10 Werktagen</b> nach Eingang der vollständigen Akte.</p><p>Unterhalb dieses Betrags können Sie aus eigener Initiative ein Gutachten abgeben.</p>"},
-   s:{fr:"Source : CDLD, art. L1124-40 · en Communauté germanophone : décret communal du 23 avril 2018, art. 102 (données de démonstration)",de:"Quelle: KDLD, Art. L1124-40 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018, Art. 102 (Demo-Daten)"}},
+   s:{fr:"Source : CDLD, art. L1124-40 · en Communauté germanophone : décret communal du 23 avril 2018, art. 102 (données de démonstration)",de:"Quelle: Gemeindedekret vom 23. April 2018, Art. 102 · in der Wallonie: KDLD, Art. L1124-40 (Demo-Daten)"}},
   {q:{fr:"Quand le conseil doit-il voter le budget et les comptes ?",de:"Wann muss der Gemeinderat Haushalt und Rechnung beschließen?"},
    a:{fr:"<p>Le budget au plus tard le <b>31 décembre</b>, puis il est transmis à la tutelle au plus tard le 15 janvier.</p><p>Le compte de l'année écoulée au plus tard le <b>1er juin</b>.</p>",de:"<p>Den Haushalt spätestens am <b>31. Dezember</b>, danach geht er spätestens am 15. Januar an die Aufsicht.</p><p>Die Rechnung des Vorjahres spätestens am <b>1. Juni</b>.</p>"},
-   s:{fr:"Source : CDLD et règlement général de la comptabilité communale (Wallonie) · en Communauté germanophone : décret communal du 23 avril 2018 et ses arrêtés (données de démonstration)",de:"Quelle: KDLD und Allgemeine Gemeindebuchhaltungsordnung (Wallonie) · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 und Ausführungserlasse (Demo-Daten)"}},
+   s:{fr:"Source : CDLD et règlement général de la comptabilité communale (Wallonie) · en Communauté germanophone : décret communal du 23 avril 2018 et ses arrêtés (données de démonstration)",de:"Quelle: Gemeindedekret vom 23. April 2018 und Ausführungserlasse · in der Wallonie: KDLD und Allgemeine Gemeindebuchhaltungsordnung (Wallonie) (Demo-Daten)"}},
   {q:{fr:"Le budget n'est pas approuvé : peut-on payer ?",de:"Der Haushalt ist nicht genehmigt: Dürfen wir zahlen?"},
    a:{fr:"<p>Oui, en <b>douzièmes provisoires</b> : seulement les dépenses ordinaires strictement nécessaires, dans la limite d'un douzième par mois des crédits de l'année précédente.</p><p>Aucun nouvel investissement ne peut être engagé.</p>",de:"<p>Ja, mit <b>vorläufigen Zwölfteln</b>: nur die unbedingt notwendigen ordentlichen Ausgaben, höchstens ein Zwölftel der Vorjahresmittel pro Monat.</p><p>Neue Investitionen dürfen nicht gebunden werden.</p>"},
    s:{fr:"Source : règlement général de la comptabilité communale et circulaire budgétaire 2027 (Wallonie) · en Communauté germanophone : règles de la Communauté (données de démonstration)",de:"Quelle: Allgemeine Gemeindebuchhaltungsordnung und Haushaltsrundschreiben 2027 (Wallonie) · in der Deutschsprachigen Gemeinschaft: Regeln der Gemeinschaft (Demo-Daten)"}}],
@@ -1520,10 +1521,10 @@ const PROF={
    m:{fr:"Ordre du jour à proposer à la commune",de:"Tagesordnung der Gemeinde vorzuschlagen"},
    ai:{fr:"<b>Proposé :</b> budget 2027 et remarque de la tutelle, informatique commune, achats groupés. Pièces jointes reprises des 2 administrations.",de:"<b>Vorgeschlagen:</b> Haushalt 2027 und Anmerkung der Aufsicht, gemeinsame IT, gemeinsamer Einkauf. Anlagen aus beiden Verwaltungen übernommen."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Comité spécial : 18 dossiers",de:"Sonderausschuss: 18 Akten"},s:{fr:"Ordre du jour prêt",de:"Tagesordnung bereit"}},
-  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Notifications du comité du 21 janvier",de:"Mitteilungen Ausschuss 21. Januar"},s:{fr:"Délai de 8 jours · 6 courriers prêts",de:"Frist 8 Tage · 6 Schreiben bereit"}},
-  {c:"w",d:{fr:"J-4",de:"T-4"},t:{fr:"2 demandes : délai de 30 jours",de:"2 Anträge: Frist von 30 Tagen"},s:{fr:"Inscrites au comité de jeudi",de:"Für Donnerstag auf der Tagesordnung"}},
-  {c:"",d:{fr:"J-9",de:"T-9"},t:{fr:"Concertation commune et CPAS",de:"Konzertierung Gemeinde und ÖSHZ"},s:{fr:"Ordre du jour proposé",de:"Tagesordnung vorgeschlagen"}}],
+  {c:"r",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Comité spécial : 18 dossiers",de:"Sonderausschuss: 18 Akten"},s:{fr:"Ordre du jour prêt",de:"Tagesordnung bereit"}},
+  {c:"w",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Notifications du comité du 21 janvier",de:"Mitteilungen Ausschuss 21. Januar"},s:{fr:"Délai de 8 jours · 6 courriers prêts",de:"Frist 8 Tage · 6 Schreiben bereit"}},
+  {c:"w",d:{fr:"J-4",de:"in 4 Tagen"},t:{fr:"2 demandes : délai de 30 jours",de:"2 Anträge: Frist von 30 Tagen"},s:{fr:"Inscrites au comité de jeudi",de:"Für Donnerstag auf der Tagesordnung"}},
+  {c:"",d:{fr:"J-9",de:"in 9 Tagen"},t:{fr:"Concertation commune et CPAS",de:"Konzertierung Gemeinde und ÖSHZ"},s:{fr:"Ordre du jour proposé",de:"Tagesordnung vorgeschlagen"}}],
  RDV:[["Lun",{fr:"Réunion du service social",de:"Teamsitzung Sozialdienst"},"ok",{fr:"points notés",de:"Punkte notiert"}],
   ["Mar",{fr:"Bureau permanent · 10 h",de:"Ständiges Präsidium · 10 Uhr"},"ok",{fr:"ordre du jour prêt",de:"Tagesordnung bereit"}],
   ["Mer",{fr:"Agence immobilière sociale · partenariat",de:"Soziale Immobilienagentur · Partnerschaft"},"ok",{fr:"dossier prêt",de:"Unterlagen bereit"}],
@@ -1579,7 +1580,7 @@ const PROF={
   wText:"Collège, sécurité publique, cérémonies, courriers adressés à vous personnellement, rendez-vous : votre journée appartient aux autres. Nous avons construit un espace qui prépare vos dossiers et vos réponses. La décision et la signature restent les vôtres.",
   imm:[
    ["7 h 30. Collège à 9 h, mariage à 11 h, et 12 courriers de citoyens adressés à vous personnellement.",["12 courriers"]],
-   ["Le cortège du carnaval approche : il faut un arrêté de police, et la zone de secours n'a pas encore rendu son avis.",["arrêté de police"]],
+   ["Le cortège du carnaval approche : il faut un arrêté de police. La police a rendu son avis, la zone de secours confirme le sien jeudi.",["arrêté de police"]],
    ["Un commerçant s'inquiète du chantier qui commence lundi rue de l'Église. Il veut vous voir.",["rue de l'Église"]],
    ["Et entre deux rendez-vous, 41 e-mails : citoyens, services, police.",["41 e-mails"]],
    ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
@@ -1599,7 +1600,7 @@ const PROF={
   wText:"Kollegium, öffentliche Sicherheit, Zeremonien, persönlich an Sie gerichtete Briefe, Termine: Ihr Tag gehört den anderen. Wir haben eine Umgebung gebaut, die Ihre Akten und Antworten vorbereitet. Entscheidung und Unterschrift liegen bei Ihnen.",
   imm:[
    ["7:30 Uhr. Kollegium um 9 Uhr, Trauung um 11 Uhr und 12 Bürgerbriefe, persönlich an Sie gerichtet.",["12 Bürgerbriefe"]],
-   ["Der Karnevalsumzug naht: Ein Polizeierlass ist nötig, und die Hilfeleistungszone hat ihre Stellungnahme noch nicht abgegeben.",["Polizeierlass"]],
+   ["Der Karnevalsumzug naht: Ein Erlass des Bürgermeisters ist nötig. Die Polizei hat Stellung genommen, die Hilfeleistungszone bestätigt ihre Stellungnahme am Donnerstag.",["Polizeierlass"]],
    ["Ein Geschäftsinhaber sorgt sich um die Baustelle, die Montag in der Kirchstraße beginnt. Er will Sie sprechen.",["Kirchstraße"]],
    ["Und zwischen zwei Terminen 41 E-Mails: Bürger, Dienste, Polizei.",["41 E-Mails"]],
    ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
@@ -1632,9 +1633,9 @@ const PROF={
    m:{fr:"Salle du conseil · cérémonie en FR et DE",de:"Ratssaal · Zeremonie auf FR und DE"},
    ai:{fr:"<b>Préparé :</b> déroulé de la cérémonie, noms et témoins vérifiés avec l'état civil, mot d'accueil proposé dans les 2 langues.",de:"<b>Vorbereitet:</b> Ablauf der Zeremonie, Namen und Trauzeugen mit dem Standesamt geprüft, Begrüßungsworte in beiden Sprachen vorgeschlagen."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Coordination sécurité du cortège",de:"Sicherheitskoordination Umzug"},s:{fr:"Avis de la zone de secours attendu",de:"Stellungnahme der Hilfeleistungszone ausstehend"}},
-  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"Arrêté du cortège : publication",de:"Erlass zum Umzug: Veröffentlichung"},s:{fr:"Prêt à signer",de:"Bereit zur Unterschrift"}},
-  {c:"",d:{fr:"J-9",de:"T-9"},t:{fr:"Concertation commune et CPAS",de:"Konzertierung Gemeinde und ÖSHZ"},s:{fr:"Ordre du jour reçu",de:"Tagesordnung eingegangen"}},
+  {c:"r",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Coordination sécurité du cortège",de:"Sicherheitskoordination Umzug"},s:{fr:"Avis de la zone de secours attendu",de:"Stellungnahme der Hilfeleistungszone ausstehend"}},
+  {c:"w",d:{fr:"J-6",de:"in 6 Tagen"},t:{fr:"Arrêté du cortège : publication",de:"Erlass zum Umzug: Veröffentlichung"},s:{fr:"Prêt à signer",de:"Bereit zur Unterschrift"}},
+  {c:"",d:{fr:"J-9",de:"in 9 Tagen"},t:{fr:"Concertation commune et CPAS",de:"Konzertierung Gemeinde und ÖSHZ"},s:{fr:"Ordre du jour reçu",de:"Tagesordnung eingegangen"}},
   {c:"",d:{fr:"J-12",de:"T-12"},t:{fr:"Cortège du carnaval",de:"Karnevalsumzug"},s:{fr:"Dispositif à valider jeudi",de:"Einsatzplan am Donnerstag freizugeben"}}],
  RDV:[["Lun",{fr:"Permanence citoyens · 17 h",de:"Bürgersprechstunde · 17 Uhr"},"ok",{fr:"3 rendez-vous préparés",de:"3 Termine vorbereitet"}],
   ["Mar",{fr:"Collège 9 h · mariage 11 h",de:"Kollegium 9 Uhr · Trauung 11 Uhr"},"ok",{fr:"note et mot d'accueil prêts",de:"Vermerk und Begrüßung bereit"}],
@@ -1741,11 +1742,11 @@ const PROF={
    ai:{fr:"<b>Prête :</b> vos 3 points résumés en une page chacun, avec les questions que vos collègues risquent de poser.",de:"<b>Fertig:</b> Ihre 3 Punkte auf je einer Seite zusammengefasst, mit den Fragen, die Ihre Kollegen stellen könnten."}},
   {id:"t5",chip:["pri",{fr:"habitants",de:"Bürger"}],t:{fr:"Signalements · 23 cette semaine",de:"Meldungen · 23 diese Woche"},
    m:{fr:"Nids-de-poule, éclairage, propreté",de:"Schlaglöcher, Beleuchtung, Sauberkeit"},
-   ai:{fr:"<b>Classés</b> par rue et par urgence. 4 urgents déjà transmis au service travaux, un accusé de réception prêt pour chaque habitant.",de:"<b>Zugeordnet</b> nach Straße und Dringlichkeit. 4 dringende bereits an das Bauamt weitergeleitet, eine Eingangsbestätigung für jeden Bürger bereit."}}],
+   ai:{fr:"<b>Classés</b> par rue et par urgence. 4 urgents prêts à transmettre au service travaux, un accusé de réception prêt pour chaque habitant.",de:"<b>Zugeordnet</b> nach Straße und Dringlichkeit. 4 dringende zur Weiterleitung an das Bauamt bereit, eine Eingangsbestätigung für jeden Bürger bereit."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"Dépôt des points · collège du 2 février",de:"Abgabe der Punkte · Kollegium vom 2. Februar"},s:{fr:"Avis du directeur financier attendu",de:"Gutachten des Finanzdirektors ausstehend"}},
-  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Réunion des riverains mercredi",de:"Anwohnerversammlung am Mittwoch"}},
-  {c:"",d:{fr:"J-8",de:"T-8"},t:{fr:"Avis de légalité · voirie rue du Moulin",de:"Legalitätsgutachten · Mühlenstraße"},s:{fr:"Délai du directeur financier",de:"Frist des Finanzdirektors"}},
+  {c:"r",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Dépôt des points · collège du 2 février",de:"Abgabe der Punkte · Kollegium vom 2. Februar"},s:{fr:"Avis du directeur financier attendu",de:"Gutachten des Finanzdirektors ausstehend"}},
+  {c:"w",d:{fr:"J-6",de:"in 6 Tagen"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Réunion des riverains mercredi",de:"Anwohnerversammlung am Mittwoch"}},
+  {c:"",d:{fr:"J-8",de:"in 8 Tagen"},t:{fr:"Avis de légalité · voirie rue du Moulin",de:"Legalitätsgutachten · Mühlenstraße"},s:{fr:"Délai du directeur financier",de:"Frist des Finanzdirektors"}},
   {c:"",d:{fr:"J-13",de:"T-13"},t:{fr:"Conseil du 8 février",de:"Gemeinderat vom 8. Februar"},s:{fr:"Réponse à la question écrite prête",de:"Antwort auf die schriftliche Frage bereit"}}],
  RDV:[["Lun",{fr:"Service travaux · réunion de la semaine",de:"Bauamt · Wochenbesprechung"},"ok",{fr:"ordre du jour prêt",de:"Tagesordnung bereit"}],
   ["Mar",{fr:"Collège · 9 h",de:"Kollegium · 9 Uhr"},"ok",{fr:"note prête",de:"Vermerk bereit"}],
@@ -1853,9 +1854,9 @@ const PROF={
    m:{fr:"Comité d'accompagnement · en FR et en DE",de:"Begleitausschuss · auf FR und DE"},
    ai:{fr:"<b>Bilan prêt :</b> projets soutenus par domaine, chiffres des services provinciaux, version allemande relue.",de:"<b>Bilanz bereit:</b> unterstützte Projekte nach Bereich, Zahlen der Provinzdienste, deutsche Fassung gegengelesen."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Conseil provincial · questions d'actualité",de:"Provinzialrat · Aktualitätsfragen"},s:{fr:"Réponse prête",de:"Antwort bereit"}},
-  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Liaison cyclable · délibération manquante",de:"Radverbindung · fehlender Beschluss"},s:{fr:"Relance prête",de:"Erinnerung bereit"}},
-  {c:"",d:{fr:"J-8",de:"T-8"},t:{fr:"Conseil de zone de secours",de:"Rat der Hilfeleistungszone"},s:{fr:"Note prête",de:"Vermerk bereit"}},
+  {c:"r",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Conseil provincial · questions d'actualité",de:"Provinzialrat · Aktualitätsfragen"},s:{fr:"Réponse prête",de:"Antwort bereit"}},
+  {c:"w",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Liaison cyclable · délibération manquante",de:"Radverbindung · fehlender Beschluss"},s:{fr:"Relance prête",de:"Erinnerung bereit"}},
+  {c:"",d:{fr:"J-8",de:"in 8 Tagen"},t:{fr:"Conseil de zone de secours",de:"Rat der Hilfeleistungszone"},s:{fr:"Note prête",de:"Vermerk bereit"}},
   {c:"",d:{fr:"J-16",de:"T-16"},t:{fr:"Comité d'accompagnement · Communauté germanophone",de:"Begleitausschuss · Deutschsprachige Gemeinschaft"},s:{fr:"Bilan en FR et en DE",de:"Bilanz auf FR und DE"}}],
  RDV:[["Lun",{fr:"Conférence des bourgmestres de l'arrondissement",de:"Bürgermeisterkonferenz des Bezirks"},"ok",{fr:"points préparés",de:"Punkte vorbereitet"}],
   ["Mar",{fr:"Salon Numerity · Liège Expo",de:"Messe Numerity · Liège Expo"},"ok",{fr:"3 rencontres prévues",de:"3 Treffen geplant"}],
@@ -1953,7 +1954,7 @@ const PROF={
    ai:{fr:"<b>Note prête.</b> Les panneaux solaires de l'école peuvent faire entrer la commune dans le champ de NIS2. Il faut savoir s'ils réinjectent sur le réseau. Question rédigée pour le service énergie.",de:"<b>Vermerk bereit.</b> Die Solaranlage der Schule kann die Gemeinde in den Anwendungsbereich von NIS2 bringen. Es muss geklärt werden, ob sie ins Netz einspeist. Frage an den Energiedienst verfasst."}},
   {id:"t3",chip:["pri",{fr:"sécurité",de:"Sicherheit"}],t:{fr:"E-mail d'hameçonnage · signalé par 4 agents",de:"Phishing-E-Mail · von 4 Mitarbeitenden gemeldet"},
    m:{fr:"Même message dans 27 boîtes · 1 clic",de:"Dieselbe Nachricht in 27 Postfächern · 1 Klick"},
-   ai:{fr:"<b>Mis de côté</b> dans les 27 boîtes. L'agent qui a cliqué a changé son mot de passe, la double authentification a bloqué la connexion. Message aux agents prêt.",de:"<b>Beiseitegelegt</b> in den 27 Postfächern. Der Mitarbeiter, der geklickt hat, hat sein Passwort geändert, die Zwei-Faktor-Anmeldung hat den Zugriff blockiert. Nachricht an die Mitarbeitenden bereit."}},
+   ai:{fr:"<b>Mis en quarantaine</b> par votre filtre antispam dans les 27 boîtes. L'agent qui a cliqué a changé son mot de passe, la double authentification a bloqué la connexion. Message aux agents prêt.",de:"<b>In Quarantäne</b> verschoben durch Ihren Spamfilter, in den 27 Postfächern. Der Mitarbeiter, der geklickt hat, hat sein Passwort geändert, die Zwei-Faktor-Anmeldung hat den Zugriff blockiert. Nachricht an die Mitarbeitenden bereit."}},
   {id:"t4",chip:["pri",{fr:"IA",de:"KI"}],t:{fr:"Demande · outil d'IA en ligne",de:"Anfrage · Online-KI-Werkzeug"},
    m:{fr:"Service communication · pour résumer des documents",de:"Kommunikationsdienst · um Dokumente zusammenzufassen"},
    ai:{fr:"<b>Avis prêt :</b> où vont les données, ce que dit le contrat, et une solution interne qui garde les documents en Europe.",de:"<b>Stellungnahme bereit:</b> wohin die Daten gehen, was der Vertrag sagt, und eine interne Lösung, die die Dokumente in Europa hält."}},
@@ -1961,9 +1962,9 @@ const PROF={
    m:{fr:"Connexions, imprimantes, logiciels métier",de:"Anmeldungen, Drucker, Fachanwendungen"},
    ai:{fr:"<b>Classés</b> par urgence. 12 ont une réponse type prête, 3 concernent le même logiciel métier : un appel au fournisseur est suggéré.",de:"<b>Geordnet</b> nach Dringlichkeit. Für 12 ist eine Standardantwort bereit, 3 betreffen dieselbe Fachanwendung: ein Anruf beim Anbieter wird vorgeschlagen."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Comité de direction · note NIS2",de:"Direktionsausschuss · Vermerk NIS2"},s:{fr:"1 information attendue",de:"1 Angabe ausstehend"}},
-  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Test de restauration des sauvegardes",de:"Wiederherstellungstest der Sicherungen"},s:{fr:"Procédure prête",de:"Ablauf bereit"}},
-  {c:"",d:{fr:"J-9",de:"T-9"},t:{fr:"Certificat du site de la commune",de:"Zertifikat der Gemeinde-Website"},s:{fr:"Renouvellement préparé",de:"Erneuerung vorbereitet"}},
+  {c:"r",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Comité de direction · note NIS2",de:"Direktionsausschuss · Vermerk NIS2"},s:{fr:"1 information attendue",de:"1 Angabe ausstehend"}},
+  {c:"w",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Test de restauration des sauvegardes",de:"Wiederherstellungstest der Sicherungen"},s:{fr:"Procédure prête",de:"Ablauf bereit"}},
+  {c:"",d:{fr:"J-9",de:"in 9 Tagen"},t:{fr:"Certificat du site de la commune",de:"Zertifikat der Gemeinde-Website"},s:{fr:"Renouvellement préparé",de:"Erneuerung vorbereitet"}},
   {c:"",d:{fr:"J-16",de:"T-16"},t:{fr:"Formation des agents à l'hameçonnage",de:"Phishing-Schulung der Mitarbeitenden"},s:{fr:"Exemple réel de cette semaine ajouté",de:"Echtes Beispiel dieser Woche ergänzt"}}],
  RDV:[["Lun",{fr:"Fournisseur du logiciel métier",de:"Anbieter der Fachanwendung"},"ok",{fr:"3 tickets joints",de:"3 Tickets beigefügt"}],
   ["Mar",{fr:"Arrivée d'une nouvelle agente · poste et comptes",de:"Neue Mitarbeiterin · Arbeitsplatz und Konten"},"ok",{fr:"tout est prêt",de:"alles bereit"}],
@@ -2070,9 +2071,9 @@ const PROF={
    m:{fr:"Nouveau fournisseur · article 28 du RGPD",de:"Neuer Anbieter · Artikel 28 DSGVO"},
    ai:{fr:"<b>Relu :</b> 2 clauses manquent (sous-traitants ultérieurs, suppression en fin de contrat). Texte proposé.",de:"<b>Geprüft:</b> 2 Klauseln fehlen (weitere Auftragsverarbeiter, Löschung bei Vertragsende). Text vorgeschlagen."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Fuite de données · décision de notifier",de:"Datenpanne · Entscheidung über Meldung"},s:{fr:"72 h jeudi 16 h · 1 information attendue",de:"72 Std. Donnerstag 16 Uhr · 1 Angabe ausstehend"}},
-  {c:"w",d:{fr:"J-1",de:"T-1"},t:{fr:"Avis sur l'outil d'IA",de:"Stellungnahme zum KI-Werkzeug"},s:{fr:"Avis prêt",de:"Stellungnahme bereit"}},
-  {c:"",d:{fr:"J-9",de:"T-9"},t:{fr:"Réponse à la demande d'accès",de:"Antwort auf das Auskunftsersuchen"},s:{fr:"Prête à valider",de:"Bereit zur Freigabe"}},
+  {c:"r",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Fuite de données · décision de notifier",de:"Datenpanne · Entscheidung über Meldung"},s:{fr:"72 h jeudi 16 h · 1 information attendue",de:"72 Std. Donnerstag 16 Uhr · 1 Angabe ausstehend"}},
+  {c:"w",d:{fr:"J-1",de:"morgen"},t:{fr:"Avis sur l'outil d'IA",de:"Stellungnahme zum KI-Werkzeug"},s:{fr:"Avis prêt",de:"Stellungnahme bereit"}},
+  {c:"",d:{fr:"J-9",de:"in 9 Tagen"},t:{fr:"Réponse à la demande d'accès",de:"Antwort auf das Auskunftsersuchen"},s:{fr:"Prête à valider",de:"Bereit zur Freigabe"}},
   {c:"",d:{fr:"J-16",de:"T-16"},t:{fr:"Formation des agents · données et hameçonnage",de:"Schulung · Datenschutz und Phishing"},s:{fr:"Avec l'informatique",de:"Mit der IT"}}],
  RDV:[["Lun",{fr:"Service population · registre",de:"Einwohnermeldeamt · Verzeichnis"},"ok",{fr:"fiches préparées",de:"Einträge vorbereitet"}],
   ["Mar",{fr:"Directrice générale · point du mois",de:"Generaldirektorin · Monatsgespräch"},"ok",{fr:"rapport prêt",de:"Bericht bereit"}],
@@ -2177,8 +2178,8 @@ const PROF={
    m:{fr:"Pour la direction de la commune et du CPAS",de:"Für die Leitung von Gemeinde und ÖSHZ"},
    ai:{fr:"<b>Brouillon prêt :</b> contrôles des 4 trimestres, incidents, sensibilisation, plan de continuité.",de:"<b>Entwurf bereit:</b> Kontrollen der 4 Quartale, Vorfälle, Sensibilisierung, Kontinuitätsplan."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"Test du plan de continuité",de:"Test des Kontinuitätsplans"},s:{fr:"1 contact attendu",de:"1 Kontakt ausstehend"}},
-  {c:"w",d:{fr:"J-5",de:"T-5"},t:{fr:"Contrôle du 4e trimestre · clôture",de:"Kontrolle 4. Quartal · Abschluss"},s:{fr:"1 justification attendue",de:"1 Begründung ausstehend"}},
+  {c:"r",d:{fr:"J-3",de:"in 3 Tagen"},t:{fr:"Test du plan de continuité",de:"Test des Kontinuitätsplans"},s:{fr:"1 contact attendu",de:"1 Kontakt ausstehend"}},
+  {c:"w",d:{fr:"J-5",de:"in 5 Tagen"},t:{fr:"Contrôle du 4e trimestre · clôture",de:"Kontrolle 4. Quartal · Abschluss"},s:{fr:"1 justification attendue",de:"1 Begründung ausstehend"}},
   {c:"",d:{fr:"J-16",de:"T-16"},t:{fr:"Sensibilisation des agents",de:"Sensibilisierung der Mitarbeitenden"},s:{fr:"Avec l'informatique et le DPO",de:"Mit IT und DSB"}},
   {c:"",d:{fr:"J-30",de:"T-30"},t:{fr:"Rapport annuel à la direction",de:"Jahresbericht an die Leitung"},s:{fr:"Brouillon prêt",de:"Entwurf bereit"}}],
  RDV:[["Lun",{fr:"CPAS · directrice et service social",de:"ÖSHZ · Direktorin und Sozialdienst"},"ok",{fr:"résultats du contrôle prêts",de:"Kontrollergebnisse bereit"}],
@@ -2230,7 +2231,7 @@ const PROF={
   wTitle:"Votre métier, c'est la personne en face de vous. Pas le formulaire.",
   wText:"Enquêtes sociales, rapports au comité, projets d'intégration, visites à domicile : depuis la réforme du chômage, les demandes augmentent et le temps manque. Nous avons construit un espace qui rédige à partir de vos notes et suit chaque délai. L'écoute et l'analyse restent les vôtres.",
   imm:[
-   ["7 h 30. Permanence sociale à 9 h. Hier, 4 visites à domicile, et les notes sont encore dans votre carnet.",["4 visites"]],
+   ["7 h 30. Permanence sociale à 9 h. Hier, 4 visites à domicile, et les notes dictées en vitesse attendent d'être mises au propre.",["4 visites"]],
    ["Une personne exclue du chômage demande le revenu d'intégration. Le rapport doit être prêt pour le comité de jeudi.",["revenu d'intégration"]],
    ["Un nouveau projet d'intégration attend une seule attestation pour être signé.",["une seule attestation"]],
    ["Et 7 évaluations de projets sont à planifier ce trimestre.",["7 évaluations"]],
@@ -2250,7 +2251,7 @@ const PROF={
   wTitle:"Ihr Beruf ist der Mensch Ihnen gegenüber. Nicht das Formular.",
   wText:"Sozialuntersuchungen, Berichte an den Ausschuss, Eingliederungsprojekte, Hausbesuche: Seit der Reform der Arbeitslosenversicherung steigen die Anträge, und die Zeit fehlt. Wir haben eine Umgebung gebaut, die aus Ihren Notizen Texte macht und jede Frist verfolgt. Zuhören und Einschätzung bleiben Ihre Sache.",
   imm:[
-   ["7:30 Uhr. Sozialsprechstunde um 9 Uhr. Gestern 4 Hausbesuche, und die Notizen stehen noch in Ihrem Heft.",["4 Hausbesuche"]],
+   ["7:30 Uhr. Sozialsprechstunde um 9 Uhr. Gestern 4 Hausbesuche, und die schnell diktierten Notizen sind noch nicht ins Reine geschrieben.",["4 Hausbesuche"]],
    ["Eine Person ohne Arbeitslosengeld beantragt das Eingliederungseinkommen. Der Bericht muss bis zum Ausschuss am Donnerstag fertig sein.",["Eingliederungseinkommen"]],
    ["Ein neues Eingliederungsprojekt wartet nur noch auf eine Bescheinigung.",["eine Bescheinigung"]],
    ["Und 7 Projektbewertungen sind in diesem Quartal zu planen.",["7 Projektbewertungen"]],
@@ -2270,7 +2271,7 @@ const PROF={
  TASKS0:[
   {id:"t1",chip:["ok",{fr:"rapport",de:"Bericht"}],t:{fr:"Demande de revenu d'intégration · rapport social",de:"Antrag auf Eingliederungseinkommen · Sozialbericht"},
    m:{fr:"Personne exclue du chômage · comité spécial de jeudi",de:"Person ohne Arbeitslosengeld · Sonderausschuss am Donnerstag"},
-   ai:{fr:"<b>Prêt :</b> rapport rédigé à partir de votre note de visite. Pièces complètes, ressources vérifiées, proposition de décision à relire.",de:"<b>Bereit:</b> Bericht aus Ihrer Besuchsnotiz verfasst. Unterlagen vollständig, Mittel geprüft, Entscheidungsvorschlag zum Gegenlesen."},main:true},
+   ai:{fr:"<b>Prêt :</b> rapport rédigé à partir de votre note de visite. Pièces complètes, ressources vérifiées. Votre analyse et votre proposition restent à ajouter.",de:"<b>Bereit:</b> Bericht aus Ihrer Besuchsnotiz verfasst. Unterlagen vollständig, Mittel geprüft. Ihre Einschätzung und Ihr Vorschlag fehlen noch."},main:true},
   {id:"t2",chip:["warn",{fr:"projet",de:"Projekt"}],t:{fr:"Projet d'intégration · nouvelle bénéficiaire",de:"Eingliederungsprojekt · neue Leistungsempfängerin"},
    m:{fr:"Projet rédigé · 1 attestation manque",de:"Projekt verfasst · 1 Bescheinigung fehlt"},
    ai:{fr:"<b>Projet prêt</b> à partir de votre entretien. Il manque l'attestation d'inscription comme demandeuse d'emploi. Demande rédigée.",de:"<b>Projekt bereit</b> auf Basis Ihres Gesprächs. Es fehlt die Bescheinigung der Eintragung als Arbeitsuchende. Anfrage verfasst."}},
@@ -2284,8 +2285,8 @@ const PROF={
    m:{fr:"Demande d'aide · lettre de rappel du fournisseur",de:"Hilfeantrag · Mahnung des Versorgers"},
    ai:{fr:"<b>Vérifié :</b> droit au tarif social, montant dû, plan de paiement possible. Proposition pour le comité à relire.",de:"<b>Geprüft:</b> Anspruch auf Sozialtarif, geschuldeter Betrag, mögliche Ratenzahlung. Vorschlag für den Ausschuss zum Gegenlesen."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Comité spécial du service social",de:"Sonderausschuss für den Sozialdienst"},s:{fr:"2 rapports à déposer",de:"2 Berichte einzureichen"}},
-  {c:"w",d:{fr:"J-5",de:"T-5"},t:{fr:"Projet d'intégration · fin du délai de réflexion",de:"Eingliederungsprojekt · Ende der Bedenkzeit"},s:{fr:"1 attestation attendue",de:"1 Bescheinigung ausstehend"}},
+  {c:"r",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Comité spécial du service social",de:"Sonderausschuss für den Sozialdienst"},s:{fr:"2 rapports à déposer",de:"2 Berichte einzureichen"}},
+  {c:"w",d:{fr:"J-5",de:"in 5 Tagen"},t:{fr:"Projet d'intégration · fin du délai de réflexion",de:"Eingliederungsprojekt · Ende der Bedenkzeit"},s:{fr:"1 attestation attendue",de:"1 Bescheinigung ausstehend"}},
   {c:"",d:{fr:"J-15",de:"T-15"},t:{fr:"Décision sur le revenu d'intégration",de:"Entscheidung über das Eingliederungseinkommen"},s:{fr:"30 jours après la demande",de:"30 Tage nach dem Antrag"}},
   {c:"",d:{fr:"J-19",de:"T-19"},t:{fr:"Évaluations de projets",de:"Projektbewertungen"},s:{fr:"Planning proposé",de:"Planung vorgeschlagen"}}],
  RDV:[["Lun",{fr:"4 visites à domicile",de:"4 Hausbesuche"},"ok",{fr:"notes mises au propre",de:"Notizen ins Reine geschrieben"}],
@@ -2337,7 +2338,7 @@ const PROF={
   wTitle:"Vous faites vivre le centre. Commerçants, porteurs de projet, partenaires : tout passe par vous.",
   wText:"Cellules vides, chantiers, marchés, appels à projets, rapport à la Région : vous êtes souvent deux pour toute une commune. Nous avons construit un espace qui prépare les messages, les fiches et les rapports. Le terrain et les relations restent les vôtres.",
   imm:[
-   ["7 h 30. Lundi, le chantier de la rue de l'Église commence. Les commerçants veulent savoir si leurs clients pourront passer.",["rue de l'Église"]],
+   ["7 h 30. Lundi prochain, le chantier de la rue de l'Église commence. Les commerçants veulent savoir si leurs clients pourront passer.",["rue de l'Église"]],
    ["Deux porteurs de projet cherchent une cellule commerciale. Il y en a 9 de vides dans le centre.",["9 de vides"]],
    ["Le rapport d'activités pour la Région attend encore un chiffre.",["rapport d'activités"]],
    ["Et demain soir, le conseil d'administration de l'agence.",["conseil d'administration"]],
@@ -2357,7 +2358,7 @@ const PROF={
   wTitle:"Sie halten den Ortskern lebendig. Geschäftsleute, Projektträger, Partner: Alles läuft über Sie.",
   wText:"Leerstand, Baustellen, Märkte, Projektaufrufe, Bericht an die Region: Oft sind Sie zu zweit für eine ganze Gemeinde. Wir haben eine Umgebung gebaut, die Nachrichten, Steckbriefe und Berichte vorbereitet. Die Arbeit vor Ort und die Kontakte bleiben Ihre Sache.",
   imm:[
-   ["7:30 Uhr. Montag beginnt die Baustelle in der Kirchstraße. Die Geschäftsleute wollen wissen, ob ihre Kunden durchkommen.",["Kirchstraße"]],
+   ["7:30 Uhr. Nächsten Montag beginnt die Baustelle in der Kirchstraße. Die Geschäftsleute wollen wissen, ob ihre Kunden durchkommen.",["Kirchstraße"]],
    ["Zwei Projektträger suchen ein Ladenlokal. Im Ortskern stehen 9 leer.",["9 leer"]],
    ["Der Tätigkeitsbericht für die Region wartet noch auf eine Zahl.",["Tätigkeitsbericht"]],
    ["Und morgen Abend tagt der Verwaltungsrat der Agentur.",["Verwaltungsrat"]],
@@ -2391,9 +2392,9 @@ const PROF={
    m:{fr:"Ordre du jour et procès-verbal précédent",de:"Tagesordnung und letztes Protokoll"},
    ai:{fr:"<b>Prêts :</b> ordre du jour, procès-verbal de la dernière séance et note sur le rapport d'activités.",de:"<b>Bereit:</b> Tagesordnung, Protokoll der letzten Sitzung und Vermerk zum Tätigkeitsbericht."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-1",de:"T-1"},t:{fr:"Conseil d'administration de l'ADL",de:"Verwaltungsrat der ADL"},s:{fr:"Documents prêts",de:"Unterlagen bereit"}},
-  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Message aux commerçants prêt",de:"Nachricht an die Geschäftsleute bereit"}},
-  {c:"",d:{fr:"J-9",de:"T-9"},t:{fr:"Rapport d'activités · relecture",de:"Tätigkeitsbericht · Durchsicht"},s:{fr:"1 chiffre attendu",de:"1 Zahl ausstehend"}},
+  {c:"r",d:{fr:"J-1",de:"morgen"},t:{fr:"Conseil d'administration de l'ADL",de:"Verwaltungsrat der ADL"},s:{fr:"Documents prêts",de:"Unterlagen bereit"}},
+  {c:"w",d:{fr:"J-6",de:"in 6 Tagen"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Message aux commerçants prêt",de:"Nachricht an die Geschäftsleute bereit"}},
+  {c:"",d:{fr:"J-9",de:"in 9 Tagen"},t:{fr:"Rapport d'activités · relecture",de:"Tätigkeitsbericht · Durchsicht"},s:{fr:"1 chiffre attendu",de:"1 Zahl ausstehend"}},
   {c:"",d:{fr:"J-20",de:"T-20"},t:{fr:"Appel à projets · date limite",de:"Projektaufruf · Frist"},s:{fr:"Pièces listées",de:"Unterlagen aufgelistet"}}],
  RDV:[["Lun",{fr:"Tournée des commerçants · rue de l'Église",de:"Rundgang bei den Geschäftsleuten · Kirchstraße"},"ok",{fr:"message prêt à remettre",de:"Nachricht zum Übergeben bereit"}],
   ["Mar",{fr:"Porteuse de projet · épicerie locale",de:"Projektträgerin · Dorfladen"},"ok",{fr:"3 cellules proposées",de:"3 Ladenlokale vorgeschlagen"}],
@@ -2498,7 +2499,7 @@ const PROF={
    m:{fr:"2 gîtes et 1 chambre d'hôtes",de:"2 Ferienwohnungen und 1 Gästezimmer"},
    ai:{fr:"<b>Vérifiés :</b> les 3 sont enregistrés. Fiches rédigées en FR, DE et NL à partir des informations des hébergeurs.",de:"<b>Geprüft:</b> Alle 3 sind registriert. Steckbriefe auf FR, DE und NL aus den Angaben der Gastgeber verfasst."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-6",de:"T-6"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Balade adaptée",de:"Wanderung angepasst"}},
+  {c:"r",d:{fr:"J-6",de:"in 6 Tagen"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Balade adaptée",de:"Wanderung angepasst"}},
   {c:"w",d:{fr:"J-12",de:"T-12"},t:{fr:"Cortège du carnaval",de:"Karnevalsumzug"},s:{fr:"Infos visiteurs prêtes",de:"Besucherinfos bereit"}},
   {c:"",d:{fr:"J-17",de:"T-17"},t:{fr:"Groupe réservé · balade du patrimoine",de:"Gebuchte Gruppe · Kulturerbe-Wanderung"},s:{fr:"Nouvel itinéraire prêt",de:"Neue Route bereit"}},
   {c:"",d:{fr:"J-34",de:"T-34"},t:{fr:"Convention 2027 · maison du tourisme",de:"Vereinbarung 2027 · Tourismusagentur"},s:{fr:"1 date attendue",de:"1 Datum ausstehend"}}],
@@ -2509,7 +2510,7 @@ const PROF={
   ["Sam",{fr:"Bureau d'accueil ouvert · 10 h à 16 h",de:"Tourist-Info geöffnet · 10 bis 16 Uhr"},"ok",{fr:"réponses types prêtes",de:"Musterantworten bereit"}]],
  QA:[
   {q:{fr:"Que faut-il pour garder la certification de l'office ?",de:"Was braucht eine Tourist-Info für ihre Anerkennung?"},
-   a:{fr:"<ul><li>Ouvrir au moins <b>100 jours par an</b>, de préférence le week-end et pendant les vacances scolaires, avec des horaires annoncés à l'avance.</li><li>Une <b>convention de partenariat</b> avec la maison du tourisme, validée par Tourisme Wallonie.</li><li>Une documentation touristique locale, et signaler tout changement de statut dans les <b>3 mois</b>.</li></ul><p>En Communauté germanophone, le tourisme relève de la Communauté : ces règles wallonnes ne s'y appliquent pas.</p>",de:"<p>In der Deutschsprachigen Gemeinschaft ist der Tourismus <b>Zuständigkeit der Gemeinschaft</b>. Die Regeln des Wallonischen Gesetzbuchs gelten dort nicht.</p><p>Zum Vergleich in der Wallonie: mindestens <b>100 Öffnungstage pro Jahr</b>, eine <b>Partnerschaftsvereinbarung</b> mit dem regionalen Tourismusverband und Meldung jeder Statusänderung binnen <b>3 Monaten</b>.</p>"},
+   a:{fr:"<ul><li>Ouvrir au moins <b>100 jours par an</b>, de préférence le week-end et pendant les vacances scolaires, avec des horaires annoncés à l'avance.</li><li>Une <b>convention de partenariat</b> avec la maison du tourisme, validée par Tourisme Wallonie.</li><li>Une documentation touristique locale, et signaler tout changement de statut dans les <b>3 mois</b>.</li></ul><p>Ce sont les règles wallonnes. En Communauté germanophone, le tourisme relève de la Communauté, avec ses propres règles.</p>",de:"<p>In der Deutschsprachigen Gemeinschaft ist der Tourismus <b>Zuständigkeit der Gemeinschaft</b>. Die Regeln des Wallonischen Gesetzbuchs gelten dort nicht.</p><p>Zum Vergleich in der Wallonie: mindestens <b>100 Öffnungstage pro Jahr</b>, eine <b>Partnerschaftsvereinbarung</b> mit dem regionalen Tourismusverband und Meldung jeder Statusänderung binnen <b>3 Monaten</b>.</p>"},
    s:{fr:"Source : Code wallon du tourisme (décret du 08/02/2024), art. D.III.7 et D.III.8 · UVCW (données de démonstration)",de:"Quelle: Wallonisches Tourismusgesetzbuch (Dekret vom 08.02.2024), Art. D.III.7 und D.III.8 (Demo-Daten)"}},
   {q:{fr:"Peut-on mettre un gîte non enregistré dans notre guide ?",de:"Darf eine nicht registrierte Unterkunft ins Verzeichnis?"},
    a:{fr:"<p>Mieux vaut éviter. Tout hébergement touristique doit être <b>enregistré</b> auprès de Tourisme Wallonie, avec une attestation de sécurité-incendie délivrée par le bourgmestre (ou un contrôle simplifié sous 10 personnes).</p><p>Exploiter sans enregistrement est une infraction : amende administrative de <b>400 à 40 000 €</b>. En Communauté germanophone, l'enregistrement se fait auprès de la Communauté.</p>",de:"<p>Besser nicht. Touristische Unterkünfte in Ostbelgien müssen bei der <b>Deutschsprachigen Gemeinschaft registriert</b> sein.</p><p>In der Wallonie gilt dasselbe bei Tourisme Wallonie, mit Brandschutzbescheinigung des Bürgermeisters. Ohne Registrierung drohen dort <b>400 bis 40.000 €</b> Verwaltungsstrafe.</p>"},
@@ -2545,7 +2546,7 @@ const PROF={
   [3,{fr:"Accueil, conseil, terrain",de:"Empfang, Beratung, Ortskenntnis"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 },
 18:{
- PM:{sigle:"RCA",slug:"18-regies",kpiV:[5,14,3,27],log0:{fr:"Nuit : 5 dossiers préparés, 14 demandes de créneaux croisées",de:"Nacht: 5 Akten vorbereitet, 14 Hallenanfragen abgeglichen"}},
+ PM:{sigle:"RS",slug:"18-regies",kpiV:[5,14,3,27],log0:{fr:"Nuit : 5 dossiers préparés, 14 demandes de créneaux croisées",de:"Nacht: 5 Akten vorbereitet, 14 Hallenanfragen abgeglichen"}},
  t:{
  fr:{wKicker:"Directrice de la régie communale autonome",pfSub:"Régie des sports, La Calamine (fictive)",
   wTitle:"Vous faites tourner les salles. Clubs, locataires, conseil d'administration : tout passe par vous.",
@@ -2605,7 +2606,7 @@ const PROF={
    m:{fr:"Occupation, recettes, énergie",de:"Belegung, Einnahmen, Energie"},
    ai:{fr:"<b>Calculés</b> à partir du logiciel de réservation et de la comptabilité. 5 indicateurs sur 6 dans l'objectif.",de:"<b>Berechnet</b> aus der Buchungssoftware und der Buchhaltung. 5 von 6 Kennzahlen im Ziel."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Conseil d'administration · plan d'entreprise",de:"Verwaltungsrat · Unternehmensplan"},s:{fr:"1 montant attendu",de:"1 Betrag ausstehend"}},
+  {c:"r",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Conseil d'administration · plan d'entreprise",de:"Verwaltungsrat · Unternehmensplan"},s:{fr:"1 montant attendu",de:"1 Betrag ausstehend"}},
   {c:"w",d:{fr:"J-12",de:"T-12"},t:{fr:"Bal du carnaval · salle des fêtes",de:"Karnevalsball · Festsaal"},s:{fr:"Contrat prêt",de:"Vertrag bereit"}},
   {c:"",d:{fr:"J-13",de:"T-13"},t:{fr:"Conseil communal · dotation de la régie",de:"Gemeinderat · Dotation der AGR"},s:{fr:"Note prête",de:"Vermerk bereit"}},
   {c:"",d:{fr:"J-64",de:"T-64"},t:{fr:"Comptes 2026 · collège des commissaires",de:"Jahresabschluss 2026 · Kollegium der Kommissare"},s:{fr:"Clôture en cours",de:"Abschluss läuft"}}],
@@ -2654,7 +2655,7 @@ const PROF={
 19:{
  PM:{sigle:"IC",slug:"19-intercommunales",kpiV:[5,24,6,38],log0:{fr:"Nuit : 5 dossiers préparés, 24 convocations prêtes",de:"Nacht: 5 Akten vorbereitet, 24 Einladungen bereit"}},
  t:{
- fr:{wKicker:"Secrétaire générale de l'intercommunale",pfSub:"Intercommunale de collecte (fictive)",
+ fr:{wKicker:"Secrétaire générale · intercommunale des déchets",pfSub:"Intercommunale de collecte (fictive)",
   wTitle:"Vous faites le lien entre 24 communes. Assemblées, conseil d'administration, conseillers : tout passe par vous.",
   wText:"Convocations, notes de synthèse, questions des conseillers communaux, comités, plan stratégique : chaque décision engage des communes associées. Nous avons construit un espace qui prépare les documents, les réponses et les rapports. Les décisions restent celles des organes.",
   imm:[
@@ -2674,7 +2675,7 @@ const PROF={
    ["Rien ne part sans vous","Chaque envoi passe par votre accord et reste au journal. Et nous nous branchons sur les outils de l'intercommunale et des communes."]],
   validated:"Validé et envoyé après votre accord (en démo : rien n'est envoyé). Inscrit au journal.",
   mobLead:"Ce que vous faites depuis votre téléphone, entre deux réunions, sans y stocker de fichier."},
- de:{wKicker:"Generalsekretärin der Interkommunale",pfSub:"Interkommunale für Abfallsammlung (fiktiv)",
+ de:{wKicker:"Generalsekretärin · Abfall-Interkommunale",pfSub:"Interkommunale für Abfallsammlung (fiktiv)",
   wTitle:"Sie verbinden 24 Gemeinden. Generalversammlungen, Verwaltungsrat, Ratsmitglieder: Alles läuft über Sie.",
   wText:"Einladungen, Synthesevermerke, Fragen von Gemeinderatsmitgliedern, Ausschüsse, Strategieplan: Jede Entscheidung betrifft die angeschlossenen Gemeinden. Wir haben eine Umgebung gebaut, die Unterlagen, Antworten und Berichte vorbereitet. Die Entscheidungen bleiben bei den Organen.",
   imm:[
@@ -2712,8 +2713,8 @@ const PROF={
    m:{fr:"Pour le conseil d'administration",de:"Für den Verwaltungsrat"},
    ai:{fr:"<b>Indicateurs calculés :</b> tonnages, taux de tri, coûts par habitant. 7 objectifs sur 9 tenus. Note prête.",de:"<b>Kennzahlen berechnet:</b> Tonnagen, Sortierquote, Kosten je Einwohner. 7 von 9 Zielen erreicht. Vermerk bereit."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Comité de rémunération",de:"Vergütungsausschuss"},s:{fr:"1 relevé attendu",de:"1 Aufstellung ausstehend"}},
-  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"La Calamine · collecte déviée",de:"Kelmis · Sammlung umgeleitet"},s:{fr:"Tournée adaptée",de:"Tour angepasst"}},
+  {c:"r",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Comité de rémunération",de:"Vergütungsausschuss"},s:{fr:"1 relevé attendu",de:"1 Aufstellung ausstehend"}},
+  {c:"w",d:{fr:"J-6",de:"in 6 Tagen"},t:{fr:"La Calamine · collecte déviée",de:"Kelmis · Sammlung umgeleitet"},s:{fr:"Tournée adaptée",de:"Tour angepasst"}},
   {c:"",d:{fr:"J-15",de:"T-15"},t:{fr:"Conseil d'administration · plan stratégique",de:"Verwaltungsrat · Strategieplan"},s:{fr:"Évaluation prête",de:"Bewertung bereit"}},
   {c:"",d:{fr:"J-36",de:"T-36"},t:{fr:"Assemblée générale extraordinaire",de:"Außerordentliche Generalversammlung"},s:{fr:"Convocations prêtes",de:"Einladungen bereit"}}],
  RDV:[["Mar",{fr:"Chefs d'équipe de collecte",de:"Teamleiter der Sammlung"},"ok",{fr:"tournées du mois jointes",de:"Touren des Monats beigefügt"}],
@@ -2771,7 +2772,7 @@ const PROF={
    ["Et l'évaluation du plan zonal de sécurité attend encore des chiffres.",["plan zonal de sécurité"]],
    ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
   hello:"Bonjour !",today:"Zone de police",
-  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Communes de la zone","dotations réparties"],["Demandes de citoyens","réponses préparées"],["E-mails triés","communes, parquet, partenaires"]],
+  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Communes de la zone","dotations réparties"],["Demandes de citoyens","réponses préparées"],["E-mails triés","communes, organisateurs, partenaires"]],
   dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant de la zone",
   tour:[
    ["Votre matinée, déjà triée","5 dossiers préparés cette nuit. Ils attendent votre accord, ici."],
@@ -2791,7 +2792,7 @@ const PROF={
    ["Und die Bewertung des zonalen Sicherheitsplans wartet noch auf Zahlen.",["zonalen Sicherheitsplans"]],
    ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
   hello:"Guten Morgen!",today:"Polizeizone",
-  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Gemeinden der Zone","Dotationen verteilt"],["Anfragen von Bürgern","Antworten vorbereitet"],["E-Mails sortiert","Gemeinden, Staatsanwaltschaft, Partner"]],
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Gemeinden der Zone","Dotationen verteilt"],["Anfragen von Bürgern","Antworten vorbereitet"],["E-Mails sortiert","Gemeinden, Veranstalter, Partner"]],
   dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Assistent der Zone",
   tour:[
    ["Ihr Vormittag, schon sortiert","5 Akten über Nacht vorbereitet. Sie warten hier auf Ihre Zustimmung."],
@@ -2819,8 +2820,8 @@ const PROF={
    m:{fr:"Rendez-vous, objets trouvés, événements · FR et DE",de:"Termine, Fundsachen, Veranstaltungen · FR und DE"},
    ai:{fr:"<b>Rédigées</b> à partir des informations publiques de la zone. Aucune ne contient de donnée d'enquête. 3 renvoient vers la commune.",de:"<b>Verfasst</b> auf Basis der öffentlichen Informationen der Zone. Keine enthält Ermittlungsdaten. 3 verweisen an die Gemeinde."}}],
  DEADL:[
-  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Collège de police · dotations 2027",de:"Polizeikollegium · Dotationen 2027"},s:{fr:"Note prête",de:"Vermerk bereit"}},
-  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Déviation et contrôles prêts",de:"Umleitung und Kontrollen bereit"}},
+  {c:"r",d:{fr:"J-2",de:"in 2 Tagen"},t:{fr:"Collège de police · dotations 2027",de:"Polizeikollegium · Dotationen 2027"},s:{fr:"Note prête",de:"Vermerk bereit"}},
+  {c:"w",d:{fr:"J-6",de:"in 6 Tagen"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Déviation et contrôles prêts",de:"Umleitung und Kontrollen bereit"}},
   {c:"w",d:{fr:"J-12",de:"T-12"},t:{fr:"Cortège du carnaval",de:"Karnevalsumzug"},s:{fr:"Ordre de service prêt",de:"Dienstanweisung bereit"}},
   {c:"",d:{fr:"J-23",de:"T-23"},t:{fr:"Conseil zonal de sécurité",de:"Zonaler Sicherheitsrat"},s:{fr:"1 série de chiffres attendue",de:"1 Zahlenreihe ausstehend"}}],
  RDV:[["Mar",{fr:"Officiers · réunion de la semaine",de:"Offiziere · Wochenbesprechung"},"ok",{fr:"ordre du jour prêt",de:"Tagesordnung bereit"}],
@@ -2903,7 +2904,7 @@ function vPick(){
  <p class="foot">${t("pickFoot")}</p></section>`;}
 function vWelcome(){
  return `<section class="demo-stage"><span class="dot d1" aria-hidden="true"></span><span class="dot d2" aria-hidden="true"></span><div class="inner"><div class="kicker">${t("wKicker")}</div>
- <h1 class="serif">${t("wTitle")}</h1><p class="big">${t("wText")}</p>
+ <h1 class="serif">${t("wTitle")}</h1><p class="ai-line">${t("aiLine")}</p><p class="big">${t("wText")}</p>
  <button class="btn lime big" id="go-imm">${t("wGo")} →</button></div></section>`;}
 function vImm(){
  return `<section class="demo-stage"><div class="inner"><div class="demo-imm-line out" id="imm-line"></div><div class="demo-imm-meta" id="imm-meta"></div></div>
