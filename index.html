@@ -605,7 +605,9 @@ const SEC_P={
 14:{fr:{lead:"L'espace lit les journaux d'accès, il ne voit pas le contenu des dossiers. Rien ne part sans votre accord.",flow:["Journaux, incidents, services","Espace de travail (UE, base dédiée)","Accord de la conseillère en sécurité","Direction, agents, DPO"],never:"Contenu des dossiers sociaux et du Registre national : jamais lu. Seuls les journaux d'accès sont analysés.",role:"Droits par rôle : conseillère en sécurité, DPO, direction générale (lecture des rapports)"},
    de:{lead:"Die Umgebung liest die Zugriffsprotokolle, nicht den Inhalt der Akten. Nichts geht ohne Ihre Zustimmung raus.",flow:["Protokolle, Vorfälle, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Sicherheitsberaterin","Leitung, Mitarbeitende, DSB"],never:"Inhalt der Sozialakten und des Nationalregisters: nie gelesen. Nur Zugriffsprotokolle werden ausgewertet.",role:"Rechte je Rolle: Sicherheitsberaterin, DSB, Generaldirektion (Berichte lesen)"}},
 15:{fr:{lead:"Les dossiers sociaux restent en Europe, dans une base propre au CPAS, séparée de celle de la commune. Rien ne part sans votre relecture.",flow:["Notes, pièces, Banque Carrefour","Espace de travail (UE, base du CPAS)","Relecture de l'assistante sociale","Comité spécial, personne aidée"],never:"Dossiers sociaux : jamais visibles par la commune, jamais utilisés pour entraîner un modèle. Chaque accès est journalisé.",role:"Droits par rôle : assistante sociale (ses dossiers), responsable du service social, conseillère en sécurité (journaux)"},
-   de:{lead:"Sozialakten bleiben in Europa, in einer eigenen Datenbank des ÖSHZ, getrennt von der Gemeinde. Nichts geht ohne Ihre Durchsicht raus.",flow:["Notizen, Unterlagen, ZDSS","Arbeitsumgebung (EU, ÖSHZ-Datenbank)","Durchsicht der Sozialarbeiterin","Sonderausschuss, unterstützte Person"],never:"Sozialakten: nie für die Gemeinde sichtbar, nie zum Training eines Modells genutzt. Jeder Zugriff wird protokolliert.",role:"Rechte je Rolle: Sozialarbeiterin (eigene Akten), Leitung des Sozialdienstes, Sicherheitsberaterin (Protokolle)"}}};
+   de:{lead:"Sozialakten bleiben in Europa, in einer eigenen Datenbank des ÖSHZ, getrennt von der Gemeinde. Nichts geht ohne Ihre Durchsicht raus.",flow:["Notizen, Unterlagen, ZDSS","Arbeitsumgebung (EU, ÖSHZ-Datenbank)","Durchsicht der Sozialarbeiterin","Sonderausschuss, unterstützte Person"],never:"Sozialakten: nie für die Gemeinde sichtbar, nie zum Training eines Modells genutzt. Jeder Zugriff wird protokolliert.",role:"Rechte je Rolle: Sozialarbeiterin (eigene Akten), Leitung des Sozialdienstes, Sicherheitsberaterin (Protokolle)"}},
+16:{fr:{lead:"Le fichier des commerçants reste en Europe, dans une base dédiée à votre agence. Rien ne part sans votre accord.",flow:["Commerçants, partenaires, commune","Espace de travail (UE, base dédiée)","Accord de l'agente ADL","Commerçants, Région, partenaires"],never:"Coordonnées des commerçants : utilisées pour les informer, jamais revendues ni réutilisées à d'autres fins.",role:"Droits par rôle : agents ADL, conseil d'administration (lecture des rapports)"},
+   de:{lead:"Die Kartei der Geschäftsleute bleibt in Europa, in einer eigenen Datenbank für Ihre Agentur. Nichts geht ohne Ihre Zustimmung raus.",flow:["Geschäftsleute, Partner, Gemeinde","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der ADL","Geschäftsleute, Region, Partner"],never:"Kontaktdaten der Geschäftsleute: zur Information genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: ADL-Mitarbeitende, Verwaltungsrat (Berichte lesen)"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -732,7 +734,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 attestation manque",de:"1 Bescheinigung fehlt"},c:[["Projet rédigé à partir de l'entretien","Projekt aus dem Gespräch verfasst"],["Délai de réflexion de 5 jours en cours","5 Tage Bedenkzeit laufen"],["Attestation d'inscription comme demandeuse d'emploi pas encore reçue","Bescheinigung der Eintragung als Arbeitsuchende fehlt noch",1]],p:{fr:"Message simple à la personne, avec où et comment obtenir l'attestation avant l'entretien de mercredi.",de:"Einfache Nachricht an die Person, wo und wie sie die Bescheinigung vor dem Gespräch am Mittwoch erhält."},go:{fr:"Demander l'attestation",de:"Bescheinigung anfragen"}},
  t3:{s:"ok",st:{fr:"Planning proposé",de:"Planung vorgeschlagen"},c:[["7 projets à évaluer ce trimestre","7 Projekte in diesem Quartal zu bewerten"],["Dates sur 3 semaines","Termine über 3 Wochen"],["Résumé du dernier entretien pour chacun","Zusammenfassung des letzten Gesprächs für jedes"]],p:{fr:"Invitations prêtes, envoyées après votre accord.",de:"Einladungen bereit, nach Ihrer Zustimmung versendet."}},
  t4:{s:"ok",st:{fr:"Prêtes",de:"Bereit"},c:[["4 notes transcrites","4 Notizen transkribiert"],["Situation, demande, suite","Lage, Anliegen, nächste Schritte"],["Rattachées au bon dossier","Der richtigen Akte zugeordnet"]],p:{fr:"Notes à relire et à corriger si besoin, puis versées au dossier.",de:"Notizen gegenlesen und bei Bedarf korrigieren, dann zur Akte."}},
- t5:{s:"ok",st:{fr:"Proposition prête",de:"Vorschlag bereit"},c:[["Droit au tarif social vérifié","Anspruch auf Sozialtarif geprüft"],["Montant dû et rappel du fournisseur","Geschuldeter Betrag und Mahnung"],["Plan de paiement possible","Ratenzahlung möglich"]],p:{fr:"Proposition d'aide pour le comité, et contact avec le fournisseur pour suspendre le rappel.",de:"Hilfevorschlag für den Ausschuss, und Kontakt mit dem Versorger, um die Mahnung auszusetzen."}}}};
+ t5:{s:"ok",st:{fr:"Proposition prête",de:"Vorschlag bereit"},c:[["Droit au tarif social vérifié","Anspruch auf Sozialtarif geprüft"],["Montant dû et rappel du fournisseur","Geschuldeter Betrag und Mahnung"],["Plan de paiement possible","Ratenzahlung möglich"]],p:{fr:"Proposition d'aide pour le comité, et contact avec le fournisseur pour suspendre le rappel.",de:"Hilfevorschlag für den Ausschuss, und Kontakt mit dem Versorger, um die Mahnung auszusetzen."}}},
+16:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Dates et déviation repris du service travaux","Daten und Umleitung vom Bauamt übernommen"],["Accès piétons aux commerces confirmé","Fußgängerzugang zu den Geschäften bestätigt"],["Texte en français et en allemand","Text auf Französisch und Deutsch"]],p:{fr:"Message envoyé aux 23 commerces, et version imprimée pour la tournée de lundi.",de:"Nachricht an die 23 Geschäfte, und gedruckte Fassung für den Rundgang am Montag."},go:{fr:"Envoyer aux commerçants",de:"An die Geschäftsleute senden"}},
+ t2:{s:"half",st:{fr:"1 chiffre manque",de:"1 Zahl fehlt"},c:[["Actions de l'année reprises des fiches-projets","Jahresaktionen aus den Projektblättern übernommen"],["Partenaires et budgets à jour","Partner und Budgets aktuell"],["Fréquentation du marché hebdomadaire pas encore reçue","Besucherzahl des Wochenmarkts fehlt noch",1]],p:{fr:"Demande au placier du marché, pour compléter le rapport avant le conseil d'administration.",de:"Anfrage an den Marktmeister, um den Bericht vor dem Verwaltungsrat zu ergänzen."},go:{fr:"Demander le chiffre",de:"Zahl anfragen"}},
+ t3:{s:"ok",st:{fr:"Croisé",de:"Abgeglichen"},c:[["9 cellules vides, fiches à jour","9 Leerstände, Steckbriefe aktuell"],["3 cellules correspondent aux 2 projets","3 Ladenlokale passen zu den 2 Projekten"],["Contacts des propriétaires prêts","Eigentümerkontakte bereit"]],p:{fr:"Fiches envoyées aux 2 porteurs de projet, visites proposées.",de:"Steckbriefe an die 2 Projektträger, Besichtigungen vorgeschlagen."}},
+ t4:{s:"ok",st:{fr:"Vérifiés",de:"Geprüft"},c:[["Conditions et dates limites","Bedingungen und Fristen"],["Pièces à fournir listées","Erforderliche Unterlagen aufgelistet"],["1 appel correspond au plan d'action","1 Aufruf passt zum Aktionsplan"]],p:{fr:"Note pour le conseil d'administration : répondre ou non, avec le calendrier.",de:"Vermerk für den Verwaltungsrat: bewerben oder nicht, mit Zeitplan."}},
+ t5:{s:"ok",st:{fr:"Prêts",de:"Bereit"},c:[["Ordre du jour","Tagesordnung"],["Procès-verbal de la dernière séance","Protokoll der letzten Sitzung"],["Note sur le rapport d'activités","Vermerk zum Tätigkeitsbericht"]],p:{fr:"Documents envoyés aux administrateurs après votre accord.",de:"Unterlagen nach Ihrer Zustimmung an die Verwaltungsratsmitglieder."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["pfSub","askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -2294,6 +2301,113 @@ const PROF={
   [1,{fr:"Projets d'intégration",de:"Eingliederungsprojekte"},{fr:"Projet rédigé à partir de l'entretien",de:"Projekt aus dem Gespräch verfasst"},{fr:"La négociation et la confiance",de:"Verhandlung und Vertrauen"}],
   [1,{fr:"Planifier les évaluations",de:"Bewertungen planen"},{fr:"Dates proposées, résumés préparés",de:"Termine vorgeschlagen, Zusammenfassungen bereit"},{fr:"L'entretien",de:"Das Gespräch"}],
   [3,{fr:"Écoute, relation, analyse sociale",de:"Zuhören, Beziehung, soziale Einschätzung"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+16:{
+ PM:{sigle:"ADL",slug:"16-adl",kpiV:[5,9,46,27],log0:{fr:"Nuit : 5 dossiers préparés, 9 cellules vides mises à jour",de:"Nacht: 5 Akten vorbereitet, 9 Leerstände aktualisiert"}},
+ t:{
+ fr:{wKicker:"Agente de développement local (ADL)",
+  wTitle:"Vous faites vivre le centre. Commerçants, porteurs de projet, partenaires : tout passe par vous.",
+  wText:"Cellules vides, chantiers, marchés, appels à projets, rapport à la Région : vous êtes souvent deux pour toute une commune. Nous avons construit un espace qui prépare les messages, les fiches et les rapports. Le terrain et les relations restent les vôtres.",
+  imm:[
+   ["7 h 30. Lundi, le chantier de la rue de l'Église commence. Les commerçants veulent savoir si leurs clients pourront passer.",["rue de l'Église"]],
+   ["Deux porteurs de projet cherchent une cellule commerciale. Il y en a 9 de vides dans le centre.",["9 de vides"]],
+   ["Le rapport d'activités pour la Région attend encore un chiffre.",["rapport d'activités"]],
+   ["Et demain soir, le conseil d'administration de l'agence.",["conseil d'administration"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Développement local",
+  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Cellules vides","dans le centre"],["Commerçants","dans votre fichier"],["E-mails triés","commerçants, partenaires, commune"]],
+  dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant de l'ADL",
+  tour:[
+   ["Votre matinée, déjà triée","5 dossiers préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Vérifié, prêt, à vous de valider","Le message aux commerçants reprend les dates et la déviation du service travaux, en FR et en DE. Appuyez sur « Envoyer aux commerçants »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite le décret sur les ADL."],
+   ["Les échéances sont suivies","Rapport à la Région, conseil d'administration, appels à projets : rien ne se perd."],
+   ["Rien ne part sans vous","Chaque envoi passe par votre accord et reste au journal. Et nous nous branchons sur les outils de la commune."]],
+  validated:"Validé et envoyé après votre accord (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, en tournée chez les commerçants, sans y stocker de fichier."},
+ de:{wKicker:"Lokale Entwicklungsagentur (ADL)",
+  wTitle:"Sie halten den Ortskern lebendig. Geschäftsleute, Projektträger, Partner: Alles läuft über Sie.",
+  wText:"Leerstand, Baustellen, Märkte, Projektaufrufe, Bericht an die Region: Oft sind Sie zu zweit für eine ganze Gemeinde. Wir haben eine Umgebung gebaut, die Nachrichten, Steckbriefe und Berichte vorbereitet. Die Arbeit vor Ort und die Kontakte bleiben Ihre.",
+  imm:[
+   ["7:30 Uhr. Montag beginnt die Baustelle in der Kirchstraße. Die Geschäftsleute wollen wissen, ob ihre Kunden durchkommen.",["Kirchstraße"]],
+   ["Zwei Projektträger suchen ein Ladenlokal. Im Ortskern stehen 9 leer.",["9 leer"]],
+   ["Der Tätigkeitsbericht für die Region wartet noch auf eine Zahl.",["Tätigkeitsbericht"]],
+   ["Und morgen Abend tagt der Verwaltungsrat der Agentur.",["Verwaltungsrat"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Lokale Entwicklung",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Leerstände","im Ortskern"],["Geschäftsleute","in Ihrer Kartei"],["E-Mails sortiert","Geschäftsleute, Partner, Gemeinde"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"ADL-Assistent",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Akten über Nacht vorbereitet. Sie warten hier auf Ihre Zustimmung."],
+   ["Geprüft, fertig, Sie geben frei","Die Nachricht an die Geschäftsleute übernimmt Daten und Umleitung des Bauamts, auf FR und DE. Tippen Sie auf „An die Geschäftsleute senden“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt das ADL-Dekret."],
+   ["Fristen im Blick","Bericht an die Region, Verwaltungsrat, Projektaufrufe: Nichts geht verloren."],
+   ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Zustimmung und bleibt im Protokoll. Und wir docken an die Werkzeuge der Gemeinde an."]],
+  validated:"Nach Ihrer Zustimmung freigegeben und versendet (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, unterwegs bei den Geschäftsleuten, ohne dort Karteien zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : le terrain, la confiance des commerçants et le choix des projets avec vos partenaires.",de:"Was sich nicht ändert: die Präsenz vor Ort, das Vertrauen der Geschäftsleute und die Projektauswahl mit Ihren Partnern."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"commerçants",de:"Geschäftsleute"}],t:{fr:"Chantier rue de l'Église · message aux commerçants",de:"Baustelle Kirchstraße · Nachricht an die Geschäftsleute"},
+   m:{fr:"23 commerces concernés · début lundi",de:"23 betroffene Geschäfte · Beginn Montag"},
+   ai:{fr:"<b>Prêt :</b> dates, déviation par la rue Neuve et accès piétons maintenu, repris du service travaux. Texte en FR et en DE, avec le contact de l'échevine.",de:"<b>Bereit:</b> Daten, Umleitung über die Neustraße und weiterhin Fußgängerzugang, vom Bauamt übernommen. Text auf FR und DE, mit Kontakt der Schöffin."},main:true},
+  {id:"t2",chip:["warn",{fr:"rapport",de:"Bericht"}],t:{fr:"Rapport d'activités 2026 · pour la Région",de:"Tätigkeitsbericht 2026 · für die Region"},
+   m:{fr:"Actions de l'année · 1 chiffre manque",de:"Aktionen des Jahres · 1 Zahl fehlt"},
+   ai:{fr:"<b>Brouillon prêt</b> action par action, à partir des fiches-projets. Il manque la fréquentation du marché hebdomadaire. Demande rédigée.",de:"<b>Entwurf bereit</b> Aktion für Aktion, auf Basis der Projektblätter. Es fehlt die Besucherzahl des Wochenmarkts. Anfrage verfasst."}},
+  {id:"t3",chip:["pri",{fr:"cellules vides",de:"Leerstand"}],t:{fr:"Cellules vides · 2 porteurs de projet",de:"Leerstand · 2 Projektträger"},
+   m:{fr:"9 cellules dans le centre · fiches à jour",de:"9 Ladenlokale im Ortskern · Steckbriefe aktuell"},
+   ai:{fr:"<b>Croisé :</b> 3 cellules correspondent aux besoins des 2 porteurs (surface, loyer, passage). Fiches et contacts des propriétaires prêts.",de:"<b>Abgeglichen:</b> 3 Ladenlokale passen zu den 2 Projektträgern (Fläche, Miete, Laufkundschaft). Steckbriefe und Eigentümerkontakte bereit."}},
+  {id:"t4",chip:["ok",{fr:"appel à projets",de:"Projektaufruf"}],t:{fr:"Appels à projets · 2 repérés",de:"Projektaufrufe · 2 gefunden"},
+   m:{fr:"Commerce de centre et économie locale",de:"Einzelhandel im Ortskern und lokale Wirtschaft"},
+   ai:{fr:"<b>Vérifiés :</b> conditions, dates limites et pièces à fournir. 1 correspond à votre plan d'action.",de:"<b>Geprüft:</b> Bedingungen, Fristen und Unterlagen. 1 passt zu Ihrem Aktionsplan."}},
+  {id:"t5",chip:["pri",{fr:"conseil d'administration",de:"Verwaltungsrat"}],t:{fr:"Conseil d'administration de l'ADL · mercredi 18 h",de:"Verwaltungsrat der ADL · Mittwoch 18 Uhr"},
+   m:{fr:"Ordre du jour et procès-verbal précédent",de:"Tagesordnung und letztes Protokoll"},
+   ai:{fr:"<b>Prêts :</b> ordre du jour, procès-verbal de la dernière séance et note sur le rapport d'activités.",de:"<b>Bereit:</b> Tagesordnung, Protokoll der letzten Sitzung und Vermerk zum Tätigkeitsbericht."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-1",de:"T-1"},t:{fr:"Conseil d'administration de l'ADL",de:"Verwaltungsrat der ADL"},s:{fr:"Documents prêts",de:"Unterlagen bereit"}},
+  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Message aux commerçants prêt",de:"Nachricht an die Geschäftsleute bereit"}},
+  {c:"",d:{fr:"J-9",de:"T-9"},t:{fr:"Rapport d'activités · relecture",de:"Tätigkeitsbericht · Durchsicht"},s:{fr:"1 chiffre attendu",de:"1 Zahl ausstehend"}},
+  {c:"",d:{fr:"J-20",de:"T-20"},t:{fr:"Appel à projets · date limite",de:"Projektaufruf · Frist"},s:{fr:"Pièces listées",de:"Unterlagen aufgelistet"}}],
+ RDV:[["Lun",{fr:"Tournée des commerçants · rue de l'Église",de:"Rundgang bei den Geschäftsleuten · Kirchstraße"},"ok",{fr:"message prêt à remettre",de:"Nachricht zum Übergeben bereit"}],
+  ["Mar",{fr:"Porteuse de projet · épicerie locale",de:"Projektträgerin · Dorfladen"},"ok",{fr:"3 cellules proposées",de:"3 Ladenlokale vorgeschlagen"}],
+  ["Mer",{fr:"Conseil d'administration · 18 h",de:"Verwaltungsrat · 18 Uhr"},"ok",{fr:"documents prêts",de:"Unterlagen bereit"}],
+  ["Jeu",{fr:"Commerçant rue de l'Église · avec le bourgmestre",de:"Geschäftsinhaber Kirchstraße · mit dem Bürgermeister"},"ok",{fr:"dossier du chantier joint",de:"Baustellenakte beigefügt"}],
+  ["Ven",{fr:"Marché hebdomadaire",de:"Wochenmarkt"},"warn",{fr:"comptage pour le rapport",de:"Zählung für den Bericht"}]],
+ QA:[
+  {q:{fr:"Quelles sont les missions d'une ADL ?",de:"Was sind die Aufgaben einer ADL?"},
+   a:{fr:"<p>Réunir les acteurs publics, privés et associatifs dans un <b>partenariat local</b>, l'animer, repérer les besoins et les atouts du territoire, et faire le lien avec les autres niveaux de pouvoir.</p><p>En Communauté germanophone, ce rôle est surtout tenu par la <b>WFG Ostbelgien</b>, avec les communes.</p>",de:"<p>Öffentliche, private und Vereinsakteure in einer <b>lokalen Partnerschaft</b> zusammenbringen, sie beleben, Bedarf und Stärken des Gebiets erkennen und mit den anderen Ebenen verknüpfen.</p><p>In der Deutschsprachigen Gemeinschaft übernimmt vor allem die <b>WFG Ostbelgien</b> diese Rolle, zusammen mit den Gemeinden.</p>"},
+   s:{fr:"Source : décret wallon du 25/03/2004 relatif aux ADL, art. 3 · UVCW (données de démonstration)",de:"Quelle: Wallonisches Dekret vom 25.03.2004 über die ADL, Art. 3 (Demo-Daten)"}},
+  {q:{fr:"Quelle forme peut prendre une ADL ?",de:"Welche Rechtsform kann eine ADL haben?"},
+   a:{fr:"<p>Une <b>régie communale autonome</b> ou une <b>ASBL</b>. Seule l'ASBL permet de réunir plusieurs communes.</p><p>Le dispositif vise les communes ou groupes de communes de <b>moins de 40 000 habitants</b>.</p>",de:"<p>Eine <b>autonome Gemeinderegie</b> oder eine <b>VoG</b>. Nur die VoG erlaubt den Zusammenschluss mehrerer Gemeinden.</p><p>Gedacht ist es für Gemeinden oder Gemeindegruppen mit <b>weniger als 40.000 Einwohnern</b>.</p>"},
+   s:{fr:"Source : décret du 25/03/2004 · UVCW (données de démonstration)",de:"Quelle: Dekret vom 25.03.2004 (Demo-Daten)"}},
+  {q:{fr:"Combien de temps dure l'agrément ?",de:"Wie lange gilt die Anerkennung?"},
+   a:{fr:"<p><b>3 ans</b> pour un premier agrément, <b>6 ans</b> en cas de renouvellement.</p><p>Le dossier comprend un diagnostic partagé, une analyse des forces et faiblesses, un plan d'action et une fiche par projet.</p>",de:"<p><b>3 Jahre</b> bei der ersten Anerkennung, <b>6 Jahre</b> bei Verlängerung.</p><p>Die Akte enthält eine gemeinsame Bestandsaufnahme, eine Stärken-Schwächen-Analyse, einen Aktionsplan und ein Blatt je Projekt.</p>"},
+   s:{fr:"Source : décret du 25/03/2004 · UVCW (données de démonstration)",de:"Quelle: Dekret vom 25.03.2004 (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Agenda, fichier des commerçants, messages aux partenaires.",de:"Kalender, Kartei der Geschäftsleute, Nachrichten an Partner."}},
+  {l:"c",n:{fr:"Fichier des commerces et cellules",de:"Kartei der Geschäfte und Ladenlokale"},by:{fr:"tableur ou outil de l'ADL",de:"Tabelle oder Werkzeug der ADL"},d:{fr:"Commerces, cellules vides, propriétaires, mis à jour.",de:"Geschäfte, Leerstände, Eigentümer, aktuell gehalten."}},
+  {l:"e",n:"iA.Docs",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Informations des services de la commune (travaux, événements).",de:"Informationen der Gemeindedienste (Bauarbeiten, Veranstaltungen)."}},
+  {l:"e",n:{fr:"Newsletter et réseaux sociaux",de:"Newsletter und soziale Netzwerke"},by:{fr:"selon l'ADL",de:"je nach ADL"},d:{fr:"Messages préparés en FR et DE, publiés après accord.",de:"Nachrichten auf FR und DE vorbereitet, nach Zustimmung veröffentlicht."}},
+  {l:"g",n:"WalOnMap",by:{fr:"Service public de Wallonie",de:"Öffentlicher Dienst der Wallonie"},d:{fr:"Cartes des cellules et du périmètre commerçant.",de:"Karten der Ladenlokale und des Geschäftsbereichs."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"En tournée",de:"Auf Rundgang"},d:{fr:"Fiche du commerce, dernière visite, demandes en cours.",de:"Steckbrief des Geschäfts, letzter Besuch, laufende Anfragen."}},
+  {i:"var(--rose)",t:{fr:"Cellule vide",de:"Leerstand"},d:{fr:"Photo et note : la fiche de la cellule est mise à jour.",de:"Foto und Notiz: Der Steckbrief des Ladenlokals wird aktualisiert."}},
+  {i:"var(--jaune)",t:{fr:"Valider un message",de:"Nachricht freigeben"},d:{fr:"Newsletter, publication, courrier : valider, corriger, refuser.",de:"Newsletter, Beitrag, Schreiben: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--frais)",t:{fr:"Agenda du jour",de:"Tagesplan"},d:{fr:"Chaque rendez-vous avec sa fiche.",de:"Jeder Termin mit Kurzinfo."}},
+  {i:"var(--jaune)",t:{fr:"Assistant de l'ADL",de:"ADL-Assistent"},d:{fr:"Décret, plan d'action et appels à projets, avec la source.",de:"Dekret, Aktionsplan und Projektaufrufe, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun fichier stocké. Connexion via le compte de l'ADL.",de:"Keine Kartei gespeichert. Anmeldung über das ADL-Konto."}}],
+ PHONE:{bar:{fr:"Lundi · 10 h 30",de:"Montag · 10:30"},hello:{fr:"Tournée rue de l'Église",de:"Rundgang Kirchstraße"},
+  cards:[{b:{fr:"Boulangerie, n° 14",de:"Bäckerei, Nr. 14"},p:{fr:"Inquiète pour les livraisons",de:"Sorgt sich um Lieferungen"},btn:[[{fr:"Noter",de:"Notieren"},1]]},
+   {b:{fr:"Message aux commerçants",de:"Nachricht an die Geschäftsleute"},p:{fr:"Prêt · FR et DE",de:"Bereit · FR und DE"},btn:[[{fr:"Envoyer",de:"Senden"},1],[{fr:"Lire",de:"Lesen"},0]]},
+   {b:{fr:"Cellule n° 8",de:"Ladenlokal Nr. 8"},p:{fr:"Affiche « à louer » posée",de:"Schild „zu vermieten“ angebracht"},btn:[[{fr:"Mettre à jour",de:"Aktualisieren"},1]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Quelles missions pour une ADL ? »",de:"„Welche Aufgaben hat eine ADL?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Commerces",de:"Geschäfte"},{fr:"Agenda",de:"Termine"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Informer les commerçants",de:"Geschäftsleute informieren"},{fr:"Messages préparés en FR et DE à partir des services",de:"Nachrichten auf FR und DE aus den Diensten vorbereitet"},{fr:"Le contact direct",de:"Der direkte Kontakt"}],
+  [0,{fr:"Rapport d'activités",de:"Tätigkeitsbericht"},{fr:"Brouillon à partir des fiches-projets",de:"Entwurf aus den Projektblättern"},{fr:"Le bilan",de:"Die Bilanz"}],
+  [0,{fr:"Veille des appels à projets",de:"Projektaufrufe beobachten"},{fr:"Repérage, conditions, pièces",de:"Suche, Bedingungen, Unterlagen"},{fr:"Le choix de répondre",de:"Die Entscheidung, sich zu bewerben"}],
+  [1,{fr:"Cellules vides",de:"Leerstand"},{fr:"Fiches à jour, croisement avec les demandes",de:"Steckbriefe aktuell, Abgleich mit Anfragen"},{fr:"La mise en relation",de:"Das Zusammenbringen"}],
+  [1,{fr:"Conseil d'administration",de:"Verwaltungsrat"},{fr:"Ordre du jour et procès-verbal préparés",de:"Tagesordnung und Protokoll vorbereitet"},{fr:"L'animation",de:"Die Moderation"}],
+  [3,{fr:"Terrain, confiance, partenariat",de:"Präsenz vor Ort, Vertrauen, Partnerschaft"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
