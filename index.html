@@ -609,7 +609,9 @@ const SEC_P={
 16:{fr:{lead:"Le fichier des commerçants reste en Europe, dans une base dédiée à votre agence. Rien ne part sans votre accord.",flow:["Commerçants, partenaires, commune","Espace de travail (UE, base dédiée)","Accord de l'agente ADL","Commerçants, Région, partenaires"],never:"Coordonnées des commerçants : utilisées pour les informer, jamais revendues ni réutilisées à d'autres fins.",role:"Droits par rôle : agents ADL, conseil d'administration (lecture des rapports)"},
    de:{lead:"Die Kartei der Geschäftsleute bleibt in Europa, in einer eigenen Datenbank für Ihre Agentur. Nichts geht ohne Ihre Zustimmung raus.",flow:["Geschäftsleute, Partner, Gemeinde","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der ADL","Geschäftsleute, Region, Partner"],never:"Kontaktdaten der Geschäftsleute: zur Information genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: ADL-Mitarbeitende, Verwaltungsrat (Berichte lesen)"}},
 17:{fr:{lead:"Les demandes des visiteurs et les réservations de groupes restent en Europe, dans une base dédiée à votre office. Rien n'est publié sans votre accord.",flow:["Visiteurs, hébergeurs, services","Espace de travail (UE, base dédiée)","Accord de l'office du tourisme","Site, réseaux, visiteurs"],never:"Coordonnées des visiteurs : utilisées pour leur répondre, jamais revendues ni réutilisées à d'autres fins.",role:"Droits par rôle : équipe de l'office, bénévoles (lecture de l'agenda)"},
-   de:{lead:"Anfragen von Gästen und Gruppenbuchungen bleiben in Europa, in einer eigenen Datenbank für Ihre Tourist-Info. Nichts wird ohne Ihre Zustimmung veröffentlicht.",flow:["Gäste, Gastgeber, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Tourist-Info","Website, Netzwerke, Gäste"],never:"Kontaktdaten der Gäste: zur Antwort genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: Team der Tourist-Info, Ehrenamtliche (Kalender lesen)"}}};
+   de:{lead:"Anfragen von Gästen und Gruppenbuchungen bleiben in Europa, in einer eigenen Datenbank für Ihre Tourist-Info. Nichts wird ohne Ihre Zustimmung veröffentlicht.",flow:["Gäste, Gastgeber, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Tourist-Info","Website, Netzwerke, Gäste"],never:"Kontaktdaten der Gäste: zur Antwort genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: Team der Tourist-Info, Ehrenamtliche (Kalender lesen)"}},
+18:{fr:{lead:"Les contrats, les coordonnées des clubs et la comptabilité de la régie restent en Europe, dans une base dédiée à la régie. Rien ne part sans votre accord.",flow:["Clubs, locataires, commune","Espace de travail (UE, base dédiée)","Accord de la direction de la régie","Clubs, locataires, conseil d'administration"],never:"Données des locataires et des clubs : utilisées pour la gestion des salles, jamais revendues ni réutilisées à d'autres fins.",role:"Droits par rôle : direction, accueil, concierges (planning seul), conseil d'administration (rapports)"},
+   de:{lead:"Verträge, Kontaktdaten der Vereine und die Buchhaltung der AGR bleiben in Europa, in einer eigenen Datenbank für die AGR. Nichts geht ohne Ihre Zustimmung raus.",flow:["Vereine, Mieter, Gemeinde","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der AGR-Direktion","Vereine, Mieter, Verwaltungsrat"],never:"Daten der Mieter und Vereine: für die Saalverwaltung genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: Direktion, Empfang, Hausmeister (nur Belegungsplan), Verwaltungsrat (Berichte)"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -746,7 +748,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 date manque",de:"1 Datum fehlt"},c:[["Actions reprises de la convention 2026","Aktionen aus der Vereinbarung 2026 übernommen"],["Ouvertures du bureau et événements à jour","Öffnungszeiten und Veranstaltungen aktuell"],["Date de la balade gourmande pas encore fixée","Datum der Genusswanderung noch offen",1]],p:{fr:"Demande au comité des fêtes, pour compléter le programme avant la réunion de mercredi.",de:"Anfrage an das Festkomitee, um das Programm vor dem Treffen am Mittwoch zu ergänzen."},go:{fr:"Demander la date",de:"Datum anfragen"}},
  t3:{s:"ok",st:{fr:"Adapté",de:"Angepasst"},c:[["Déviation par la rue Neuve, comme le service travaux","Umleitung über die Neustraße, wie das Bauamt"],["Carte de la balade mise à jour","Karte der Wanderung aktualisiert"],["Message aux 2 groupes de février","Nachricht an die 2 Gruppen im Februar"]],p:{fr:"Carte publiée et message envoyé aux 2 groupes après votre accord.",de:"Karte veröffentlicht und Nachricht an die 2 Gruppen nach Ihrer Zustimmung."}},
  t4:{s:"ok",st:{fr:"Rédigées",de:"Verfasst"},c:[["Réponse dans la langue du visiteur","Antwort in der Sprache des Gastes"],["Liens vers les brochures et l'agenda","Links zu Broschüren und Kalender"],["6 envois postaux listés","6 Postsendungen aufgelistet"]],p:{fr:"34 réponses envoyées depuis la boîte de l'office, étiquettes prêtes pour la poste.",de:"34 Antworten aus dem Postfach der Tourist-Info, Etiketten für die Post bereit."}},
- t5:{s:"ok",st:{fr:"Vérifiés",de:"Geprüft"},c:[["3 hébergements enregistrés","3 Unterkünfte registriert"],["Fiches en FR, DE et NL","Steckbriefe auf FR, DE und NL"],["Photos fournies par les hébergeurs","Fotos von den Gastgebern"]],p:{fr:"Fiches ajoutées au guide et à la base de données touristique.",de:"Steckbriefe ins Verzeichnis und in die touristische Datenbank aufgenommen."}}}};
+ t5:{s:"ok",st:{fr:"Vérifiés",de:"Geprüft"},c:[["3 hébergements enregistrés","3 Unterkünfte registriert"],["Fiches en FR, DE et NL","Steckbriefe auf FR, DE und NL"],["Photos fournies par les hébergeurs","Fotos von den Gastgebern"]],p:{fr:"Fiches ajoutées au guide et à la base de données touristique.",de:"Steckbriefe ins Verzeichnis und in die touristische Datenbank aufgenommen."}}},
+18:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Tarif voté pour les associations locales","Beschlossener Tarif für örtliche Vereine"],["Attestation d'assurance du comité jointe","Versicherungsnachweis des Komitees beigefügt"],["Capacité et consignes de sécurité reprises","Kapazität und Sicherheitsvorgaben übernommen"]],p:{fr:"Contrat envoyé au comité des fêtes pour signature, état des lieux prévu le samedi 6 février.",de:"Vertrag zur Unterschrift an das Festkomitee, Übergabe am Samstag, 6. Februar."},go:{fr:"Envoyer le contrat",de:"Vertrag senden"}},
+ t2:{s:"half",st:{fr:"1 montant manque",de:"1 Betrag fehlt"},c:[["Objectifs repris du contrat de gestion","Ziele aus dem Geschäftsführungsvertrag übernommen"],["Chiffres 2026 et tarifs 2027","Zahlen 2026 und Tarife 2027"],["Dotation communale 2027 pas encore confirmée par écrit","Gemeindedotation 2027 noch nicht schriftlich bestätigt",1]],p:{fr:"Demande au directeur financier de la commune, pour une réponse avant le conseil d'administration de jeudi.",de:"Anfrage an den Finanzdirektor der Gemeinde, mit Antwort vor dem Verwaltungsrat am Donnerstag."},go:{fr:"Demander la confirmation",de:"Bestätigung anfragen"}},
+ t3:{s:"ok",st:{fr:"Croisé",de:"Abgeglichen"},c:[["12 demandes tiennent dans le planning","12 Anfragen passen in den Plan"],["2 clubs sur le même créneau du mardi","2 Vereine für dieselbe Dienstagszeit"],["Règles d'attribution du conseil d'administration appliquées","Vergaberegeln des Verwaltungsrats angewendet"]],p:{fr:"Planning envoyé aux 12 clubs, et 2 solutions pour la réunion de mercredi.",de:"Plan an die 12 Vereine, und 2 Lösungen für das Treffen am Mittwoch."}},
+ t4:{s:"ok",st:{fr:"Vérifiée",de:"Geprüft"},c:[["Index de compteur corrects","Zählerstände korrekt"],["2 week-ends de tournoi en plus","2 zusätzliche Turnierwochenenden"],["Chauffage en mode jour pendant les congés","Heizung im Tagbetrieb während der Ferien"]],p:{fr:"Facture payée, et réglage du chauffage revu avec le concierge.",de:"Rechnung bezahlt, Heizungseinstellung mit dem Hausmeister überprüft."}},
+ t5:{s:"ok",st:{fr:"Calculés",de:"Berechnet"},c:[["Taux d'occupation des salles","Belegungsquote der Säle"],["Recettes de location","Mieteinnahmen"],["5 indicateurs sur 6 dans l'objectif","5 von 6 Kennzahlen im Ziel"]],p:{fr:"Tableau joint au dossier du conseil d'administration.",de:"Tabelle zu den Unterlagen des Verwaltungsrats."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["pfSub","askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -2522,6 +2529,113 @@ const PROF={
   [1,{fr:"Balades et itinéraires",de:"Wanderungen und Routen"},{fr:"Cartes adaptées aux chantiers",de:"Karten an Baustellen angepasst"},{fr:"Le repérage",de:"Die Erkundung"}],
   [1,{fr:"Convention avec la maison du tourisme",de:"Vereinbarung mit der Tourismusagentur"},{fr:"Brouillon à partir de l'année passée",de:"Entwurf auf Basis des Vorjahres"},{fr:"Les choix",de:"Die Entscheidungen"}],
   [3,{fr:"Accueil, conseil, terrain",de:"Empfang, Beratung, Ortskenntnis"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+18:{
+ PM:{sigle:"RCA",slug:"18-regies",kpiV:[5,14,3,27],log0:{fr:"Nuit : 5 dossiers préparés, 14 demandes de créneaux croisées",de:"Nacht: 5 Akten vorbereitet, 14 Hallenanfragen abgeglichen"}},
+ t:{
+ fr:{wKicker:"Directrice de la régie communale autonome",pfSub:"Régie des sports, La Calamine (fictive)",
+  wTitle:"Vous faites tourner les salles. Clubs, locataires, conseil d'administration : tout passe par vous.",
+  wText:"Locations, créneaux des clubs, énergie, plan d'entreprise, contrat de gestion, rapports à la commune : une petite équipe pour des bâtiments ouverts sept jours sur sept. Nous avons construit un espace qui prépare les contrats, les plannings et les notes. Les décisions et la relation avec les clubs restent les vôtres.",
+  imm:[
+   ["7 h 30. Le comité des fêtes veut la salle pour le bal du carnaval. Le contrat n'est pas encore parti.",["bal du carnaval"]],
+   ["Jeudi, le conseil d'administration examine le plan d'entreprise 2027.",["plan d'entreprise"]],
+   ["14 clubs demandent des créneaux, et deux veulent le même mardi soir.",["14 clubs"]],
+   ["Et la facture d'énergie de la salle omnisports a pris 18 %.",["18 %"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Régie des sports",
+  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Demandes de créneaux","croisées avec le planning"],["Salles","omnisports, fêtes, réunion"],["E-mails triés","clubs, locataires, commune"]],
+  dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant de la régie",
+  tour:[
+   ["Votre matinée, déjà triée","5 dossiers préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Vérifié, prêt, à vous de valider","Le contrat du bal reprend le tarif voté, l'assurance du comité et la capacité de la salle. Appuyez sur « Envoyer le contrat »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite le Code de la démocratie locale."],
+   ["Les échéances sont suivies","Conseil d'administration, bal du carnaval, comptes : rien ne se perd."],
+   ["Rien ne part sans vous","Chaque envoi passe par votre accord et reste au journal. Et nous nous branchons sur les outils de la régie et de la commune."]],
+  validated:"Validé et envoyé après votre accord (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, entre deux salles, sans y stocker de fichier."},
+ de:{wKicker:"Direktorin der Autonomen Gemeinderegie",pfSub:"AGR Sport, Kelmis (fiktiv)",
+  wTitle:"Sie halten die Säle am Laufen. Vereine, Mieter, Verwaltungsrat: Alles läuft über Sie.",
+  wText:"Vermietungen, Hallenzeiten der Vereine, Energie, Unternehmensplan, Geschäftsführungsvertrag, Berichte an die Gemeinde: ein kleines Team für Gebäude, die sieben Tage die Woche offen sind. Wir haben eine Umgebung gebaut, die Verträge, Belegungspläne und Vermerke vorbereitet. Die Entscheidungen und der Kontakt zu den Vereinen bleiben Ihre.",
+  imm:[
+   ["7:30 Uhr. Das Festkomitee möchte den Saal für den Karnevalsball. Der Vertrag ist noch nicht raus.",["Karnevalsball"]],
+   ["Am Donnerstag prüft der Verwaltungsrat den Unternehmensplan 2027.",["Unternehmensplan"]],
+   ["14 Vereine fragen Hallenzeiten an, und zwei wollen denselben Dienstagabend.",["14 Vereine"]],
+   ["Und die Energierechnung der Sporthalle ist um 18 % gestiegen.",["18 %"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"AGR Sport",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Hallenanfragen","mit dem Belegungsplan abgeglichen"],["Säle","Sporthalle, Festsaal, Sitzungsraum"],["E-Mails sortiert","Vereine, Mieter, Gemeinde"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Assistent der AGR",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Akten über Nacht vorbereitet. Sie warten hier auf Ihre Zustimmung."],
+   ["Geprüft, fertig, Sie geben frei","Der Vertrag für den Ball übernimmt den beschlossenen Tarif, die Versicherung des Komitees und die Kapazität des Saals. Tippen Sie auf „Vertrag senden“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt die Quelle."],
+   ["Fristen im Blick","Verwaltungsrat, Karnevalsball, Jahresabschluss: Nichts geht verloren."],
+   ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Zustimmung und bleibt im Protokoll. Und wir docken an die Werkzeuge der AGR und der Gemeinde an."]],
+  validated:"Nach Ihrer Zustimmung freigegeben und versendet (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, zwischen zwei Sälen, ohne dort Dateien zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : les arbitrages entre clubs, la relation avec les locataires et les choix du conseil d'administration.",de:"Was sich nicht ändert: die Abwägung zwischen den Vereinen, der Kontakt zu den Mietern und die Entscheidungen des Verwaltungsrats."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"location",de:"Vermietung"}],t:{fr:"Salle des fêtes · bal du carnaval",de:"Festsaal · Karnevalsball"},
+   m:{fr:"Comité des fêtes · dimanche 7 février",de:"Festkomitee · Sonntag, 7. Februar"},
+   ai:{fr:"<b>Prêt :</b> contrat au tarif voté pour les associations locales, attestation d'assurance du comité jointe, capacité de la salle et consignes de sécurité reprises.",de:"<b>Bereit:</b> Vertrag zum beschlossenen Tarif für örtliche Vereine, Versicherungsnachweis des Komitees beigefügt, Kapazität des Saals und Sicherheitsvorgaben übernommen."},main:true},
+  {id:"t2",chip:["warn",{fr:"plan d'entreprise",de:"Unternehmensplan"}],t:{fr:"Plan d'entreprise 2027 · conseil d'administration",de:"Unternehmensplan 2027 · Verwaltungsrat"},
+   m:{fr:"Jeudi 18 h · 1 montant manque",de:"Donnerstag 18 Uhr · 1 Betrag fehlt"},
+   ai:{fr:"<b>Brouillon prêt</b> à partir du contrat de gestion et des chiffres 2026. Il manque la confirmation écrite de la dotation communale 2027. Demande au directeur financier rédigée.",de:"<b>Entwurf bereit</b> auf Basis des Geschäftsführungsvertrags und der Zahlen 2026. Es fehlt die schriftliche Bestätigung der Gemeindedotation 2027. Anfrage an den Finanzdirektor verfasst."}},
+  {id:"t3",chip:["pri",{fr:"créneaux",de:"Hallenzeiten"}],t:{fr:"Planning des clubs · 14 demandes",de:"Belegungsplan der Vereine · 14 Anfragen"},
+   m:{fr:"Salle omnisports · 2 demandes en conflit",de:"Sporthalle · 2 Anfragen im Konflikt"},
+   ai:{fr:"<b>Croisé :</b> 12 demandes tiennent dans le planning. 2 clubs veulent le mardi 19 h : 2 solutions proposées, selon les règles d'attribution du conseil d'administration.",de:"<b>Abgeglichen:</b> 12 Anfragen passen in den Plan. 2 Vereine wollen Dienstag 19 Uhr: 2 Lösungen vorgeschlagen, nach den Vergaberegeln des Verwaltungsrats."}},
+  {id:"t4",chip:["ok",{fr:"énergie",de:"Energie"}],t:{fr:"Facture d'énergie · salle omnisports",de:"Energierechnung · Sporthalle"},
+   m:{fr:"+18 % sur décembre",de:"+18 % im Dezember"},
+   ai:{fr:"<b>Vérifiée :</b> index de compteur corrects. L'écart vient de 2 week-ends de tournoi en plus et du chauffage laissé en mode jour pendant les congés. Note prête.",de:"<b>Geprüft:</b> Zählerstände korrekt. Die Abweichung kommt von 2 zusätzlichen Turnierwochenenden und der Heizung im Tagbetrieb während der Ferien. Vermerk bereit."}},
+  {id:"t5",chip:["ok",{fr:"contrat de gestion",de:"Geschäftsführungsvertrag"}],t:{fr:"Contrat de gestion · indicateurs du 4e trimestre",de:"Geschäftsführungsvertrag · Kennzahlen 4. Quartal"},
+   m:{fr:"Occupation, recettes, énergie",de:"Belegung, Einnahmen, Energie"},
+   ai:{fr:"<b>Calculés</b> à partir du logiciel de réservation et de la comptabilité. 5 indicateurs sur 6 dans l'objectif.",de:"<b>Berechnet</b> aus der Buchungssoftware und der Buchhaltung. 5 von 6 Kennzahlen im Ziel."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Conseil d'administration · plan d'entreprise",de:"Verwaltungsrat · Unternehmensplan"},s:{fr:"1 montant attendu",de:"1 Betrag ausstehend"}},
+  {c:"w",d:{fr:"J-12",de:"T-12"},t:{fr:"Bal du carnaval · salle des fêtes",de:"Karnevalsball · Festsaal"},s:{fr:"Contrat prêt",de:"Vertrag bereit"}},
+  {c:"",d:{fr:"J-13",de:"T-13"},t:{fr:"Conseil communal · dotation de la régie",de:"Gemeinderat · Dotation der AGR"},s:{fr:"Note prête",de:"Vermerk bereit"}},
+  {c:"",d:{fr:"J-64",de:"T-64"},t:{fr:"Comptes 2026 · collège des commissaires",de:"Jahresabschluss 2026 · Kollegium der Kommissare"},s:{fr:"Clôture en cours",de:"Abschluss läuft"}}],
+ RDV:[["Mar",{fr:"Comité des fêtes · visite de la salle",de:"Festkomitee · Saalbesichtigung"},"ok",{fr:"plan de la salle joint",de:"Saalplan beigefügt"}],
+  ["Mer",{fr:"Clubs sportifs · réunion des créneaux",de:"Sportvereine · Treffen zu den Hallenzeiten"},"warn",{fr:"2 demandes en conflit",de:"2 Anfragen im Konflikt"}],
+  ["Jeu",{fr:"Conseil d'administration · 18 h",de:"Verwaltungsrat · 18 Uhr"},"warn",{fr:"1 montant attendu",de:"1 Betrag ausstehend"}],
+  ["Ven",{fr:"Fournisseur d'énergie",de:"Energieversorger"},"ok",{fr:"relevés joints",de:"Zählerstände beigefügt"}],
+  ["Sam",{fr:"Tournoi de mini-foot · salle omnisports",de:"Futsal-Turnier · Sporthalle"},"ok",{fr:"planning du concierge prêt",de:"Plan des Hausmeisters bereit"}]],
+ QA:[
+  {q:{fr:"Quels sont les organes d'une régie autonome ?",de:"Welche Organe hat eine Autonome Gemeinderegie?"},
+   a:{fr:"<ul><li>Un <b>conseil d'administration</b> : au plus la moitié des conseillers communaux, 12 au maximum, et en majorité des conseillers communaux.</li><li>Un <b>bureau exécutif</b> de 3 administrateurs au plus, pour la gestion journalière.</li><li>Un <b>collège des commissaires</b>, dont au moins un réviseur d'entreprises.</li></ul><p>En Communauté germanophone, les régies autonomes relèvent du décret communal de la Communauté.</p>",de:"<ul><li>Ein <b>Verwaltungsrat</b>, mehrheitlich aus Gemeinderatsmitgliedern.</li><li>Ein <b>Direktionsausschuss</b> für die tägliche Geschäftsführung.</li><li>Ein <b>Kollegium der Kommissare</b> für die Finanzkontrolle, mit mindestens einem Betriebsrevisor.</li></ul><p>In der Deutschsprachigen Gemeinschaft regelt das Gemeindedekret der Gemeinschaft die AGR.</p>"},
+   s:{fr:"Source : CDLD, art. L1231-5 et L1231-6 · UVCW (données de démonstration)",de:"Quelle: Gemeindedekret der DG · zum Vergleich KDLD, Art. L1231-5 und L1231-6 (Demo-Daten)"}},
+  {q:{fr:"Que doit-on rendre à la commune chaque année ?",de:"Was erhält die Gemeinde jedes Jahr?"},
+   a:{fr:"<p>Un <b>plan d'entreprise</b>, qui fixe les objectifs et la stratégie et met en œuvre le contrat de gestion, et un <b>rapport d'activités</b> pour le conseil communal.</p><p>Le <b>contrat de gestion</b> avec la commune est obligatoire, conclu pour <b>3 ans</b> et renouvelable. Le conseil communal peut demander un rapport à tout moment.</p>",de:"<p>Einen <b>Unternehmensplan</b> mit Zielen und Strategie, der den Geschäftsführungsvertrag umsetzt, und einen <b>Tätigkeitsbericht</b> für den Gemeinderat.</p><p>Der <b>Geschäftsführungsvertrag</b> mit der Gemeinde läuft über <b>3 Jahre</b> und ist verlängerbar. Der Gemeinderat kann jederzeit einen Bericht anfordern.</p>"},
+   s:{fr:"Source : CDLD, art. L1231-9 · UVCW (données de démonstration)",de:"Quelle: zum Vergleich KDLD, Art. L1231-9 (Demo-Daten)"}},
+  {q:{fr:"Quelles activités une régie autonome peut-elle gérer ?",de:"Welche Tätigkeiten darf eine AGR übernehmen?"},
+   a:{fr:"<p>Une <b>liste fermée</b> fixée par arrêté royal : notamment les infrastructures sportives, culturelles et touristiques, les parkings, la gestion foncière et l'informatique.</p><p>La régie a sa <b>propre personnalité juridique</b> : elle signe ses contrats et tient sa propre comptabilité.</p>",de:"<p>Eine <b>abschließende Liste</b>: unter anderem Sport-, Kultur- und Tourismusinfrastruktur, Parkplätze, Grundstücksverwaltung und Informatik.</p><p>Die AGR hat eine <b>eigene Rechtspersönlichkeit</b>: Sie schließt ihre Verträge selbst und führt eine eigene Buchhaltung.</p>"},
+   s:{fr:"Source : CDLD, art. L1231-4 · arrêté royal du 10/04/1995 · UVCW (données de démonstration)",de:"Quelle: zum Vergleich KDLD, Art. L1231-4 und Königlicher Erlass vom 10.04.1995 (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Boîte de la régie, agenda, contrats de location.",de:"Postfach der AGR, Kalender, Mietverträge."}},
+  {l:"c",n:{fr:"Logiciel de réservation des salles",de:"Buchungssoftware der Säle"},by:{fr:"selon la régie",de:"je nach AGR"},d:{fr:"Créneaux des clubs, locations, occupation.",de:"Hallenzeiten der Vereine, Vermietungen, Belegung."}},
+  {l:"e",n:{fr:"Comptabilité de la régie",de:"Buchhaltung der AGR"},by:{fr:"logiciel comptable de la régie",de:"Buchhaltungssoftware der AGR"},d:{fr:"Recettes, factures et indicateurs du contrat de gestion.",de:"Einnahmen, Rechnungen und Kennzahlen des Geschäftsführungsvertrags."}},
+  {l:"e",n:"iA.Delib",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Décisions du collège et du conseil sur la régie.",de:"Beschlüsse von Kollegium und Rat zur AGR."}},
+  {l:"g",n:{fr:"Relevés d'énergie",de:"Energiedaten"},by:{fr:"fournisseur et gestionnaire de réseau",de:"Versorger und Netzbetreiber"},d:{fr:"Consommation des bâtiments, comparée mois par mois.",de:"Verbrauch der Gebäude, Monat für Monat verglichen."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"État des lieux",de:"Übergabeprotokoll"},d:{fr:"Photos et remarques : l'état des lieux de la location est prêt.",de:"Fotos und Hinweise: Das Übergabeprotokoll der Vermietung ist bereit."}},
+  {i:"var(--rose)",t:{fr:"Problème dans une salle",de:"Problem in einem Saal"},d:{fr:"Photo et note : le concierge ou le service travaux est prévenu.",de:"Foto und Notiz: Hausmeister oder Bauamt werden informiert."}},
+  {i:"var(--jaune)",t:{fr:"Valider un contrat",de:"Vertrag freigeben"},d:{fr:"Location, créneau, facture : valider, corriger, refuser.",de:"Vermietung, Hallenzeit, Rechnung: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--frais)",t:{fr:"Agenda du jour",de:"Tagesplan"},d:{fr:"Locations, réunions et clubs, avec leur fiche.",de:"Vermietungen, Sitzungen und Vereine, mit Kurzinfo."}},
+  {i:"var(--jaune)",t:{fr:"Assistant de la régie",de:"Assistent der AGR"},d:{fr:"Règles, tarifs et contrat de gestion, avec la source.",de:"Regeln, Tarife und Geschäftsführungsvertrag, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun fichier stocké. Connexion via le compte de la régie.",de:"Keine Dateien gespeichert. Anmeldung über das Konto der AGR."}}],
+ PHONE:{bar:{fr:"Mardi · 16 h 40",de:"Dienstag · 16:40"},hello:{fr:"Visite de la salle des fêtes",de:"Besichtigung des Festsaals"},
+  cards:[{b:{fr:"Contrat du bal",de:"Vertrag für den Ball"},p:{fr:"Prêt · assurance jointe",de:"Bereit · Versicherung beigefügt"},btn:[[{fr:"Envoyer",de:"Senden"},1],[{fr:"Lire",de:"Lesen"},0]]},
+   {b:{fr:"Sortie de secours, côté scène",de:"Notausgang, Bühnenseite"},p:{fr:"Éclairage à vérifier",de:"Beleuchtung prüfen"},btn:[[{fr:"Signaler",de:"Melden"},1]]},
+   {b:{fr:"Mardi 19 h · 2 clubs",de:"Dienstag 19 Uhr · 2 Vereine"},p:{fr:"2 solutions proposées",de:"2 Lösungen vorgeschlagen"},btn:[[{fr:"Choisir",de:"Wählen"},1]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Qui siège au conseil d'administration ? »",de:"„Wer sitzt im Verwaltungsrat?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Salles",de:"Säle"},{fr:"Agenda",de:"Termine"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Contrats de location",de:"Mietverträge"},{fr:"Tarif, assurance et consignes repris",de:"Tarif, Versicherung und Vorgaben übernommen"},{fr:"L'accord",de:"Die Zusage"}],
+  [0,{fr:"Indicateurs du contrat de gestion",de:"Kennzahlen des Geschäftsführungsvertrags"},{fr:"Calculés à partir des logiciels",de:"Aus der Software berechnet"},{fr:"La lecture",de:"Die Bewertung"}],
+  [0,{fr:"Factures d'énergie",de:"Energierechnungen"},{fr:"Contrôle et explication des écarts",de:"Prüfung und Erklärung der Abweichungen"},{fr:"Les mesures",de:"Die Maßnahmen"}],
+  [1,{fr:"Planning des clubs",de:"Belegungsplan der Vereine"},{fr:"Demandes croisées, conflits signalés",de:"Anfragen abgeglichen, Konflikte gemeldet"},{fr:"L'arbitrage",de:"Die Abwägung"}],
+  [1,{fr:"Plan d'entreprise",de:"Unternehmensplan"},{fr:"Brouillon à partir du contrat de gestion",de:"Entwurf auf Basis des Geschäftsführungsvertrags"},{fr:"La stratégie",de:"Die Strategie"}],
+  [3,{fr:"Clubs, locataires, conseil d'administration",de:"Vereine, Mieter, Verwaltungsrat"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
