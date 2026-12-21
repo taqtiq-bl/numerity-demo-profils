@@ -597,7 +597,9 @@ const SEC_P={
 10:{fr:{lead:"Signalements des habitants et dossiers de l'échevine restent en Europe, dans une base dédiée à votre commune. Rien ne part sans votre accord.",flow:["Courrier, signalements, services","Espace de travail (UE, base dédiée)","Accord de l'échevine","Collège, conseil, habitants"],never:"Coordonnées des habitants : utilisées pour leur répondre, jamais réutilisées à d'autres fins.",role:"Droits par rôle : échevine, service travaux, direction générale"},
    de:{lead:"Bürgermeldungen und Akten der Schöffin bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Ihre Zustimmung raus.",flow:["Post, Meldungen, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Schöffin","Kollegium, Gemeinderat, Bürger"],never:"Kontaktdaten der Bürger: nur für die Antwort genutzt, nie anders verwendet.",role:"Rechte je Rolle: Schöffin, Bauamt, Generaldirektion"}},
 11:{fr:{lead:"Les demandes des communes et les dossiers du député restent en Europe, dans une base dédiée à votre province. Rien ne part sans votre accord.",flow:["Communes, services, zones","Espace de travail (UE, base dédiée)","Accord du député","Collège, conseil, communes"],never:"Courriers des bourgmestres : lus par vous et votre cabinet, jamais réutilisés à d'autres fins.",role:"Droits par rôle : député, cabinet, services provinciaux"},
-   de:{lead:"Anfragen der Gemeinden und Akten des Abgeordneten bleiben in Europa, in einer eigenen Datenbank für Ihre Provinz. Nichts geht ohne Ihre Zustimmung raus.",flow:["Gemeinden, Dienste, Zonen","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung des Abgeordneten","Kollegium, Provinzialrat, Gemeinden"],never:"Schreiben der Bürgermeister: nur von Ihnen und Ihrem Kabinett gelesen, nie anders genutzt.",role:"Rechte je Rolle: Abgeordneter, Kabinett, Provinzdienste"}}};
+   de:{lead:"Anfragen der Gemeinden und Akten des Abgeordneten bleiben in Europa, in einer eigenen Datenbank für Ihre Provinz. Nichts geht ohne Ihre Zustimmung raus.",flow:["Gemeinden, Dienste, Zonen","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung des Abgeordneten","Kollegium, Provinzialrat, Gemeinden"],never:"Schreiben der Bürgermeister: nur von Ihnen und Ihrem Kabinett gelesen, nie anders genutzt.",role:"Rechte je Rolle: Abgeordneter, Kabinett, Provinzdienste"}},
+12:{fr:{lead:"L'espace lit les journaux et les listes, il ne détient aucun droit d'administrateur. Rien n'est modifié sans votre accord.",flow:["Comptes, tickets, sauvegardes","Espace de travail (UE, base dédiée)","Accord du responsable informatique","Comptes et logiciels de la commune"],never:"Mots de passe et clés : jamais lus ni stockés. L'espace propose, vous appliquez.",role:"Droits par rôle : responsable informatique, helpdesk, direction générale (lecture des notes)"},
+   de:{lead:"Die Umgebung liest Protokolle und Listen, sie hat keine Administratorrechte. Nichts wird ohne Ihre Zustimmung geändert.",flow:["Konten, Tickets, Sicherungen","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung des IT-Verantwortlichen","Konten und Anwendungen der Gemeinde"],never:"Passwörter und Schlüssel: nie gelesen oder gespeichert. Die Umgebung schlägt vor, Sie setzen um.",role:"Rechte je Rolle: IT-Verantwortlicher, Helpdesk, Generaldirektion (Vermerke lesen)"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -704,7 +706,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 pièce manque",de:"1 Unterlage fehlt"},c:[["Rapport au collège provincial rédigé","Bericht an das Provinzkollegium verfasst"],["2 délibérations communales sur 3 reçues","2 von 3 Gemeinderatsbeschlüssen eingegangen"],["Délibération de la troisième commune pas encore reçue","Beschluss der dritten Gemeinde fehlt noch",1]],p:{fr:"Demande courtoise à la troisième commune, pour présenter le rapport au collège de jeudi.",de:"Freundliche Anfrage an die dritte Gemeinde, damit der Bericht am Donnerstag ins Kollegium kann."},go:{fr:"Demander la délibération",de:"Beschluss anfragen"}},
  t3:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["Dotation de l'an dernier reprise","Dotation des Vorjahres übernommen"],["Trajectoire fixée par la Wallonie","Von der Wallonie festgelegter Verlauf"],["Questions probables des bourgmestres","Wahrscheinliche Fragen der Bürgermeister"]],p:{fr:"Note pour porter la position du collège au conseil de zone du 3 février.",de:"Vermerk, um die Position des Kollegiums im Zonenrat am 3. Februar zu vertreten."}},
  t4:{s:"ok",st:{fr:"Réponses prêtes",de:"Antworten bereit"},c:[["9 courriers classés par sujet","9 Schreiben nach Thema zugeordnet"],["Service provincial prévenu pour chacun","Zuständiger Provinzdienst jeweils informiert"],["2 demandes de rendez-vous, dont 1 en allemand","2 Terminanfragen, davon 1 auf Deutsch"]],p:{fr:"7 réponses à votre nom, à relire. 2 rendez-vous proposés dans votre agenda.",de:"7 Antworten in Ihrem Namen, zum Gegenlesen. 2 Termine in Ihrem Kalender vorgeschlagen."}},
- t5:{s:"ok",st:{fr:"Bilan prêt",de:"Bilanz bereit"},c:[["Projets soutenus classés par domaine","Unterstützte Projekte nach Bereich geordnet"],["Chiffres des services provinciaux","Zahlen der Provinzdienste"],["Version allemande relue","Deutsche Fassung gegengelesen"]],p:{fr:"Bilan à envoyer aux membres du comité d'accompagnement, en FR et en DE.",de:"Bilanz an die Mitglieder des Begleitausschusses, auf FR und DE."}}}};
+ t5:{s:"ok",st:{fr:"Bilan prêt",de:"Bilanz bereit"},c:[["Projets soutenus classés par domaine","Unterstützte Projekte nach Bereich geordnet"],["Chiffres des services provinciaux","Zahlen der Provinzdienste"],["Version allemande relue","Deutsche Fassung gegengelesen"]],p:{fr:"Bilan à envoyer aux membres du comité d'accompagnement, en FR et en DE.",de:"Bilanz an die Mitglieder des Begleitausschusses, auf FR und DE."}}},
+12:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["3 départs confirmés par la liste du personnel","3 Abgänge durch die Personalliste bestätigt"],["Comptes, licences et logiciels métier listés","Konten, Lizenzen und Fachanwendungen aufgelistet"],["Boîtes à transférer à leur service","Postfächer an ihren Dienst zu übertragen"]],p:{fr:"Comptes désactivés, licences libérées, boîtes confiées au chef de service. Chaque étape au journal.",de:"Konten deaktiviert, Lizenzen freigegeben, Postfächer der Dienstleitung übergeben. Jeder Schritt im Protokoll."},go:{fr:"Retirer les accès",de:"Zugänge entziehen"}},
+ t2:{s:"half",st:{fr:"1 information manque",de:"1 Angabe fehlt"},c:[["Note de 2 pages pour le comité de direction","2-seitiger Vermerk für den Direktionsausschuss"],["Plus de 50 agents : la taille est atteinte","Über 50 Mitarbeitende: Größe erreicht"],["Réinjection des panneaux solaires sur le réseau : à confirmer","Einspeisung der Solaranlage ins Netz: zu bestätigen",1]],p:{fr:"Question au service énergie, pour que la note soit complète avant jeudi 14 h.",de:"Frage an den Energiedienst, damit der Vermerk vor Donnerstag 14 Uhr vollständig ist."},go:{fr:"Demander au service énergie",de:"Energiedienst fragen"}},
+ t3:{s:"ok",st:{fr:"Contenu",de:"Eingedämmt"},c:[["Message retiré des 27 boîtes","Nachricht aus 27 Postfächern entfernt"],["Mot de passe changé, connexion bloquée","Passwort geändert, Anmeldung blockiert"],["Aucune autre activité suspecte","Keine weitere verdächtige Aktivität"]],p:{fr:"Court message aux agents, avec une capture de l'e-mail et ce qu'il faut faire.",de:"Kurze Nachricht an die Mitarbeitenden, mit Bild der E-Mail und dem, was zu tun ist."}},
+ t4:{s:"ok",st:{fr:"Avis prêt",de:"Stellungnahme bereit"},c:[["Conditions de l'outil lues","Nutzungsbedingungen gelesen"],["Données envoyées hors d'Europe","Daten werden außerhalb Europas verarbeitet"],["Solution interne possible","Interne Lösung möglich"]],p:{fr:"Avis au service communication : pas de document interne dans cet outil, et une alternative qui garde les données en Europe.",de:"Stellungnahme an den Kommunikationsdienst: keine internen Dokumente in diesem Werkzeug, und eine Alternative, die die Daten in Europa hält."}},
+ t5:{s:"ok",st:{fr:"Classés",de:"Geordnet"},c:[["31 tickets classés par urgence","31 Tickets nach Dringlichkeit geordnet"],["12 réponses types prêtes","12 Standardantworten bereit"],["3 tickets sur le même logiciel","3 Tickets zur selben Anwendung"]],p:{fr:"12 réponses à envoyer, et un appel au fournisseur proposé pour lundi.",de:"12 Antworten zu versenden, und ein Anruf beim Anbieter für Montag vorgeschlagen."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["pfSub","askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -1836,6 +1843,115 @@ const PROF={
   [1,{fr:"Représenter le collège dans les zones",de:"Das Kollegium in den Zonen vertreten"},{fr:"Notes et chiffres préparés",de:"Vermerke und Zahlen vorbereitet"},{fr:"La position défendue",de:"Die vertretene Position"}],
   [1,{fr:"Bilans en FR et en DE",de:"Bilanzen auf FR und DE"},{fr:"Mise en forme et traduction relue",de:"Gestaltung und gegengelesene Übersetzung"},{fr:"Le contenu politique",de:"Der politische Inhalt"}],
   [3,{fr:"Écoute, arbitrage, décision du collège",de:"Zuhören, Abwägung, Entscheidung des Kollegiums"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+12:{
+ PM:{sigle:"IT",slug:"12-responsable-it",kpiV:[5,31,27,58],log0:{fr:"Nuit : 5 dossiers préparés, 27 messages suspects mis de côté",de:"Nacht: 5 Akten vorbereitet, 27 verdächtige Nachrichten beiseitegelegt"}},
+ t:{
+ fr:{wKicker:"Responsable informatique",
+  wTitle:"Quand tout marche, personne ne vous voit. Quand ça casse, tout le monde vous appelle.",
+  wText:"Postes, comptes, logiciels métier, sauvegardes, sécurité, et maintenant l'IA : vous êtes souvent seul pour toute la commune. Nous avons construit un espace qui trie, prépare et documente. Les accès et les décisions restent entre vos mains.",
+  imm:[
+   ["7 h 30. 31 tickets ouverts. Le premier : « Je ne peux plus me connecter. »",["31 tickets"]],
+   ["4 agents ont signalé le même e-mail suspect. Un d'entre eux a cliqué sur le lien.",["a cliqué"]],
+   ["3 agents ont quitté leur service ce mois-ci. Leurs accès sont toujours actifs.",["toujours actifs"]],
+   ["Et le comité de direction de jeudi veut savoir si la commune est concernée par NIS2.",["NIS2"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Service informatique",
+  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Tickets ouverts","classés par urgence"],["Messages suspects","mis de côté cette nuit"],["E-mails triés","agents, fournisseurs, alertes"]],
+  dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant informatique",
+  tour:[
+   ["Votre matinée, déjà triée","5 dossiers préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Vérifié, prêt, à vous de valider","Les 3 départs sont croisés avec la liste du personnel, compte par compte. Appuyez sur « Retirer les accès »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite la loi NIS2 ou le Centre pour la cybersécurité."],
+   ["Les échéances sont suivies","Tests de sauvegarde, certificats, formations : rien ne se perd entre deux tickets."],
+   ["Rien ne part sans vous","Aucun droit n'est modifié sans votre accord, et tout reste au journal. Et nous nous branchons sur les outils de la commune."]],
+  validated:"Validé et appliqué après votre accord (en démo : rien n'est modifié). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, en intervention ou d'astreinte, sans y stocker d'accès."},
+ de:{wKicker:"IT-Verantwortlicher",
+  wTitle:"Wenn alles läuft, sieht Sie niemand. Wenn etwas ausfällt, rufen alle an.",
+  wText:"Arbeitsplätze, Konten, Fachanwendungen, Sicherungen, Sicherheit und jetzt auch KI: Oft sind Sie allein für die ganze Gemeinde zuständig. Wir haben eine Umgebung gebaut, die sortiert, vorbereitet und dokumentiert. Zugriffe und Entscheidungen bleiben in Ihrer Hand.",
+  imm:[
+   ["7:30 Uhr. 31 offene Tickets. Das erste: „Ich kann mich nicht mehr anmelden.“",["31 offene Tickets"]],
+   ["4 Mitarbeitende haben dieselbe verdächtige E-Mail gemeldet. Einer hat auf den Link geklickt.",["auf den Link geklickt"]],
+   ["3 Mitarbeitende haben diesen Monat ihren Dienst verlassen. Ihre Zugänge sind noch aktiv.",["noch aktiv"]],
+   ["Und der Direktionsausschuss will am Donnerstag wissen, ob die Gemeinde unter NIS2 fällt.",["NIS2"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"IT-Dienst",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Offene Tickets","nach Dringlichkeit geordnet"],["Verdächtige Nachrichten","heute Nacht beiseitegelegt"],["E-Mails sortiert","Mitarbeitende, Lieferanten, Warnungen"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"IT-Assistent",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Akten über Nacht vorbereitet. Sie warten hier auf Ihre Zustimmung."],
+   ["Geprüft, fertig, Sie geben frei","Die 3 Abgänge sind Konto für Konto mit der Personalliste abgeglichen. Tippen Sie auf „Zugänge entziehen“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt das NIS2-Gesetz oder das Zentrum für Cybersicherheit."],
+   ["Fristen im Blick","Sicherungstests, Zertifikate, Schulungen: Nichts geht zwischen zwei Tickets verloren."],
+   ["Nichts geht ohne Sie raus","Kein Recht wird ohne Ihre Zustimmung geändert, und alles bleibt im Protokoll. Und wir docken an die Werkzeuge der Gemeinde an."]],
+  validated:"Nach Ihrer Zustimmung freigegeben und umgesetzt (in der Demo wird nichts geändert). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, im Einsatz oder in Bereitschaft, ohne dort Zugangsdaten zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : vos droits d'administrateur, vos choix techniques et la décision en cas d'incident.",de:"Was sich nicht ändert: Ihre Administratorrechte, Ihre technischen Entscheidungen und die Entscheidung im Ernstfall."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"accès",de:"Zugänge"}],t:{fr:"Départs · 3 comptes à fermer",de:"Abgänge · 3 Konten zu schließen"},
+   m:{fr:"Changements de service et fin de contrat ce mois-ci",de:"Dienstwechsel und Vertragsende in diesem Monat"},
+   ai:{fr:"<b>Prêt :</b> 3 personnes croisées avec la liste du personnel. Pour chacune : comptes, licences, accès aux logiciels métier et boîte partagée à transférer.",de:"<b>Bereit:</b> 3 Personen mit der Personalliste abgeglichen. Für jede: Konten, Lizenzen, Zugänge zu Fachanwendungen und zu übertragendes Gruppenpostfach."},main:true},
+  {id:"t2",chip:["warn",{fr:"NIS2",de:"NIS2"}],t:{fr:"La commune est-elle concernée par NIS2 ?",de:"Fällt die Gemeinde unter NIS2?"},
+   m:{fr:"Note pour le comité de direction de jeudi · 1 information manque",de:"Vermerk für den Direktionsausschuss am Donnerstag · 1 Angabe fehlt"},
+   ai:{fr:"<b>Note prête.</b> Les panneaux solaires de l'école peuvent faire entrer la commune dans le champ de NIS2. Il faut savoir s'ils réinjectent sur le réseau. Question rédigée pour le service énergie.",de:"<b>Vermerk bereit.</b> Die Solaranlage der Schule kann die Gemeinde in den Anwendungsbereich von NIS2 bringen. Es muss geklärt werden, ob sie ins Netz einspeist. Frage an den Energiedienst verfasst."}},
+  {id:"t3",chip:["pri",{fr:"sécurité",de:"Sicherheit"}],t:{fr:"E-mail d'hameçonnage · signalé par 4 agents",de:"Phishing-E-Mail · von 4 Mitarbeitenden gemeldet"},
+   m:{fr:"Même message dans 27 boîtes · 1 clic",de:"Dieselbe Nachricht in 27 Postfächern · 1 Klick"},
+   ai:{fr:"<b>Mis de côté</b> dans les 27 boîtes. L'agent qui a cliqué a changé son mot de passe, la double authentification a bloqué la connexion. Message aux agents prêt.",de:"<b>Beiseitegelegt</b> in den 27 Postfächern. Der Mitarbeiter, der geklickt hat, hat sein Passwort geändert, die Zwei-Faktor-Anmeldung hat den Zugriff blockiert. Nachricht an die Mitarbeitenden bereit."}},
+  {id:"t4",chip:["pri",{fr:"IA",de:"KI"}],t:{fr:"Demande · outil d'IA en ligne",de:"Anfrage · Online-KI-Werkzeug"},
+   m:{fr:"Service communication · pour résumer des documents",de:"Kommunikationsdienst · um Dokumente zusammenzufassen"},
+   ai:{fr:"<b>Avis prêt :</b> où vont les données, ce que dit le contrat, et une solution interne qui garde les documents en Europe.",de:"<b>Stellungnahme bereit:</b> wohin die Daten gehen, was der Vertrag sagt, und eine interne Lösung, die die Dokumente in Europa hält."}},
+  {id:"t5",chip:["ok",{fr:"helpdesk",de:"Helpdesk"}],t:{fr:"Tickets · 31 ouverts",de:"Tickets · 31 offen"},
+   m:{fr:"Connexions, imprimantes, logiciels métier",de:"Anmeldungen, Drucker, Fachanwendungen"},
+   ai:{fr:"<b>Classés</b> par urgence. 12 ont une réponse type prête, 3 concernent le même logiciel métier : un appel au fournisseur est suggéré.",de:"<b>Geordnet</b> nach Dringlichkeit. Für 12 ist eine Standardantwort bereit, 3 betreffen dieselbe Fachanwendung: ein Anruf beim Anbieter wird vorgeschlagen."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Comité de direction · note NIS2",de:"Direktionsausschuss · Vermerk NIS2"},s:{fr:"1 information attendue",de:"1 Angabe ausstehend"}},
+  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Test de restauration des sauvegardes",de:"Wiederherstellungstest der Sicherungen"},s:{fr:"Procédure prête",de:"Ablauf bereit"}},
+  {c:"",d:{fr:"J-9",de:"T-9"},t:{fr:"Certificat du site de la commune",de:"Zertifikat der Gemeinde-Website"},s:{fr:"Renouvellement préparé",de:"Erneuerung vorbereitet"}},
+  {c:"",d:{fr:"J-16",de:"T-16"},t:{fr:"Formation des agents à l'hameçonnage",de:"Phishing-Schulung der Mitarbeitenden"},s:{fr:"Exemple réel de cette semaine ajouté",de:"Echtes Beispiel dieser Woche ergänzt"}}],
+ RDV:[["Lun",{fr:"Fournisseur du logiciel métier",de:"Anbieter der Fachanwendung"},"ok",{fr:"3 tickets joints",de:"3 Tickets beigefügt"}],
+  ["Mar",{fr:"Arrivée d'une nouvelle agente · poste et comptes",de:"Neue Mitarbeiterin · Arbeitsplatz und Konten"},"ok",{fr:"tout est prêt",de:"alles bereit"}],
+  ["Mer",{fr:"Service communication · outil d'IA",de:"Kommunikationsdienst · KI-Werkzeug"},"ok",{fr:"avis prêt",de:"Stellungnahme bereit"}],
+  ["Jeu",{fr:"Comité de direction · 14 h",de:"Direktionsausschuss · 14 Uhr"},"warn",{fr:"1 information attendue",de:"1 Angabe ausstehend"}],
+  ["Ven",{fr:"Test de restauration",de:"Wiederherstellungstest"},"ok",{fr:"procédure prête",de:"Ablauf bereit"}]],
+ QA:[
+  {q:{fr:"Notre commune est-elle soumise à NIS2 ?",de:"Fällt unsere Gemeinde unter NIS2?"},
+   a:{fr:"<p>Pas automatiquement. Une commune est visée si elle exerce une <b>activité listée</b> (énergie, eau, déchets, soins…) et atteint la taille requise (50 personnes ou plus, ou plus de 10 millions d'euros), ou si le Centre pour la cybersécurité l'identifie.</p><p>Attention : des <b>panneaux solaires</b> qui réinjectent sur le réseau peuvent suffire.</p>",de:"<p>Nicht automatisch. Eine Gemeinde fällt darunter, wenn sie eine <b>aufgeführte Tätigkeit</b> ausübt (Energie, Wasser, Abfall, Gesundheit…) und die Größe erreicht (50 Personen oder mehr, oder über 10 Millionen Euro), oder wenn das Zentrum für Cybersicherheit sie einstuft.</p><p>Achtung: Eine <b>Solaranlage</b>, die ins Netz einspeist, kann ausreichen.</p>"},
+   s:{fr:"Source : loi NIS2 du 26/04/2024 · FAQ du CCB · UVCW (données de démonstration)",de:"Quelle: NIS2-Gesetz vom 26.04.2024 · FAQ des CCB (Demo-Daten)"}},
+  {q:{fr:"En cas d'incident grave, quels délais pour prévenir ?",de:"Welche Meldefristen gelten bei einem schweren Vorfall?"},
+   a:{fr:"<p>Pour une entité visée par NIS2 :</p><ul><li><b>24 h</b> : alerte précoce</li><li><b>72 h</b> : notification de l'incident</li><li><b>1 mois</b> : rapport final</li></ul>",de:"<p>Für eine Einrichtung im Anwendungsbereich von NIS2:</p><ul><li><b>24 Std.</b>: Frühwarnung</li><li><b>72 Std.</b>: Meldung des Vorfalls</li><li><b>1 Monat</b>: Abschlussbericht</li></ul>"},
+   s:{fr:"Source : loi NIS2, art. 35 · FAQ du CCB (données de démonstration)",de:"Quelle: NIS2-Gesetz, Art. 35 · FAQ des CCB (Demo-Daten)"}},
+  {q:{fr:"Quelles mesures le Centre pour la cybersécurité attend-il ?",de:"Welche Maßnahmen erwartet das Zentrum für Cybersicherheit?"},
+   a:{fr:"<p>Gestion des risques, hygiène informatique, formation, politiques de sécurité et <b>double authentification</b>. Le cadre recommandé est <b>CyberFundamentals</b>.</p><p>La direction approuve ces mesures et doit elle-même être formée.</p>",de:"<p>Risikomanagement, Cyberhygiene, Schulung, Sicherheitsrichtlinien und <b>Zwei-Faktor-Authentifizierung</b>. Empfohlen wird der Rahmen <b>CyberFundamentals</b>.</p><p>Die Leitung genehmigt diese Maßnahmen und muss selbst geschult werden.</p>"},
+   s:{fr:"Source : loi NIS2 · CCB · UVCW (données de démonstration)",de:"Quelle: NIS2-Gesetz · CCB (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Entra ID",by:"Microsoft",d:{fr:"Comptes, licences, double authentification, messages suspects.",de:"Konten, Lizenzen, Zwei-Faktor-Anmeldung, verdächtige Nachrichten."}},
+  {l:"c",n:{fr:"Logiciels métier",de:"Fachanwendungen"},by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Droits d'accès par agent, lus et proposés, jamais modifiés sans vous.",de:"Zugriffsrechte je Mitarbeitenden, gelesen und vorgeschlagen, nie ohne Sie geändert."}},
+  {l:"e",n:{fr:"Outil de tickets",de:"Ticketsystem"},by:{fr:"selon la commune",de:"je nach Gemeinde"},d:{fr:"Tickets classés, réponses types proposées.",de:"Tickets geordnet, Standardantworten vorgeschlagen."}},
+  {l:"e",n:{fr:"Sauvegardes",de:"Sicherungen"},by:{fr:"selon la commune",de:"je nach Gemeinde"},d:{fr:"Rapports lus chaque nuit, échecs signalés.",de:"Berichte jede Nacht gelesen, Fehler gemeldet."}},
+  {l:"e",n:{fr:"Liste du personnel",de:"Personalliste"},by:{fr:"service du personnel",de:"Personaldienst"},d:{fr:"Arrivées et départs, pour ouvrir et fermer les comptes à temps.",de:"Zu- und Abgänge, um Konten rechtzeitig zu öffnen und zu schließen."}},
+  {l:"g",n:"Safeonweb@work",by:{fr:"Centre pour la cybersécurité Belgique",de:"Zentrum für Cybersicherheit Belgien"},d:{fr:"Alertes de sécurité suivies, enregistrement si la commune est visée.",de:"Sicherheitswarnungen verfolgt, Registrierung falls die Gemeinde betroffen ist."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Valider en intervention",de:"Im Einsatz freigeben"},d:{fr:"Accès, réponses et messages en attente : valider, corriger, refuser.",de:"Wartende Zugänge, Antworten und Nachrichten: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--rose)",t:{fr:"Alerte",de:"Alarm"},d:{fr:"Incident détecté : ce qui est touché, ce qui est déjà bloqué, qui prévenir.",de:"Vorfall erkannt: was betroffen ist, was schon blockiert ist, wen benachrichtigen."}},
+  {i:"var(--jaune)",t:{fr:"Tickets du jour",de:"Tickets des Tages"},d:{fr:"Par urgence, avec la réponse type proposée.",de:"Nach Dringlichkeit, mit vorgeschlagener Standardantwort."}},
+  {i:"var(--frais)",t:{fr:"Sauvegardes",de:"Sicherungen"},d:{fr:"Résultat de la nuit en un coup d'œil.",de:"Ergebnis der Nacht auf einen Blick."}},
+  {i:"var(--jaune)",t:{fr:"Assistant informatique",de:"IT-Assistent"},d:{fr:"NIS2, recommandations du CCB et procédures internes, avec la source.",de:"NIS2, Empfehlungen des CCB und interne Abläufe, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun mot de passe ni accès stocké. Connexion via le compte de la commune.",de:"Keine Passwörter oder Zugänge gespeichert. Anmeldung über das Gemeindekonto."}}],
+ PHONE:{bar:{fr:"Mardi · 7 h 10",de:"Dienstag · 7:10"},hello:{fr:"Message suspect",de:"Verdächtige Nachricht"},
+  cards:[{b:{fr:"Hameçonnage",de:"Phishing"},p:{fr:"27 boîtes · mis de côté",de:"27 Postfächer · beiseitegelegt"},btn:[[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Message aux agents",de:"Nachricht an die Mitarbeitenden"},p:{fr:"« Ne cliquez pas sur ce lien »",de:"„Klicken Sie nicht auf diesen Link“"},btn:[[{fr:"Envoyer",de:"Senden"},1]]},
+   {b:{fr:"Sauvegardes",de:"Sicherungen"},p:{fr:"Nuit OK · 0 échec",de:"Nacht OK · 0 Fehler"},btn:[[{fr:"Détails",de:"Details"},0]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Délai pour signaler un incident ? »",de:"„Frist für eine Vorfallsmeldung?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigeben"},{fr:"Alertes",de:"Warnungen"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Trier les tickets",de:"Tickets sortieren"},{fr:"Classement, réponses types, doublons repérés",de:"Ordnung, Standardantworten, Doppelte erkannt"},{fr:"Les cas difficiles",de:"Die schwierigen Fälle"}],
+  [0,{fr:"Arrivées et départs",de:"Zu- und Abgänge"},{fr:"Liste croisée, comptes et licences préparés",de:"Liste abgeglichen, Konten und Lizenzen vorbereitet"},{fr:"La validation des droits",de:"Die Freigabe der Rechte"}],
+  [0,{fr:"Documenter",de:"Dokumentieren"},{fr:"Procédures et journal tenus à jour",de:"Abläufe und Protokoll aktuell gehalten"},{fr:"Les choix techniques",de:"Die technischen Entscheidungen"}],
+  [1,{fr:"Messages suspects",de:"Verdächtige Nachrichten"},{fr:"Repérés, mis de côté, message aux agents",de:"Erkannt, beiseitegelegt, Nachricht an die Mitarbeitenden"},{fr:"L'analyse et la décision",de:"Analyse und Entscheidung"}],
+  [1,{fr:"Notes pour la direction",de:"Vermerke für die Leitung"},{fr:"Textes et sources réunis",de:"Texte und Quellen gesammelt"},{fr:"La recommandation",de:"Die Empfehlung"}],
+  [2,{fr:"Incident grave",de:"Schwerer Vorfall"},{fr:"Chronologie et brouillon de notification",de:"Chronologie und Meldungsentwurf"},{fr:"Les décisions de crise",de:"Die Krisenentscheidungen"}],
+  [3,{fr:"Administration, architecture, décision",de:"Administration, Architektur, Entscheidung"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
