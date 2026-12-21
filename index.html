@@ -601,7 +601,9 @@ const SEC_P={
 12:{fr:{lead:"L'espace lit les journaux et les listes, il ne détient aucun droit d'administrateur. Rien n'est modifié sans votre accord.",flow:["Comptes, tickets, sauvegardes","Espace de travail (UE, base dédiée)","Accord du responsable informatique","Comptes et logiciels de la commune"],never:"Mots de passe et clés : jamais lus ni stockés. L'espace propose, vous appliquez.",role:"Droits par rôle : responsable informatique, helpdesk, direction générale (lecture des notes)"},
    de:{lead:"Die Umgebung liest Protokolle und Listen, sie hat keine Administratorrechte. Nichts wird ohne Ihre Zustimmung geändert.",flow:["Konten, Tickets, Sicherungen","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung des IT-Verantwortlichen","Konten und Anwendungen der Gemeinde"],never:"Passwörter und Schlüssel: nie gelesen oder gespeichert. Die Umgebung schlägt vor, Sie setzen um.",role:"Rechte je Rolle: IT-Verantwortlicher, Helpdesk, Generaldirektion (Vermerke lesen)"}},
 13:{fr:{lead:"Les dossiers du DPO restent en Europe, dans une base dédiée à votre commune, séparée par administration. Rien ne part sans votre avis.",flow:["Services, citoyens, fournisseurs","Espace de travail (UE, base dédiée)","Avis du DPO","Commune, citoyen, Autorité"],never:"Données rassemblées pour une demande : effacées de l'espace une fois la réponse envoyée.",role:"Droits par rôle : DPO, direction générale (lecture des avis)"},
-   de:{lead:"Die Akten des DSB bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde, getrennt je Verwaltung. Nichts geht ohne Ihre Stellungnahme raus.",flow:["Dienste, Bürger, Lieferanten","Arbeitsumgebung (EU, eigene Datenbank)","Stellungnahme des DSB","Gemeinde, Bürger, Behörde"],never:"Für ein Ersuchen gesammelte Daten: nach Versand der Antwort aus der Umgebung gelöscht.",role:"Rechte je Rolle: DSB, Generaldirektion (Stellungnahmen lesen)"}}};
+   de:{lead:"Die Akten des DSB bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde, getrennt je Verwaltung. Nichts geht ohne Ihre Stellungnahme raus.",flow:["Dienste, Bürger, Lieferanten","Arbeitsumgebung (EU, eigene Datenbank)","Stellungnahme des DSB","Gemeinde, Bürger, Behörde"],never:"Für ein Ersuchen gesammelte Daten: nach Versand der Antwort aus der Umgebung gelöscht.",role:"Rechte je Rolle: DSB, Generaldirektion (Stellungnahmen lesen)"}},
+14:{fr:{lead:"L'espace lit les journaux d'accès, il ne voit pas le contenu des dossiers. Rien ne part sans votre accord.",flow:["Journaux, incidents, services","Espace de travail (UE, base dédiée)","Accord de la conseillère en sécurité","Direction, agents, DPO"],never:"Contenu des dossiers sociaux et du Registre national : jamais lu. Seuls les journaux d'accès sont analysés.",role:"Droits par rôle : conseillère en sécurité, DPO, direction générale (lecture des rapports)"},
+   de:{lead:"Die Umgebung liest die Zugriffsprotokolle, nicht den Inhalt der Akten. Nichts geht ohne Ihre Zustimmung raus.",flow:["Protokolle, Vorfälle, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Sicherheitsberaterin","Leitung, Mitarbeitende, DSB"],never:"Inhalt der Sozialakten und des Nationalregisters: nie gelesen. Nur Zugriffsprotokolle werden ausgewertet.",role:"Rechte je Rolle: Sicherheitsberaterin, DSB, Generaldirektion (Berichte lesen)"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -718,7 +720,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 information manque",de:"1 Angabe fehlt"},c:[["Inscrite au registre des violations","Im Verzeichnis der Verletzungen eingetragen"],["Données en cause : adresses e-mail","Betroffene Daten: E-Mail-Adressen"],["Nombre exact de destinataires pas encore connu","Genaue Zahl der Empfänger noch unbekannt",1]],p:{fr:"Question à la direction de l'école, pour décider avant jeudi 16 h s'il faut notifier l'Autorité.",de:"Frage an die Schulleitung, um vor Donnerstag 16 Uhr über eine Meldung an die Behörde zu entscheiden."},go:{fr:"Demander à l'école",de:"Schule fragen"}},
  t3:{s:"ok",st:{fr:"Avis prêt",de:"Stellungnahme bereit"},c:[["Conditions de l'outil lues","Nutzungsbedingungen gelesen"],["Pas de clause de sous-traitance","Keine Auftragsverarbeitungsklausel"],["Avis du service informatique joint","Stellungnahme der IT beigefügt"]],p:{fr:"Avis pour la réunion de demain : pas de document interne dans cet outil, et une alternative en Europe.",de:"Stellungnahme für die Besprechung morgen: keine internen Dokumente in diesem Werkzeug, und eine Alternative in Europa."}},
  t4:{s:"ok",st:{fr:"Brouillons prêts",de:"Entwürfe bereit"},c:[["4 fiches rédigées","4 Einträge verfasst"],["Finalités et durées de conservation reprises","Zwecke und Aufbewahrungsfristen übernommen"],["2 questions pour les services","2 Fragen an die Dienste"]],p:{fr:"Fiches envoyées aux services pour relecture, puis ajoutées au registre.",de:"Einträge zur Prüfung an die Dienste, danach ins Verzeichnis übernommen."}},
- t5:{s:"ok",st:{fr:"Relu",de:"Geprüft"},c:[["Clauses de l'article 28 vérifiées","Klauseln nach Artikel 28 geprüft"],["2 clauses manquantes","2 fehlende Klauseln"],["Texte de remplacement proposé","Ersatztext vorgeschlagen"]],p:{fr:"Remarques envoyées au service des marchés, à transmettre au fournisseur.",de:"Anmerkungen an den Vergabedienst, zur Weitergabe an den Anbieter."}}}};
+ t5:{s:"ok",st:{fr:"Relu",de:"Geprüft"},c:[["Clauses de l'article 28 vérifiées","Klauseln nach Artikel 28 geprüft"],["2 clauses manquantes","2 fehlende Klauseln"],["Texte de remplacement proposé","Ersatztext vorgeschlagen"]],p:{fr:"Remarques envoyées au service des marchés, à transmettre au fournisseur.",de:"Anmerkungen an den Vergabedienst, zur Weitergabe an den Anbieter."}}},
+14:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["20 accès tirés au hasard","20 Zugriffe zufällig ausgewählt"],["19 liés à un dossier ouvert","19 mit offener Akte verknüpft"],["1 demande de justification rédigée","1 Begründungsanfrage verfasst"]],p:{fr:"Contrôle validé et inscrit au journal. La demande de justification part à l'agent, avec copie à son chef de service.",de:"Kontrolle freigegeben und protokolliert. Die Begründungsanfrage geht an den Mitarbeitenden, in Kopie an die Dienstleitung."},go:{fr:"Valider le contrôle",de:"Kontrolle freigeben"}},
+ t2:{s:"half",st:{fr:"1 contact manque",de:"1 Kontakt fehlt"},c:[["Scénario de panne rédigé","Ausfallszenario verfasst"],["Sauvegardes à restaurer identifiées","Wiederherzustellende Sicherungen bestimmt"],["Contact d'urgence du fournisseur pas à jour","Notfallkontakt des Anbieters nicht aktuell",1]],p:{fr:"Demande au fournisseur du logiciel social, pour un contact joignable vendredi.",de:"Anfrage an den Anbieter der Sozialsoftware, für einen am Freitag erreichbaren Kontakt."},go:{fr:"Demander au fournisseur",de:"Anbieter fragen"}},
+ t3:{s:"ok",st:{fr:"Fiche prête",de:"Bericht bereit"},c:[["Chronologie de l'informatique reprise","Chronologie der IT übernommen"],["Avis du DPO joint","Stellungnahme des DSB beigefügt"],["2 mesures proposées","2 Maßnahmen vorgeschlagen"]],p:{fr:"Fiche d'incident à classer, mesures à présenter au comité de direction.",de:"Vorfallsbericht abzulegen, Maßnahmen dem Direktionsausschuss vorzustellen."}},
+ t4:{s:"ok",st:{fr:"Projet prêt",de:"Entwurf bereit"},c:[["Chapitre télétravail ajouté","Kapitel Telearbeit ergänzt"],["Chapitre outils d'IA en ligne ajouté","Kapitel Online-KI-Werkzeuge ergänzt"],["Relu avec l'informatique et le DPO","Mit IT und DSB gegengelesen"]],p:{fr:"Projet à présenter jeudi au comité de direction pour approbation.",de:"Entwurf am Donnerstag dem Direktionsausschuss zur Genehmigung vorzulegen."}},
+ t5:{s:"ok",st:{fr:"Brouillon prêt",de:"Entwurf bereit"},c:[["Contrôles des 4 trimestres","Kontrollen der 4 Quartale"],["Incidents et suites","Vorfälle und Folgemaßnahmen"],["Sensibilisation et continuité","Sensibilisierung und Kontinuität"]],p:{fr:"Brouillon à compléter avec le contrôle de ce trimestre.",de:"Entwurf, um die Kontrolle dieses Quartals zu ergänzen."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["pfSub","askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -2066,6 +2073,113 @@ const PROF={
   [1,{fr:"Fuites de données",de:"Datenpannen"},{fr:"Chronologie, analyse, brouillon de notification",de:"Chronologie, Analyse, Meldungsentwurf"},{fr:"L'évaluation du risque",de:"Die Risikobewertung"}],
   [1,{fr:"Avis sur les nouveaux outils",de:"Stellungnahmen zu neuen Werkzeugen"},{fr:"Conditions lues, points de vigilance listés",de:"Bedingungen gelesen, kritische Punkte aufgelistet"},{fr:"L'avis",de:"Die Stellungnahme"}],
   [3,{fr:"Indépendance, conseil, contrôle",de:"Unabhängigkeit, Beratung, Kontrolle"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+14:{
+ PM:{sigle:"CS",slug:"14-conseiller-securite",kpiV:[5,20,1,33],log0:{fr:"Nuit : 5 dossiers préparés, 20 accès tirés au hasard",de:"Nacht: 5 Akten vorbereitet, 20 Zugriffe zufällig ausgewählt"}},
+ t:{
+ fr:{wKicker:"Conseillère en sécurité de l'information",
+  wTitle:"Vous ne voyez pas les données. Vous veillez à ce que personne ne les voie sans raison.",
+  wText:"Contrôle des accès au Registre national et à la Banque Carrefour, politique de sécurité, continuité, incidents : souvent pour la commune et le CPAS à la fois. Nous avons construit un espace qui prépare les contrôles et documente chaque étape. Le jugement reste le vôtre.",
+  imm:[
+   ["7 h 30. C'est le moment du contrôle trimestriel : qui a consulté le Registre national, et pourquoi ?",["contrôle trimestriel"]],
+   ["Chaque agent contrôlé doit pouvoir justifier son accès. Il faut tirer, croiser, demander.",["justifier son accès"]],
+   ["L'e-mail d'hameçonnage de la semaine doit encore être évalué et noté.",["hameçonnage"]],
+   ["Et vendredi, le plan de continuité est testé. Il manque un contact chez un fournisseur.",["plan de continuité"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Sécurité de l'information",
+  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Accès contrôlés","tirés au hasard ce trimestre"],["Incident","en cours d'évaluation"],["E-mails triés","services, informatique, fournisseurs"]],
+  dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant sécurité",
+  tour:[
+   ["Votre matinée, déjà triée","5 dossiers préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Vérifié, prêt, à vous de valider","20 accès tirés au hasard, chacun croisé avec un dossier. Appuyez sur « Valider le contrôle »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite les normes minimales de la Banque Carrefour."],
+   ["Les échéances sont suivies","Contrôles, tests, rapport annuel : rien ne se perd d'un trimestre à l'autre."],
+   ["Rien ne part sans vous","Chaque conclusion passe par vous et reste au journal. Et nous nous branchons sur les outils de la commune."]],
+  validated:"Validé et transmis après votre accord (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, entre la commune et le CPAS, sans y stocker de données."},
+ de:{wKicker:"Informations­sicherheits­beraterin",
+  wTitle:"Sie sehen die Daten nicht. Sie sorgen dafür, dass niemand sie ohne Grund sieht.",
+  wText:"Kontrolle der Zugriffe auf das Nationalregister und die Zentrale Datenbank der sozialen Sicherheit, Sicherheitsrichtlinie, Kontinuität, Vorfälle: oft für Gemeinde und ÖSHZ zugleich. Wir haben eine Umgebung gebaut, die Kontrollen vorbereitet und jeden Schritt dokumentiert. Das Urteil bleibt Ihres.",
+  imm:[
+   ["7:30 Uhr. Zeit für die Quartalskontrolle: Wer hat das Nationalregister abgefragt, und warum?",["Quartalskontrolle"]],
+   ["Jeder kontrollierte Mitarbeitende muss seinen Zugriff begründen können. Auswählen, abgleichen, nachfragen.",["Zugriff begründen"]],
+   ["Die Phishing-E-Mail dieser Woche muss noch bewertet und eingetragen werden.",["Phishing-E-Mail"]],
+   ["Und am Freitag wird der Kontinuitätsplan getestet. Ein Kontakt bei einem Anbieter fehlt.",["Kontinuitätsplan"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Informationssicherheit",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Kontrollierte Zugriffe","in diesem Quartal zufällig ausgewählt"],["Vorfall","in Bewertung"],["E-Mails sortiert","Dienste, IT, Lieferanten"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Sicherheitsassistent",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Akten über Nacht vorbereitet. Sie warten hier auf Ihre Zustimmung."],
+   ["Geprüft, fertig, Sie geben frei","20 zufällig ausgewählte Zugriffe, jeder mit einer Akte abgeglichen. Tippen Sie auf „Kontrolle freigeben“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt die Mindestnormen der ZDSS."],
+   ["Fristen im Blick","Kontrollen, Tests, Jahresbericht: Nichts geht von Quartal zu Quartal verloren."],
+   ["Nichts geht ohne Sie raus","Jedes Ergebnis läuft über Sie und bleibt im Protokoll. Und wir docken an die Werkzeuge der Gemeinde an."]],
+  validated:"Nach Ihrer Zustimmung freigegeben und übermittelt (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, zwischen Gemeinde und ÖSHZ, ohne dort Daten zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : votre jugement, le dialogue avec les agents et la décision de la direction.",de:"Was sich nicht ändert: Ihr Urteil, das Gespräch mit den Mitarbeitenden und die Entscheidung der Leitung."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"contrôle",de:"Kontrolle"}],t:{fr:"Contrôle des accès · 4e trimestre",de:"Zugriffskontrolle · 4. Quartal"},
+   m:{fr:"Registre national et Banque Carrefour · commune et CPAS",de:"Nationalregister und ZDSS · Gemeinde und ÖSHZ"},
+   ai:{fr:"<b>Prêt :</b> 20 accès tirés au hasard dans les journaux. 19 correspondent à un dossier ouvert, 1 demande de justification rédigée pour l'agent concerné.",de:"<b>Bereit:</b> 20 Zugriffe zufällig aus den Protokollen ausgewählt. 19 entsprechen einer offenen Akte, 1 Begründungsanfrage an den betreffenden Mitarbeitenden verfasst."},main:true},
+  {id:"t2",chip:["warn",{fr:"continuité",de:"Kontinuität"}],t:{fr:"Test du plan de continuité · vendredi",de:"Test des Kontinuitätsplans · Freitag"},
+   m:{fr:"Avec l'informatique · 1 contact manque",de:"Mit der IT · 1 Kontakt fehlt"},
+   ai:{fr:"<b>Scénario prêt :</b> panne du logiciel du service social, restauration des sauvegardes. Le contact d'urgence du fournisseur n'est pas à jour.",de:"<b>Szenario bereit:</b> Ausfall der Software des Sozialdienstes, Wiederherstellung der Sicherungen. Der Notfallkontakt des Anbieters ist nicht aktuell."}},
+  {id:"t3",chip:["pri",{fr:"incident",de:"Vorfall"}],t:{fr:"Hameçonnage · évaluation de l'incident",de:"Phishing · Bewertung des Vorfalls"},
+   m:{fr:"27 boîtes touchées · 1 clic bloqué",de:"27 Postfächer betroffen · 1 Klick blockiert"},
+   ai:{fr:"<b>Fiche d'incident prête :</b> chronologie de l'informatique, avis du DPO joint, 2 mesures proposées.",de:"<b>Vorfallsbericht bereit:</b> Chronologie der IT, Stellungnahme des DSB beigefügt, 2 Maßnahmen vorgeschlagen."}},
+  {id:"t4",chip:["ok",{fr:"politique",de:"Richtlinie"}],t:{fr:"Politique de sécurité · mise à jour",de:"Sicherheitsrichtlinie · Aktualisierung"},
+   m:{fr:"Télétravail et outils d'IA en ligne",de:"Telearbeit und Online-KI-Werkzeuge"},
+   ai:{fr:"<b>Projet prêt :</b> 2 chapitres ajoutés, à faire approuver par la direction générale.",de:"<b>Entwurf bereit:</b> 2 Kapitel ergänzt, von der Generaldirektion zu genehmigen."}},
+  {id:"t5",chip:["pri",{fr:"rapport",de:"Bericht"}],t:{fr:"Rapport annuel 2026",de:"Jahresbericht 2026"},
+   m:{fr:"Pour la direction de la commune et du CPAS",de:"Für die Leitung von Gemeinde und ÖSHZ"},
+   ai:{fr:"<b>Brouillon prêt :</b> contrôles des 4 trimestres, incidents, sensibilisation, plan de continuité.",de:"<b>Entwurf bereit:</b> Kontrollen der 4 Quartale, Vorfälle, Sensibilisierung, Kontinuitätsplan."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-3",de:"T-3"},t:{fr:"Test du plan de continuité",de:"Test des Kontinuitätsplans"},s:{fr:"1 contact attendu",de:"1 Kontakt ausstehend"}},
+  {c:"w",d:{fr:"J-5",de:"T-5"},t:{fr:"Contrôle du 4e trimestre · clôture",de:"Kontrolle 4. Quartal · Abschluss"},s:{fr:"1 justification attendue",de:"1 Begründung ausstehend"}},
+  {c:"",d:{fr:"J-16",de:"T-16"},t:{fr:"Sensibilisation des agents",de:"Sensibilisierung der Mitarbeitenden"},s:{fr:"Avec l'informatique et le DPO",de:"Mit IT und DSB"}},
+  {c:"",d:{fr:"J-30",de:"T-30"},t:{fr:"Rapport annuel à la direction",de:"Jahresbericht an die Leitung"},s:{fr:"Brouillon prêt",de:"Entwurf bereit"}}],
+ RDV:[["Lun",{fr:"CPAS · directrice et service social",de:"ÖSHZ · Direktorin und Sozialdienst"},"ok",{fr:"résultats du contrôle prêts",de:"Kontrollergebnisse bereit"}],
+  ["Mar",{fr:"DPO · point commun",de:"DSB · gemeinsamer Termin"},"ok",{fr:"incident et avis IA à l'ordre du jour",de:"Vorfall und KI-Stellungnahme auf der Tagesordnung"}],
+  ["Mer",{fr:"Agent contrôlé · entretien",de:"Kontrollierter Mitarbeiter · Gespräch"},"ok",{fr:"questions préparées",de:"Fragen vorbereitet"}],
+  ["Jeu",{fr:"Comité de direction · 14 h",de:"Direktionsausschuss · 14 Uhr"},"ok",{fr:"politique de sécurité à présenter",de:"Sicherheitsrichtlinie vorzustellen"}],
+  ["Ven",{fr:"Test du plan de continuité",de:"Test des Kontinuitätsplans"},"warn",{fr:"1 contact attendu",de:"1 Kontakt ausstehend"}]],
+ QA:[
+  {q:{fr:"Faut-il contrôler les consultations des données sociales ?",de:"Müssen Abfragen von Sozialdaten kontrolliert werden?"},
+   a:{fr:"<p>Oui. Les accès sont journalisés et contrôlés <b>au hasard, au moins chaque trimestre</b>, en proportion de la taille de l'administration.</p><p>Chaque agent contrôlé doit pouvoir <b>justifier son accès</b>. Un abus manifeste peut devenir une violation de données à déclarer.</p>",de:"<p>Ja. Zugriffe werden protokolliert und <b>zufällig, mindestens vierteljährlich</b> kontrolliert, im Verhältnis zur Größe der Verwaltung.</p><p>Jeder kontrollierte Mitarbeitende muss seinen <b>Zugriff begründen</b> können. Ein offensichtlicher Missbrauch kann eine meldepflichtige Datenpanne sein.</p>"},
+   s:{fr:"Source : SPP Intégration sociale, présentation aux DPO des CPAS (11/10/2022) · UVCW (données de démonstration)",de:"Quelle: ÖPD Sozialeingliederung, Präsentation für die DSB der ÖSHZ (11.10.2022) (Demo-Daten)"}},
+  {q:{fr:"Conseiller en sécurité et DPO, c'est le même rôle ?",de:"Sind Informationssicherheitsberater und DSB dieselbe Rolle?"},
+   a:{fr:"<p>Non. Le <b>conseiller en sécurité</b> dirige la sécurité de l'information : politique, contrôles, continuité, incidents.</p><p>Le <b>DPO</b> veille au respect du RGPD. Les deux travaillent ensemble, et un incident peut être signalé à l'un comme à l'autre.</p>",de:"<p>Nein. Der <b>Informationssicherheitsberater</b> leitet die Informationssicherheit: Richtlinie, Kontrollen, Kontinuität, Vorfälle.</p><p>Der <b>DSB</b> achtet auf die Einhaltung der DSGVO. Beide arbeiten zusammen, und ein Vorfall kann jedem von beiden gemeldet werden.</p>"},
+   s:{fr:"Source : normes minimales de sécurité de la Banque Carrefour de la sécurité sociale (données de démonstration)",de:"Quelle: Mindestnormen für Informationssicherheit der ZDSS (Demo-Daten)"}},
+  {q:{fr:"Que faut-il faire au moins une fois par an ?",de:"Was ist mindestens einmal im Jahr zu tun?"},
+   a:{fr:"<ul><li>Une <b>sensibilisation</b> des agents</li><li>Une évaluation du respect de la politique de sécurité</li><li>Un <b>test du plan de continuité</b>, avec les résultats communiqués à la direction</li></ul>",de:"<ul><li>Eine <b>Sensibilisierung</b> der Mitarbeitenden</li><li>Eine Bewertung der Einhaltung der Sicherheitsrichtlinie</li><li>Ein <b>Test des Kontinuitätsplans</b>, mit Ergebnissen an die Leitung</li></ul>"},
+   s:{fr:"Source : normes minimales de la Banque Carrefour, points 5.4.1 et 5.14.1 (données de démonstration)",de:"Quelle: Mindestnormen der ZDSS, Punkte 5.4.1 und 5.14.1 (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Entra ID",by:"Microsoft",d:{fr:"Journaux de connexion et alertes, en lecture.",de:"Anmeldeprotokolle und Warnungen, nur Lesen."}},
+  {l:"c",n:{fr:"Logiciels métier",de:"Fachanwendungen"},by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Journaux des consultations du Registre national, en lecture.",de:"Protokolle der Nationalregister-Abfragen, nur Lesen."}},
+  {l:"e",n:{fr:"Logiciel du service social",de:"Software des Sozialdienstes"},by:{fr:"selon le CPAS",de:"je nach ÖSHZ"},d:{fr:"Journaux des accès à la Banque Carrefour, pour les contrôles.",de:"Protokolle der ZDSS-Zugriffe, für die Kontrollen."}},
+  {l:"e",n:{fr:"Outil de tickets",de:"Ticketsystem"},by:{fr:"selon la commune",de:"je nach Gemeinde"},d:{fr:"Incidents remontés par l'informatique.",de:"Von der IT gemeldete Vorfälle."}},
+  {l:"g",n:{fr:"Banque Carrefour de la sécurité sociale",de:"Zentrale Datenbank der sozialen Sicherheit"},by:{fr:"BCSS",de:"ZDSS"},d:{fr:"Normes minimales suivies point par point.",de:"Mindestnormen Punkt für Punkt verfolgt."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Valider en déplacement",de:"Unterwegs freigeben"},d:{fr:"Contrôles, fiches et rapports en attente : valider, corriger, refuser.",de:"Wartende Kontrollen, Berichte: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--rose)",t:{fr:"Alerte incident",de:"Vorfallsalarm"},d:{fr:"Ce qui s'est passé, ce qui est déjà bloqué, qui prévenir.",de:"Was passiert ist, was schon blockiert ist, wen benachrichtigen."}},
+  {i:"var(--jaune)",t:{fr:"Commune et CPAS",de:"Gemeinde und ÖSHZ"},d:{fr:"Un tableau par administration.",de:"Eine Übersicht je Verwaltung."}},
+  {i:"var(--frais)",t:{fr:"Délais",de:"Fristen"},d:{fr:"Contrôles, tests et rapports avec leur date.",de:"Kontrollen, Tests und Berichte mit Datum."}},
+  {i:"var(--jaune)",t:{fr:"Assistant sécurité",de:"Sicherheitsassistent"},d:{fr:"Normes minimales et politique interne, avec la source.",de:"Mindestnormen und interne Richtlinie, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun journal ni donnée stockés. Connexion via le compte de la commune.",de:"Keine Protokolle oder Daten gespeichert. Anmeldung über das Gemeindekonto."}}],
+ PHONE:{bar:{fr:"Mercredi · 11 h 30",de:"Mittwoch · 11:30"},hello:{fr:"Après l'entretien",de:"Nach dem Gespräch"},
+  cards:[{b:{fr:"Accès justifié",de:"Zugriff begründet"},p:{fr:"Dossier retrouvé · contrôle complet",de:"Akte gefunden · Kontrolle vollständig"},btn:[[{fr:"Clôturer",de:"Abschließen"},1]]},
+   {b:{fr:"Plan de continuité",de:"Kontinuitätsplan"},p:{fr:"Contact du fournisseur reçu",de:"Kontakt des Anbieters eingegangen"},btn:[[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Fiche d'incident",de:"Vorfallsbericht"},p:{fr:"Hameçonnage · prête",de:"Phishing · bereit"},btn:[[{fr:"Valider",de:"Freigeben"},1]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« À quelle fréquence contrôler ? »",de:"„Wie oft kontrollieren?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigeben"},{fr:"Délais",de:"Fristen"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Préparer les contrôles d'accès",de:"Zugriffskontrollen vorbereiten"},{fr:"Tirage, croisement avec les dossiers, demandes rédigées",de:"Auswahl, Abgleich mit Akten, Anfragen verfasst"},{fr:"L'appréciation",de:"Die Beurteilung"}],
+  [0,{fr:"Documenter",de:"Dokumentieren"},{fr:"Fiches d'incident et journal tenus à jour",de:"Vorfallsberichte und Protokoll aktuell"},{fr:"Les conclusions",de:"Die Schlussfolgerungen"}],
+  [0,{fr:"Rapport annuel",de:"Jahresbericht"},{fr:"Chiffres de l'année réunis, brouillon rédigé",de:"Jahreszahlen gesammelt, Entwurf verfasst"},{fr:"Les recommandations",de:"Die Empfehlungen"}],
+  [1,{fr:"Politique de sécurité",de:"Sicherheitsrichtlinie"},{fr:"Chapitres proposés à partir des normes",de:"Kapitel aus den Normen vorgeschlagen"},{fr:"Les choix",de:"Die Entscheidungen"}],
+  [1,{fr:"Plan de continuité",de:"Kontinuitätsplan"},{fr:"Scénarios et contacts suivis",de:"Szenarien und Kontakte verfolgt"},{fr:"Le test lui-même",de:"Der Test selbst"}],
+  [3,{fr:"Jugement, dialogue, conseil à la direction",de:"Urteil, Gespräch, Beratung der Leitung"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
