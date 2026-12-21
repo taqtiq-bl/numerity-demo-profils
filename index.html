@@ -591,7 +591,9 @@ const SEC_P={
 7:{fr:{lead:"Factures, comptes et données financières restent en Europe, dans une base dédiée à votre commune. Aucun paiement ne part de l'espace de travail.",flow:["Logiciel comptable, factures, banque","Espace de travail (UE, base dédiée)","Validation par la direction financière","Collège, services, tutelle"],never:"Paiements : jamais lancés par l'espace de travail. Données des fournisseurs et du personnel : accès limité aux rôles autorisés, jamais réutilisées.",role:"Droits par rôle : direction financière, service des finances, direction générale"},
    de:{lead:"Rechnungen, Rechnungslegung und Finanzdaten bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Aus der Arbeitsumgebung geht keine Zahlung raus.",flow:["Buchhaltung, Rechnungen, Bank","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Finanzdirektion","Kollegium, Dienste, Aufsicht"],never:"Zahlungen: nie aus der Arbeitsumgebung ausgelöst. Daten von Lieferanten und Personal: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Finanzdirektion, Finanzdienst, Generaldirektion"}},
 8:{fr:{lead:"Les dossiers sociaux sont parmi les plus sensibles. Ils restent en Europe, dans une base dédiée au CPAS, séparée de celle de la commune.",flow:["Logiciel social, courrier, partenaires","Espace de travail (UE, base dédiée au CPAS)","Validation par la direction","Comité, bénéficiaires, SPP"],never:"Rapports sociaux et données de santé : accès limité aux personnes tenues au secret professionnel, jamais réutilisés ni partagés avec la commune.",role:"Droits par rôle : direction, assistants sociaux, président, membres du comité"},
-   de:{lead:"Sozialakten gehören zu den sensibelsten Daten. Sie bleiben in Europa, in einer eigenen Datenbank für das ÖSHZ, getrennt von der Gemeinde.",flow:["Sozialsoftware, Post, Partner","Arbeitsumgebung (EU, eigene Datenbank des ÖSHZ)","Freigabe durch die Leitung","Ausschuss, Antragsteller, ÖPD"],never:"Sozialberichte und Gesundheitsdaten: Zugriff nur für Personen mit Berufsgeheimnis, nie anders genutzt oder mit der Gemeinde geteilt.",role:"Rechte je Rolle: Leitung, Sozialarbeiter, Präsident, Ausschussmitglieder"}}};
+   de:{lead:"Sozialakten gehören zu den sensibelsten Daten. Sie bleiben in Europa, in einer eigenen Datenbank für das ÖSHZ, getrennt von der Gemeinde.",flow:["Sozialsoftware, Post, Partner","Arbeitsumgebung (EU, eigene Datenbank des ÖSHZ)","Freigabe durch die Leitung","Ausschuss, Antragsteller, ÖPD"],never:"Sozialberichte und Gesundheitsdaten: Zugriff nur für Personen mit Berufsgeheimnis, nie anders genutzt oder mit der Gemeinde geteilt.",role:"Rechte je Rolle: Leitung, Sozialarbeiter, Präsident, Ausschussmitglieder"}},
+9:{fr:{lead:"Courriers des citoyens et notes du bourgmestre restent en Europe, dans une base dédiée à votre commune. Rien ne part sans votre signature.",flow:["Courrier, agenda, services","Espace de travail (UE, base dédiée)","Signature du bourgmestre","Citoyens, services, police"],never:"Données des citoyens et rapports de police : accès limité à vous et à votre secrétariat, jamais réutilisés à d'autres fins.",role:"Droits par rôle : bourgmestre, secrétariat du bourgmestre, direction générale"},
+   de:{lead:"Bürgerbriefe und Vermerke des Bürgermeisters bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Ihre Unterschrift raus.",flow:["Post, Kalender, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Unterschrift des Bürgermeisters","Bürger, Dienste, Polizei"],never:"Bürgerdaten und Polizeiberichte: Zugriff nur für Sie und Ihr Sekretariat, nie anders genutzt.",role:"Rechte je Rolle: Bürgermeister, Sekretariat des Bürgermeisters, Generaldirektion"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -683,7 +685,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"4 formulaires à corriger",de:"4 Formulare zu korrigieren"},c:[["Motifs de rejet lus","Ablehnungsgründe gelesen"],["Corrections reprises des décisions du comité","Korrekturen aus den Ausschussbeschlüssen übernommen"],["Pas encore renvoyés au SPP","Noch nicht erneut an den ÖPD geschickt",1]],p:{fr:"Les 4 formulaires corrigés, prêts à renvoyer au SPP Intégration sociale.",de:"Die 4 korrigierten Formulare, bereit zum erneuten Versand an den ÖPD Sozialeingliederung."},go:{fr:"Renvoyer au SPP",de:"An den ÖPD senden"}},
  t3:{s:"ok",st:{fr:"Courriers prêts",de:"Schreiben bereit"},c:[["6 décisions du comité du 21 janvier","6 Beschlüsse des Ausschusses vom 21. Januar"],["Mentions de recours et tribunal du travail","Einspruchsangaben und Arbeitsgericht"],["Envoi avant vendredi (8 jours)","Versand vor Freitag (8 Tage)"]],p:{fr:"6 notifications par recommandé, à signer.",de:"6 Mitteilungen per Einschreiben, zu unterschreiben."}},
  t4:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["3 contrats article 60 jusqu'en mars","3 Verträge nach Artikel 60 bis März"],["Parcours et formations repris","Werdegang und Weiterbildungen übernommen"],["2 pistes de suite par personne","2 Anschlussmöglichkeiten pro Person"]],p:{fr:"Note au service d'insertion pour préparer la suite avec chaque personne.",de:"Vermerk an den Eingliederungsdienst, um mit jeder Person den Anschluss vorzubereiten."}},
- t5:{s:"ok",st:{fr:"Ordre du jour proposé",de:"Tagesordnung vorgeschlagen"},c:[["Budget 2027 et remarque de la tutelle","Haushalt 2027 und Anmerkung der Aufsicht"],["Informatique commune et achats groupés","Gemeinsame IT und gemeinsamer Einkauf"],["Aucune donnée sociale dans les pièces","Keine Sozialdaten in den Unterlagen"]],p:{fr:"Proposition d'ordre du jour envoyée à la direction générale de la commune.",de:"Tagesordnungsvorschlag an die Generaldirektion der Gemeinde."}}}};
+ t5:{s:"ok",st:{fr:"Ordre du jour proposé",de:"Tagesordnung vorgeschlagen"},c:[["Budget 2027 et remarque de la tutelle","Haushalt 2027 und Anmerkung der Aufsicht"],["Informatique commune et achats groupés","Gemeinsame IT und gemeinsamer Einkauf"],["Aucune donnée sociale dans les pièces","Keine Sozialdaten in den Unterlagen"]],p:{fr:"Proposition d'ordre du jour envoyée à la direction générale de la commune.",de:"Tagesordnungsvorschlag an die Generaldirektion der Gemeinde."}}},
+9:{t1:{s:"ok",st:{fr:"Prêt à signer",de:"Bereit zur Unterschrift"},c:[["Rues et horaires repris de l'avis de la police","Straßen und Zeiten aus der Stellungnahme der Polizei"],["Plan de déviation joint","Umleitungsplan beigefügt"],["Texte en français et en allemand","Text auf Französisch und Deutsch"]],p:{fr:"Arrêté signé, puis affiché et transmis à la zone de police et au service communication.",de:"Erlass unterschrieben, dann ausgehängt und an Polizeizone und Kommunikationsdienst übermittelt."},go:{fr:"Signer l'arrêté",de:"Erlass unterschreiben"}},
+ t2:{s:"half",st:{fr:"1 avis attendu",de:"1 Stellungnahme ausstehend"},c:[["Avis de la zone de police reçu","Stellungnahme der Polizeizone eingegangen"],["Parcours et horaires arrêtés","Strecke und Zeiten festgelegt"],["Avis de la zone de secours pas encore reçu","Stellungnahme der Hilfeleistungszone fehlt noch",1]],p:{fr:"Rappel courtois à la zone de secours, avant la coordination de jeudi.",de:"Freundliche Erinnerung an die Hilfeleistungszone vor der Koordination am Donnerstag."},go:{fr:"Relancer la zone de secours",de:"Hilfeleistungszone erinnern"}},
+ t3:{s:"ok",st:{fr:"Réponses prêtes",de:"Antworten bereit"},c:[["12 lettres classées par sujet","12 Briefe nach Thema zugeordnet"],["Service concerné prévenu pour chacune","Zuständiger Dienst jeweils informiert"],["2 demandes de rendez-vous","2 Terminanfragen"]],p:{fr:"10 réponses à votre nom, à relire. 2 rendez-vous proposés dans votre agenda.",de:"10 Antworten in Ihrem Namen, zum Gegenlesen. 2 Termine in Ihrem Kalender vorgeschlagen."}},
+ t4:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["15 points, une page chacun","15 Punkte, je eine Seite"],["2 points sensibles signalés","2 heikle Punkte markiert"],["Vos 3 questions ont une réponse","Ihre 3 Fragen sind beantwortet"]],p:{fr:"Note de la direction générale, à lire avant la séance de 9 h.",de:"Vermerk der Generaldirektion, vor der Sitzung um 9 Uhr zu lesen."},go:{fr:"Marquer comme lue",de:"Als gelesen markieren"}},
+ t5:{s:"ok",st:{fr:"Cérémonie prête",de:"Zeremonie vorbereitet"},c:[["Noms et témoins vérifiés avec l'état civil","Namen und Trauzeugen mit dem Standesamt geprüft"],["Déroulé de la cérémonie","Ablauf der Zeremonie"],["Mot d'accueil en FR et DE","Begrüßungsworte auf FR und DE"]],p:{fr:"Mot d'accueil à relire, imprimé pour 11 h.",de:"Begrüßungsworte zum Gegenlesen, für 11 Uhr ausgedruckt."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -1486,6 +1493,117 @@ const PROF={
   [1,{fr:"Concertation avec la commune",de:"Konzertierung mit der Gemeinde"},{fr:"Ordre du jour et pièces préparés",de:"Tagesordnung und Unterlagen vorbereitet"},{fr:"La négociation",de:"Die Verhandlung"}],
   [2,{fr:"Rapports et statistiques",de:"Berichte und Statistiken"},{fr:"Chiffres compilés",de:"Zahlen zusammengestellt"},{fr:"L'analyse",de:"Die Auswertung"}],
   [3,{fr:"Écoute, enquête sociale, secret professionnel",de:"Zuhören, Sozialuntersuchung, Berufsgeheimnis"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+9:{
+ PM:{sigle:"BG",slug:"09-bourgmestre",kpiV:[5,12,3,41],log0:{fr:"Nuit : 5 documents préparés, 41 e-mails triés",de:"Nacht: 5 Dokumente vorbereitet, 41 E-Mails sortiert"}},
+ t:{
+ fr:{wKicker:"Bourgmestre",
+  wTitle:"Les habitants vous connaissent par votre nom.",
+  wText:"Collège, sécurité publique, cérémonies, courriers adressés à vous personnellement, rendez-vous : votre journée appartient aux autres. Nous avons construit un espace qui prépare vos dossiers et vos réponses. La décision et la signature restent les vôtres.",
+  imm:[
+   ["7 h 30. Collège à 9 h, mariage à 11 h, et 12 courriers de citoyens adressés à vous personnellement.",["12 courriers"]],
+   ["Le cortège du carnaval approche : il faut un arrêté de police, et la zone de secours n'a pas encore rendu son avis.",["arrêté de police"]],
+   ["Un commerçant s'inquiète du chantier qui commence lundi rue de l'Église. Il veut vous voir.",["rue de l'Église"]],
+   ["Et entre deux rendez-vous, 41 e-mails : citoyens, services, police.",["41 e-mails"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Cabinet du bourgmestre",
+  kpi:[["Prêts à signer","documents préparés cette nuit"],["Courriers citoyens","adressés au bourgmestre"],["Rendez-vous","demandés cette semaine"],["E-mails triés","citoyens, services, police"]],
+  dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant du bourgmestre",
+  tour:[
+   ["Votre matinée, déjà triée","5 documents préparés cette nuit. Ils attendent votre signature, ici."],
+   ["Vérifié, prêt, à vous de signer","L'arrêté pour le cortège reprend l'avis de la police et le plan de déviation, en FR et en DE. Appuyez sur « Signer l'arrêté »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite la nouvelle loi communale."],
+   ["Les échéances sont suivies","Avis de sécurité, publications, rendez-vous : rien ne se perd entre deux réunions."],
+   ["Rien ne part sans vous","Chaque envoi passe par votre signature et reste au journal. Et nous nous branchons sur les outils de la commune."]],
+  validated:"Signé et transmis après votre validation (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, entre deux rendez-vous, sans y stocker de dossier."},
+ de:{wKicker:"Bürgermeister",
+  wTitle:"Die Bürger kennen Sie beim Namen.",
+  wText:"Kollegium, öffentliche Sicherheit, Zeremonien, persönlich an Sie gerichtete Briefe, Termine: Ihr Tag gehört den anderen. Wir haben eine Umgebung gebaut, die Ihre Akten und Antworten vorbereitet. Entscheidung und Unterschrift bleiben Ihre.",
+  imm:[
+   ["7:30 Uhr. Kollegium um 9 Uhr, Trauung um 11 Uhr und 12 Bürgerbriefe, persönlich an Sie gerichtet.",["12 Bürgerbriefe"]],
+   ["Der Karnevalsumzug naht: Ein Polizeierlass ist nötig, und die Hilfeleistungszone hat ihre Stellungnahme noch nicht abgegeben.",["Polizeierlass"]],
+   ["Ein Geschäftsinhaber sorgt sich um die Baustelle, die Montag in der Kirchstraße beginnt. Er will Sie sprechen.",["Kirchstraße"]],
+   ["Und zwischen zwei Terminen 41 E-Mails: Bürger, Dienste, Polizei.",["41 E-Mails"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Büro des Bürgermeisters",
+  kpi:[["Bereit zur Unterschrift","heute Nacht vorbereitete Dokumente"],["Bürgerbriefe","an den Bürgermeister gerichtet"],["Termine","diese Woche angefragt"],["E-Mails sortiert","Bürger, Dienste, Polizei"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Bürgermeister-Assistent",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Dokumente über Nacht vorbereitet. Sie warten hier auf Ihre Unterschrift."],
+   ["Geprüft, fertig, Sie unterschreiben","Der Erlass für den Umzug übernimmt die Stellungnahme der Polizei und den Umleitungsplan, auf FR und DE. Tippen Sie auf „Erlass unterschreiben“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt das Neue Gemeindegesetz."],
+   ["Fristen im Blick","Sicherheitsstellungnahmen, Veröffentlichungen, Termine: Nichts geht zwischen zwei Sitzungen verloren."],
+   ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Unterschrift und bleibt im Protokoll. Und wir docken an die Werkzeuge der Gemeinde an."]],
+  validated:"Nach Ihrer Freigabe unterschrieben und übermittelt (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, zwischen zwei Terminen, ohne dort Akten zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : la décision, la présence sur le terrain, l'écoute des habitants et la responsabilité de l'ordre public.",de:"Was sich nicht ändert: die Entscheidung, die Präsenz vor Ort, das offene Ohr für die Bürger und die Verantwortung für die öffentliche Ordnung."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"arrêté",de:"Erlass"}],t:{fr:"Arrêté de police · cortège du carnaval",de:"Polizeierlass · Karnevalsumzug"},
+   m:{fr:"Dimanche 7 février · rues fermées et stationnement interdit",de:"Sonntag, 7. Februar · Straßensperrungen und Parkverbot"},
+   ai:{fr:"<b>Prêt à signer :</b> rues et horaires repris de l'avis de la zone de police, plan de déviation joint, texte en FR et en DE.",de:"<b>Bereit zur Unterschrift:</b> Straßen und Zeiten aus der Stellungnahme der Polizeizone übernommen, Umleitungsplan beigefügt, Text auf FR und DE."},main:true},
+  {id:"t2",chip:["warn",{fr:"sécurité",de:"Sicherheit"}],t:{fr:"Sécurité du cortège · avis des services",de:"Sicherheit des Umzugs · Stellungnahmen"},
+   m:{fr:"Coordination jeudi 14 h · 1 avis attendu",de:"Koordination Donnerstag 14 Uhr · 1 Stellungnahme ausstehend"},
+   ai:{fr:"<b>Avis de la police reçu.</b> Avis de la zone de secours attendu avant jeudi. Rappel rédigé.",de:"<b>Stellungnahme der Polizei eingegangen.</b> Stellungnahme der Hilfeleistungszone bis Donnerstag erwartet. Erinnerung verfasst."}},
+  {id:"t3",chip:["pri",{fr:"citoyens",de:"Bürger"}],t:{fr:"Courrier citoyen · 12 lettres",de:"Bürgerpost · 12 Briefe"},
+   m:{fr:"Adressées au bourgmestre · reçues cette semaine",de:"An den Bürgermeister gerichtet · diese Woche eingegangen"},
+   ai:{fr:"<b>Classées</b> par sujet, avec le service concerné et un projet de réponse à votre nom. 2 personnes demandent un rendez-vous.",de:"<b>Zugeordnet</b> nach Thema, mit zuständigem Dienst und Antwortentwurf in Ihrem Namen. 2 Personen bitten um einen Termin."}},
+  {id:"t4",chip:["ok",{fr:"collège",de:"Kollegium"}],t:{fr:"Collège de 9 h · votre note",de:"Kollegium um 9 Uhr · Ihr Vermerk"},
+   m:{fr:"15 points · note de la direction générale",de:"15 Punkte · Vermerk der Generaldirektion"},
+   ai:{fr:"<b>Prête :</b> 2 points sensibles signalés. Vos 3 questions de la semaine dernière ont une réponse.",de:"<b>Fertig:</b> 2 heikle Punkte markiert. Ihre 3 Fragen von letzter Woche sind beantwortet."}},
+  {id:"t5",chip:["pri",{fr:"cérémonie",de:"Zeremonie"}],t:{fr:"Mariage Weber / Lemaire · 11 h",de:"Trauung Weber / Lemaire · 11 Uhr"},
+   m:{fr:"Salle du conseil · cérémonie en FR et DE",de:"Ratssaal · Zeremonie auf FR und DE"},
+   ai:{fr:"<b>Préparé :</b> déroulé de la cérémonie, noms et témoins vérifiés avec l'état civil, mot d'accueil proposé dans les 2 langues.",de:"<b>Vorbereitet:</b> Ablauf der Zeremonie, Namen und Trauzeugen mit dem Standesamt geprüft, Begrüßungsworte in beiden Sprachen vorgeschlagen."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Coordination sécurité du cortège",de:"Sicherheitskoordination Umzug"},s:{fr:"Avis de la zone de secours attendu",de:"Stellungnahme der Hilfeleistungszone ausstehend"}},
+  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"Arrêté du cortège : publication",de:"Erlass zum Umzug: Veröffentlichung"},s:{fr:"Prêt à signer",de:"Bereit zur Unterschrift"}},
+  {c:"",d:{fr:"J-9",de:"T-9"},t:{fr:"Concertation commune et CPAS",de:"Konzertierung Gemeinde und ÖSHZ"},s:{fr:"Ordre du jour reçu",de:"Tagesordnung eingegangen"}},
+  {c:"",d:{fr:"J-12",de:"T-12"},t:{fr:"Cortège du carnaval",de:"Karnevalsumzug"},s:{fr:"Dispositif à valider jeudi",de:"Einsatzplan am Donnerstag freizugeben"}}],
+ RDV:[["Lun",{fr:"Permanence citoyens · 17 h",de:"Bürgersprechstunde · 17 Uhr"},"ok",{fr:"3 rendez-vous préparés",de:"3 Termine vorbereitet"}],
+  ["Mar",{fr:"Collège 9 h · mariage 11 h",de:"Kollegium 9 Uhr · Trauung 11 Uhr"},"ok",{fr:"note et mot d'accueil prêts",de:"Vermerk und Begrüßung bereit"}],
+  ["Mer",{fr:"Chef de zone de police",de:"Leiter der Polizeizone"},"ok",{fr:"points préparés",de:"Punkte vorbereitet"}],
+  ["Jeu",{fr:"Coordination sécurité du cortège · 14 h",de:"Sicherheitskoordination Umzug · 14 Uhr"},"warn",{fr:"1 avis attendu",de:"1 Stellungnahme ausstehend"}],
+  ["Jeu",{fr:"Commerçant · chantier rue de l'Église · 16 h",de:"Geschäftsinhaber · Baustelle Kirchstraße · 16 Uhr"},"ok",{fr:"dossier du chantier joint",de:"Baustellenakte beigefügt"}]],
+ QA:[
+  {q:{fr:"Puis-je prendre seul une ordonnance de police en urgence ?",de:"Kann ich im Notfall allein eine Polizeiverordnung erlassen?"},
+   a:{fr:"<p>Oui, en cas d'événements graves où le moindre retard pourrait mettre les habitants en danger.</p><p>L'ordonnance est publiée et communiquée immédiatement au conseil, qui doit la <b>confirmer à sa première séance</b>. Sinon, elle cesse de produire effet.</p>",de:"<p>Ja, bei schwerwiegenden Ereignissen, bei denen jede Verzögerung die Einwohner gefährden könnte.</p><p>Die Verordnung wird veröffentlicht und sofort dem Gemeinderat mitgeteilt, der sie <b>in seiner nächsten Sitzung bestätigen</b> muss. Sonst tritt sie außer Kraft.</p>"},
+   s:{fr:"Source : nouvelle loi communale, art. 134 (aussi en Communauté germanophone) · UVCW (données de démonstration)",de:"Quelle: Neues Gemeindegesetz, Art. 134 (auch in der Deutschsprachigen Gemeinschaft) (Demo-Daten)"}},
+  {q:{fr:"Puis-je fermer un établissement qui trouble l'ordre public ?",de:"Kann ich einen Betrieb schließen, der die öffentliche Ordnung stört?"},
+   a:{fr:"<p>Oui, pour <b>3 mois au maximum</b>, si son activité trouble l'ordre public à ses abords.</p><p>Le collège doit confirmer la mesure à sa plus prochaine réunion.</p>",de:"<p>Ja, für <b>höchstens 3 Monate</b>, wenn seine Tätigkeit die öffentliche Ordnung in der Umgebung stört.</p><p>Das Kollegium muss die Maßnahme in seiner nächsten Sitzung bestätigen.</p>"},
+   s:{fr:"Source : nouvelle loi communale, art. 134quater · UVCW (données de démonstration)",de:"Quelle: Neues Gemeindegesetz, Art. 134quater (Demo-Daten)"}},
+  {q:{fr:"Combien de temps peut durer une interdiction de lieu ?",de:"Wie lange darf ein Ortsverbot dauern?"},
+   a:{fr:"<p><b>1 mois</b>, renouvelable 2 fois, pour des troubles répétés à l'ordre public. Elle ne peut jamais couvrir tout le territoire de la commune.</p><p>Le collège la confirme, après avoir entendu la personne.</p>",de:"<p><b>1 Monat</b>, zweimal verlängerbar, bei wiederholten Störungen der öffentlichen Ordnung. Es darf nie das gesamte Gemeindegebiet umfassen.</p><p>Das Kollegium bestätigt es nach Anhörung der Person.</p>"},
+   s:{fr:"Source : nouvelle loi communale, art. 134sexies · UVCW (données de démonstration)",de:"Quelle: Neues Gemeindegesetz, Art. 134sexies (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Agenda du bourgmestre, boîte du cabinet, demandes de rendez-vous.",de:"Kalender des Bürgermeisters, Postfach des Büros, Terminanfragen."}},
+  {l:"c",n:"iA.Docs",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Courrier citoyen classé, réponses suivies.",de:"Bürgerpost zugeordnet, Antworten nachverfolgt."}},
+  {l:"e",n:"iA.Délib",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Points du collège et arrêtés : notes et projets préparés.",de:"Kollegiumspunkte und Erlasse: Vermerke und Entwürfe vorbereitet."}},
+  {l:"e",n:{fr:"Agenda des salles et cérémonies",de:"Raum- und Zeremonienkalender"},by:{fr:"selon la commune",de:"je nach Gemeinde"},d:{fr:"Mariages, réceptions et événements, avec leur déroulé.",de:"Trauungen, Empfänge und Veranstaltungen, mit Ablauf."}},
+  {l:"g",n:{fr:"Zone de police",de:"Polizeizone"},by:{fr:"police locale",de:"lokale Polizei"},d:{fr:"Avis et rapports lus, arrêtés transmis. Aucun accès aux bases de données de la police.",de:"Stellungnahmen und Berichte gelesen, Erlasse übermittelt. Kein Zugriff auf die Datenbanken der Polizei."}},
+  {l:"g",n:{fr:"Zone de secours",de:"Hilfeleistungszone"},by:{fr:"pompiers",de:"Feuerwehr"},d:{fr:"Avis de sécurité demandés et suivis pour les événements.",de:"Sicherheitsstellungnahmen für Veranstaltungen angefragt und verfolgt."}},
+  {l:"g",n:{fr:"Planification d'urgence",de:"Notfallplanung"},by:{fr:"commune, gouverneur",de:"Gemeinde, Gouverneur"},d:{fr:"Plan et contacts à jour. En crise, l'outil prépare, la cellule de crise décide.",de:"Plan und Kontakte aktuell. Im Krisenfall bereitet das Werkzeug vor, der Krisenstab entscheidet."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Signer en déplacement",de:"Unterwegs unterschreiben"},d:{fr:"Arrêtés, réponses et courriers en attente : signer, corriger, refuser.",de:"Wartende Erlasse, Antworten und Schreiben: unterschreiben, korrigieren, ablehnen."}},
+  {i:"var(--rose)",t:{fr:"Agenda du jour",de:"Tagesplan"},d:{fr:"Chaque rendez-vous avec sa fiche : qui, pourquoi, ce qui a déjà été fait.",de:"Jeder Termin mit Kurzinfo: wer, warum, was schon erledigt ist."}},
+  {i:"var(--jaune)",t:{fr:"Notes de séance",de:"Sitzungsvermerke"},d:{fr:"Collège et conseil, point par point, sur tablette.",de:"Kollegium und Gemeinderat, Punkt für Punkt, auf dem Tablet."}},
+  {i:"var(--frais)",t:{fr:"Alerte",de:"Alarm"},d:{fr:"En cas d'incident : contacts, plan d'urgence et premier message prêts.",de:"Bei einem Vorfall: Kontakte, Notfallplan und erste Nachricht bereit."}},
+  {i:"var(--jaune)",t:{fr:"Assistant du bourgmestre",de:"Bürgermeister-Assistent"},d:{fr:"La loi communale et les règlements de police, avec la source.",de:"Gemeindegesetz und Polizeiverordnungen, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun courrier citoyen ni rapport de police stocké. Connexion via le compte de la commune.",de:"Keine Bürgerpost und keine Polizeiberichte gespeichert. Anmeldung über das Gemeindekonto."}}],
+ PHONE:{bar:{fr:"Mardi · 10 h 45",de:"Dienstag · 10:45"},hello:{fr:"Mariage à 11 h",de:"Trauung um 11 Uhr"},
+  cards:[{b:{fr:"Mot d'accueil",de:"Begrüßungsworte"},p:{fr:"Weber / Lemaire · en FR et DE",de:"Weber / Lemaire · auf FR und DE"},btn:[[{fr:"Lire",de:"Lesen"},0]]},
+   {b:{fr:"Arrêté du cortège",de:"Erlass zum Umzug"},p:{fr:"Prêt à signer",de:"Bereit zur Unterschrift"},btn:[[{fr:"Signer",de:"Unterschreiben"},1],[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Commerçant rue de l'Église",de:"Geschäftsinhaber Kirchstraße"},p:{fr:"Rendez-vous proposé jeudi 16 h",de:"Termin vorgeschlagen: Donnerstag 16 Uhr"},btn:[[{fr:"Confirmer",de:"Bestätigen"},1]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Combien de temps pour une interdiction de lieu ? »",de:"„Wie lange darf ein Ortsverbot dauern?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Signer",de:"Unterschreiben"},{fr:"Agenda",de:"Termine"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Répondre aux courriers des citoyens",de:"Bürgerbriefe beantworten"},{fr:"Classement, service concerné, projet de réponse",de:"Zuordnung, zuständiger Dienst, Antwortentwurf"},{fr:"Le ton et la signature",de:"Ton und Unterschrift"}],
+  [0,{fr:"Préparer les arrêtés de police",de:"Polizeierlasse vorbereiten"},{fr:"Avis repris, plan joint, texte FR et DE",de:"Stellungnahmen übernommen, Plan beigefügt, Text FR und DE"},{fr:"La décision",de:"Die Entscheidung"}],
+  [0,{fr:"Préparer les rendez-vous",de:"Termine vorbereiten"},{fr:"Fiche par personne : historique, dossier, service",de:"Kurzinfo je Person: Verlauf, Akte, Dienst"},{fr:"La rencontre",de:"Das Gespräch"}],
+  [1,{fr:"Lire les notes de séance",de:"Sitzungsvermerke lesen"},{fr:"Points sensibles signalés, questions suivies",de:"Heikle Punkte markiert, Fragen nachverfolgt"},{fr:"Le débat au collège",de:"Die Diskussion im Kollegium"}],
+  [1,{fr:"Événements et sécurité",de:"Veranstaltungen und Sicherheit"},{fr:"Avis suivis, dispositif mis en forme",de:"Stellungnahmen verfolgt, Einsatzplan in Form gebracht"},{fr:"L'arbitrage",de:"Die Abwägung"}],
+  [1,{fr:"Cérémonies",de:"Zeremonien"},{fr:"Déroulé et mot d'accueil proposés",de:"Ablauf und Begrüßungsworte vorgeschlagen"},{fr:"La présence",de:"Die Präsenz"}],
+  [2,{fr:"Gestion de crise",de:"Krisenmanagement"},{fr:"Contacts et premier message prêts",de:"Kontakte und erste Nachricht bereit"},{fr:"Les décisions de crise",de:"Die Krisenentscheidungen"}],
+  [3,{fr:"Écoute, terrain, ordre public, décision",de:"Zuhören, Präsenz vor Ort, öffentliche Ordnung, Entscheidung"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
