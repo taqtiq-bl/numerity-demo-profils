@@ -595,7 +595,9 @@ const SEC_P={
 9:{fr:{lead:"Courriers des citoyens et notes du bourgmestre restent en Europe, dans une base dédiée à votre commune. Rien ne part sans votre signature.",flow:["Courrier, agenda, services","Espace de travail (UE, base dédiée)","Signature du bourgmestre","Citoyens, services, police"],never:"Données des citoyens et rapports de police : accès limité à vous et à votre secrétariat, jamais réutilisés à d'autres fins.",role:"Droits par rôle : bourgmestre, secrétariat du bourgmestre, direction générale"},
    de:{lead:"Bürgerbriefe und Vermerke des Bürgermeisters bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Ihre Unterschrift raus.",flow:["Post, Kalender, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Unterschrift des Bürgermeisters","Bürger, Dienste, Polizei"],never:"Bürgerdaten und Polizeiberichte: Zugriff nur für Sie und Ihr Sekretariat, nie anders genutzt.",role:"Rechte je Rolle: Bürgermeister, Sekretariat des Bürgermeisters, Generaldirektion"}},
 10:{fr:{lead:"Signalements des habitants et dossiers de l'échevine restent en Europe, dans une base dédiée à votre commune. Rien ne part sans votre accord.",flow:["Courrier, signalements, services","Espace de travail (UE, base dédiée)","Accord de l'échevine","Collège, conseil, habitants"],never:"Coordonnées des habitants : utilisées pour leur répondre, jamais réutilisées à d'autres fins.",role:"Droits par rôle : échevine, service travaux, direction générale"},
-   de:{lead:"Bürgermeldungen und Akten der Schöffin bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Ihre Zustimmung raus.",flow:["Post, Meldungen, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Schöffin","Kollegium, Gemeinderat, Bürger"],never:"Kontaktdaten der Bürger: nur für die Antwort genutzt, nie anders verwendet.",role:"Rechte je Rolle: Schöffin, Bauamt, Generaldirektion"}}};
+   de:{lead:"Bürgermeldungen und Akten der Schöffin bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Ihre Zustimmung raus.",flow:["Post, Meldungen, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Schöffin","Kollegium, Gemeinderat, Bürger"],never:"Kontaktdaten der Bürger: nur für die Antwort genutzt, nie anders verwendet.",role:"Rechte je Rolle: Schöffin, Bauamt, Generaldirektion"}},
+11:{fr:{lead:"Les demandes des communes et les dossiers du député restent en Europe, dans une base dédiée à votre province. Rien ne part sans votre accord.",flow:["Communes, services, zones","Espace de travail (UE, base dédiée)","Accord du député","Collège, conseil, communes"],never:"Courriers des bourgmestres : lus par vous et votre cabinet, jamais réutilisés à d'autres fins.",role:"Droits par rôle : député, cabinet, services provinciaux"},
+   de:{lead:"Anfragen der Gemeinden und Akten des Abgeordneten bleiben in Europa, in einer eigenen Datenbank für Ihre Provinz. Nichts geht ohne Ihre Zustimmung raus.",flow:["Gemeinden, Dienste, Zonen","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung des Abgeordneten","Kollegium, Provinzialrat, Gemeinden"],never:"Schreiben der Bürgermeister: nur von Ihnen und Ihrem Kabinett gelesen, nie anders genutzt.",role:"Rechte je Rolle: Abgeordneter, Kabinett, Provinzdienste"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -697,10 +699,15 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 avis attendu",de:"1 Gutachten ausstehend"},c:[["Projet de délibération rédigé","Beschlussentwurf verfasst"],["Rapport d'analyse des offres joint","Bericht zur Angebotsprüfung beigefügt"],["Avis de légalité du directeur financier pas encore rendu","Legalitätsgutachten des Finanzdirektors fehlt noch",1]],p:{fr:"Demande au directeur financier : un avis pour vendredi permettrait le collège du 2 février. Sinon, le point passe au collège suivant.",de:"Anfrage an den Finanzdirektor: Ein Gutachten bis Freitag ermöglicht das Kollegium vom 2. Februar. Sonst geht der Punkt ins nächste Kollegium."},go:{fr:"Demander l'avis pour vendredi",de:"Gutachten bis Freitag anfragen"}},
  t3:{s:"ok",st:{fr:"Présentation prête",de:"Präsentation bereit"},c:[["3 semaines de travaux, déviation par la rue Neuve","3 Wochen Arbeiten, Umleitung über die Neustraße"],["Avis de la police sur la déviation repris","Stellungnahme der Polizei zur Umleitung übernommen"],["Toutes-boîtes du service communication joint","Postwurf des Kommunikationsdienstes beigefügt"]],p:{fr:"Présentation pour mercredi 19 h, avec les réponses aux questions que posent souvent les riverains.",de:"Präsentation für Mittwoch 19 Uhr, mit Antworten auf die Fragen, die Anwohner oft stellen."}},
  t4:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["15 points, dont 3 dans vos attributions","15 Punkte, davon 3 in Ihrem Bereich"],["Vos 3 points résumés en une page","Ihre 3 Punkte auf je einer Seite"],["Questions probables de vos collègues","Wahrscheinliche Fragen Ihrer Kollegen"]],p:{fr:"Note à lire avant la séance de 9 h.",de:"Vermerk vor der Sitzung um 9 Uhr zu lesen."},go:{fr:"Marquer comme lue",de:"Als gelesen markieren"}},
- t5:{s:"ok",st:{fr:"Classés",de:"Zugeordnet"},c:[["23 signalements classés par rue","23 Meldungen nach Straße zugeordnet"],["4 urgents transmis au service travaux","4 dringende an das Bauamt weitergeleitet"],["Un accusé de réception par habitant","Eine Eingangsbestätigung je Bürger"]],p:{fr:"19 accusés de réception à envoyer, avec le délai annoncé par le service.",de:"19 Eingangsbestätigungen zu versenden, mit der vom Dienst genannten Frist."}}}};
+ t5:{s:"ok",st:{fr:"Classés",de:"Zugeordnet"},c:[["23 signalements classés par rue","23 Meldungen nach Straße zugeordnet"],["4 urgents transmis au service travaux","4 dringende an das Bauamt weitergeleitet"],["Un accusé de réception par habitant","Eine Eingangsbestätigung je Bürger"]],p:{fr:"19 accusés de réception à envoyer, avec le délai annoncé par le service.",de:"19 Eingangsbestätigungen zu versenden, mit der vom Dienst genannten Frist."}}},
+11:{t1:{s:"ok",st:{fr:"Réponse prête",de:"Antwort bereit"},c:[["Stocks de la centrale d'achat à jour","Bestände der Einkaufszentrale aktuell"],["Communes adhérentes au marché conjoint","Dem gemeinsamen Auftrag angeschlossene Gemeinden"],["Texte en français et en allemand","Text auf Französisch und Deutsch"]],p:{fr:"Réponse de 2 minutes pour la séance de jeudi, avec les chiffres en annexe pour le conseiller.",de:"2-Minuten-Antwort für die Sitzung am Donnerstag, mit den Zahlen als Anlage für das Ratsmitglied."},go:{fr:"Valider la réponse",de:"Antwort freigeben"}},
+ t2:{s:"half",st:{fr:"1 pièce manque",de:"1 Unterlage fehlt"},c:[["Rapport au collège provincial rédigé","Bericht an das Provinzkollegium verfasst"],["2 délibérations communales sur 3 reçues","2 von 3 Gemeinderatsbeschlüssen eingegangen"],["Délibération de la troisième commune pas encore reçue","Beschluss der dritten Gemeinde fehlt noch",1]],p:{fr:"Demande courtoise à la troisième commune, pour présenter le rapport au collège de jeudi.",de:"Freundliche Anfrage an die dritte Gemeinde, damit der Bericht am Donnerstag ins Kollegium kann."},go:{fr:"Demander la délibération",de:"Beschluss anfragen"}},
+ t3:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["Dotation de l'an dernier reprise","Dotation des Vorjahres übernommen"],["Trajectoire fixée par la Wallonie","Von der Wallonie festgelegter Verlauf"],["Questions probables des bourgmestres","Wahrscheinliche Fragen der Bürgermeister"]],p:{fr:"Note pour porter la position du collège au conseil de zone du 3 février.",de:"Vermerk, um die Position des Kollegiums im Zonenrat am 3. Februar zu vertreten."}},
+ t4:{s:"ok",st:{fr:"Réponses prêtes",de:"Antworten bereit"},c:[["9 courriers classés par sujet","9 Schreiben nach Thema zugeordnet"],["Service provincial prévenu pour chacun","Zuständiger Provinzdienst jeweils informiert"],["2 demandes de rendez-vous, dont 1 en allemand","2 Terminanfragen, davon 1 auf Deutsch"]],p:{fr:"7 réponses à votre nom, à relire. 2 rendez-vous proposés dans votre agenda.",de:"7 Antworten in Ihrem Namen, zum Gegenlesen. 2 Termine in Ihrem Kalender vorgeschlagen."}},
+ t5:{s:"ok",st:{fr:"Bilan prêt",de:"Bilanz bereit"},c:[["Projets soutenus classés par domaine","Unterstützte Projekte nach Bereich geordnet"],["Chiffres des services provinciaux","Zahlen der Provinzdienste"],["Version allemande relue","Deutsche Fassung gegengelesen"]],p:{fr:"Bilan à envoyer aux membres du comité d'accompagnement, en FR et en DE.",de:"Bilanz an die Mitglieder des Begleitausschusses, auf FR und DE."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
-const PK=["askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
+const PK=["pfSub","askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
 const pickT=l=>Object.fromEntries(PK.map(k=>[k,T[l][k]]));
 const PROF={
 1:{TASKS0,DEADL,RDV,QA,INTS,MOB,LOAD,PHONE,PM,t:{fr:pickT("fr"),de:pickT("de")},keep:{fr:LOAD_T.fr.keep,de:LOAD_T.de.keep}},
@@ -1721,11 +1728,119 @@ const PROF={
   [1,{fr:"Lire les notes de séance",de:"Sitzungsvermerke lesen"},{fr:"Vos points résumés, questions anticipées",de:"Ihre Punkte zusammengefasst, Fragen vorweggenommen"},{fr:"Le débat au collège",de:"Die Diskussion im Kollegium"}],
   [2,{fr:"Suivre les chantiers",de:"Baustellen verfolgen"},{fr:"Étapes et retards signalés",de:"Schritte und Verzögerungen gemeldet"},{fr:"Le terrain",de:"Die Präsenz vor Ort"}],
   [3,{fr:"Terrain, dialogue, arbitrage, décision du collège",de:"Präsenz vor Ort, Dialog, Abwägung, Entscheidung des Kollegiums"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+11:{
+ PM:{sigle:"DP",slug:"11-mandataire-provincial",kpiV:[5,9,2,52],log0:{fr:"Nuit : 5 dossiers préparés, 9 demandes de communes classées",de:"Nacht: 5 Akten vorbereitet, 9 Anfragen von Gemeinden zugeordnet"}},
+ t:{
+ fr:{pfSub:"Province fictive, inspirée de Liège",wKicker:"Député provincial · relations avec les communes",
+  wTitle:"84 communes comptent sur la province. Vous êtes leur interlocuteur.",
+  wText:"Collège provincial, conseil, zones de secours, projets supracommunaux, demandes des bourgmestres : vos dossiers viennent de partout. Nous avons construit un espace qui les prépare et suit chaque demande. Le collège décide, et vous gardez la parole.",
+  imm:[
+   ["7 h 30. Jeudi, au conseil provincial, un conseiller vous interroge sur le sel de déneigement.",["sel de déneigement"]],
+   ["Le projet cyclable de 3 communes attend sa subvention. Il manque encore une délibération communale.",["une délibération"]],
+   ["La semaine prochaine, la zone de secours réunit son conseil. Il faut la position du collège sur la dotation.",["dotation"]],
+   ["Et 9 bourgmestres vous ont écrit : sanctions administratives, centrale d'achat, formations.",["9 bourgmestres"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Relations avec les communes",
+  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Demandes de communes","bourgmestres et directions générales"],["Questions d'actualité","au conseil de jeudi"],["E-mails triés","communes, services, cabinet"]],
+  dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant du député",
+  tour:[
+   ["Votre matinée, déjà triée","5 dossiers préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Vérifié, prêt, à vous de valider","La réponse au conseiller reprend les stocks et le marché conjoint, en FR et en DE. Appuyez sur « Valider la réponse »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite le règlement ou l'accord concerné."],
+   ["Les échéances sont suivies","Conseil, collège, zones de secours : rien ne se perd entre deux réunions."],
+   ["Rien ne part sans vous","Chaque envoi passe par votre accord et reste au journal. Et nous nous branchons sur les outils de la province."]],
+  validated:"Validé et transmis après votre accord (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, d'une commune à l'autre, sans y stocker de dossier."},
+ de:{pfSub:"Fiktive Provinz, nach dem Vorbild Lüttich",wKicker:"Provinzabgeordneter · Beziehungen zu den Gemeinden",
+  wTitle:"84 Gemeinden zählen auf die Provinz. Sie sind ihr Ansprechpartner.",
+  wText:"Provinzkollegium, Provinzialrat, Hilfeleistungszonen, gemeindeübergreifende Projekte, Anfragen der Bürgermeister: Ihre Akten kommen von überall. Wir haben eine Umgebung gebaut, die sie vorbereitet und jede Anfrage verfolgt. Das Kollegium entscheidet, und Sie behalten das Wort.",
+  imm:[
+   ["7:30 Uhr. Am Donnerstag fragt Sie ein Ratsmitglied im Provinzialrat zum Streusalz.",["Streusalz"]],
+   ["Das Radwegprojekt von 3 Gemeinden wartet auf seinen Zuschuss. Ein Gemeinderatsbeschluss fehlt noch.",["Gemeinderatsbeschluss"]],
+   ["Nächste Woche tagt der Rat der Hilfeleistungszone. Die Position des Kollegiums zur Dotation wird gebraucht.",["Dotation"]],
+   ["Und 9 Bürgermeister haben Ihnen geschrieben: Verwaltungssanktionen, Einkaufszentrale, Weiterbildungen.",["9 Bürgermeister"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Beziehungen zu den Gemeinden",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Anfragen von Gemeinden","Bürgermeister und Generaldirektionen"],["Aktualitätsfragen","im Provinzialrat am Donnerstag"],["E-Mails sortiert","Gemeinden, Dienste, Kabinett"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Assistent des Abgeordneten",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Akten über Nacht vorbereitet. Sie warten hier auf Ihre Zustimmung."],
+   ["Geprüft, fertig, Sie geben frei","Die Antwort an das Ratsmitglied übernimmt Lagerbestände und gemeinsamen Auftrag, auf FR und DE. Tippen Sie auf „Antwort freigeben“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt die Geschäftsordnung oder das betreffende Abkommen."],
+   ["Fristen im Blick","Provinzialrat, Kollegium, Hilfeleistungszonen: Nichts geht zwischen zwei Sitzungen verloren."],
+   ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Zustimmung und bleibt im Protokoll. Und wir docken an die Werkzeuge der Provinz an."]],
+  validated:"Nach Ihrer Zustimmung freigegeben und übermittelt (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, von einer Gemeinde zur nächsten, ohne dort Akten zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : la décision du collège provincial, le lien avec les bourgmestres et la parole au conseil.",de:"Was sich nicht ändert: die Entscheidung des Provinzkollegiums, der Draht zu den Bürgermeistern und das Wort im Provinzialrat."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"conseil",de:"Provinzialrat"}],t:{fr:"Question d'actualité · sel de déneigement",de:"Aktualitätsfrage · Streusalz"},
+   m:{fr:"Conseil provincial de jeudi · posée par un conseiller",de:"Provinzialrat am Donnerstag · von einem Ratsmitglied gestellt"},
+   ai:{fr:"<b>Réponse prête :</b> stocks de la centrale d'achat, communes adhérentes au marché conjoint, 3 livraisons avancées après la neige de la semaine dernière. Texte en FR et en DE.",de:"<b>Antwort bereit:</b> Bestände der Einkaufszentrale, dem gemeinsamen Auftrag angeschlossene Gemeinden, 3 Lieferungen nach dem Schnee letzter Woche vorgezogen. Text auf FR und DE."},main:true},
+  {id:"t2",chip:["warn",{fr:"supracommunal",de:"gemeindeübergreifend"}],t:{fr:"Subvention · liaison cyclable entre 3 communes",de:"Zuschuss · Radverbindung zwischen 3 Gemeinden"},
+   m:{fr:"Rapport au collège provincial · 1 pièce manque",de:"Bericht an das Provinzkollegium · 1 Unterlage fehlt"},
+   ai:{fr:"<b>Rapport prêt.</b> 2 délibérations communales sur 3 reçues. Demande rédigée pour la troisième commune.",de:"<b>Bericht bereit.</b> 2 von 3 Gemeinderatsbeschlüssen eingegangen. Anfrage an die dritte Gemeinde verfasst."}},
+  {id:"t3",chip:["pri",{fr:"zone de secours",de:"Hilfeleistungszone"}],t:{fr:"Conseil de zone · dotation provinciale",de:"Zonenrat · Provinzdotation"},
+   m:{fr:"Mercredi 3 février · position du collège à porter",de:"Mittwoch, 3. Februar · Position des Kollegiums zu vertreten"},
+   ai:{fr:"<b>Note prête :</b> dotation de l'an dernier, trajectoire fixée par la Wallonie, questions probables des bourgmestres.",de:"<b>Vermerk bereit:</b> Dotation des Vorjahres, von der Wallonie festgelegter Verlauf, wahrscheinliche Fragen der Bürgermeister."}},
+  {id:"t4",chip:["pri",{fr:"communes",de:"Gemeinden"}],t:{fr:"Demandes de bourgmestres · 9 courriers",de:"Anfragen von Bürgermeistern · 9 Schreiben"},
+   m:{fr:"Sanctions administratives, centrale d'achat, formations",de:"Verwaltungssanktionen, Einkaufszentrale, Weiterbildungen"},
+   ai:{fr:"<b>Classés</b> par sujet, avec le service provincial concerné et un projet de réponse à votre nom. 2 dont 1 en allemand demandent un rendez-vous.",de:"<b>Zugeordnet</b> nach Thema, mit zuständigem Provinzdienst und Antwortentwurf in Ihrem Namen. 2, davon 1 auf Deutsch, bitten um einen Termin."}},
+  {id:"t5",chip:["ok",{fr:"Communauté germanophone",de:"Deutschsprachige Gemeinschaft"}],t:{fr:"Accord avec la Communauté germanophone · bilan annuel",de:"Abkommen mit der Deutschsprachigen Gemeinschaft · Jahresbilanz"},
+   m:{fr:"Comité d'accompagnement · en FR et en DE",de:"Begleitausschuss · auf FR und DE"},
+   ai:{fr:"<b>Bilan prêt :</b> projets soutenus par domaine, chiffres des services provinciaux, version allemande relue.",de:"<b>Bilanz bereit:</b> unterstützte Projekte nach Bereich, Zahlen der Provinzdienste, deutsche Fassung gegengelesen."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Conseil provincial · questions d'actualité",de:"Provinzialrat · Aktualitätsfragen"},s:{fr:"Réponse prête",de:"Antwort bereit"}},
+  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Liaison cyclable · délibération manquante",de:"Radverbindung · fehlender Beschluss"},s:{fr:"Relance prête",de:"Erinnerung bereit"}},
+  {c:"",d:{fr:"J-8",de:"T-8"},t:{fr:"Conseil de zone de secours",de:"Rat der Hilfeleistungszone"},s:{fr:"Note prête",de:"Vermerk bereit"}},
+  {c:"",d:{fr:"J-16",de:"T-16"},t:{fr:"Comité d'accompagnement · Communauté germanophone",de:"Begleitausschuss · Deutschsprachige Gemeinschaft"},s:{fr:"Bilan en FR et en DE",de:"Bilanz auf FR und DE"}}],
+ RDV:[["Lun",{fr:"Conférence des bourgmestres de l'arrondissement",de:"Bürgermeisterkonferenz des Bezirks"},"ok",{fr:"points préparés",de:"Punkte vorbereitet"}],
+  ["Mar",{fr:"Salon Numerity · Liège Expo",de:"Messe Numerity · Liège Expo"},"ok",{fr:"3 rencontres prévues",de:"3 Treffen geplant"}],
+  ["Mer",{fr:"Commission du conseil provincial",de:"Ausschuss des Provinzialrats"},"ok",{fr:"rapports joints",de:"Berichte beigefügt"}],
+  ["Jeu",{fr:"Collège provincial, puis conseil",de:"Provinzkollegium, dann Provinzialrat"},"warn",{fr:"1 pièce attendue",de:"1 Unterlage ausstehend"}],
+  ["Ven",{fr:"Bourgmestre germanophone · rendez-vous",de:"Bürgermeister aus Ostbelgien · Termin"},"ok",{fr:"fiche en allemand prête",de:"Kurzinfo auf Deutsch bereit"}]],
+ QA:[
+  {q:{fr:"Une question d'actualité peut-elle être écartée ?",de:"Kann eine Aktualitätsfrage abgelehnt werden?"},
+   a:{fr:"<p>Oui. Le <b>Bureau du conseil</b> écarte une question qui ne relève pas de la province, par exemple une matière du gouverneur ou de la police.</p><p>Sinon, l'auteur la développe en séance, le député concerné répond, puis chaque groupe peut intervenir brièvement.</p>",de:"<p>Ja. Das <b>Präsidium des Provinzialrats</b> lehnt eine Frage ab, die nicht in die Zuständigkeit der Provinz fällt, etwa eine Angelegenheit des Gouverneurs oder der Polizei.</p><p>Sonst trägt der Fragesteller sie in der Sitzung vor, der zuständige Abgeordnete antwortet, dann kann jede Fraktion kurz Stellung nehmen.</p>"},
+   s:{fr:"Source : règlement d'ordre intérieur du conseil provincial · procès-verbal du 29/01/2026 (Province de Liège) (données de démonstration)",de:"Quelle: Geschäftsordnung des Provinzialrats · Protokoll vom 29.01.2026 (Provinz Lüttich) (Demo-Daten)"}},
+  {q:{fr:"Que prévoit l'accord avec la Communauté germanophone ?",de:"Was sieht das Abkommen mit der Deutschsprachigen Gemeinschaft vor?"},
+   a:{fr:"<p>Un accord de coopération entre la province, la Communauté germanophone et la <b>conférence des bourgmestres</b> germanophones.</p><p>La province verse une dotation globale à la Communauté, utilisée en concertation avec les bourgmestres, avec un principe d'égalité de traitement. Un comité d'accompagnement en fait le bilan chaque année.</p>",de:"<p>Ein Zusammenarbeitsabkommen zwischen Provinz, Deutschsprachiger Gemeinschaft und der <b>Bürgermeisterkonferenz</b>.</p><p>Die Provinz zahlt der Gemeinschaft eine Gesamtdotation, die im Einvernehmen mit den Bürgermeistern eingesetzt wird, nach dem Grundsatz der Gleichbehandlung. Ein Begleitausschuss zieht jedes Jahr Bilanz.</p>"},
+   s:{fr:"Source : accord de coopération Province de Liège, Communauté germanophone et communes germanophones (2021-2024, renouvelé) (données de démonstration)",de:"Quelle: Zusammenarbeitsabkommen Provinz Lüttich, DG und deutschsprachige Gemeinden (2021-2024, verlängert) (Demo-Daten)"}},
+  {q:{fr:"Que propose la province aux communes ?",de:"Was bietet die Provinz den Gemeinden?"},
+   a:{fr:"<p>Par exemple une <b>centrale d'achat</b> (dont un marché conjoint de sel de déneigement), un service de <b>sanctions administratives</b> communales, des formations à l'école d'administration et le soutien aux projets supracommunaux.</p>",de:"<p>Zum Beispiel eine <b>Einkaufszentrale</b> (darunter ein gemeinsamer Auftrag für Streusalz), einen Dienst für kommunale <b>Verwaltungssanktionen</b>, Weiterbildungen an der Verwaltungsschule und Unterstützung gemeindeübergreifender Projekte.</p>"},
+   s:{fr:"Source : déclaration de politique provinciale 2024-2030 (Province de Liège) (données de démonstration)",de:"Quelle: Politische Erklärung der Provinz 2024-2030 (Provinz Lüttich) (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Agenda du député, boîte du cabinet, demandes des communes.",de:"Kalender des Abgeordneten, Postfach des Kabinetts, Anfragen der Gemeinden."}},
+  {l:"c",n:{fr:"Rapports au collège provincial",de:"Berichte an das Provinzkollegium"},by:{fr:"selon la province",de:"je nach Provinz"},d:{fr:"Rapports et résolutions préparés, sans papier.",de:"Berichte und Beschlüsse vorbereitet, papierlos."}},
+  {l:"e",n:{fr:"Centrale d'achat provinciale",de:"Einkaufszentrale der Provinz"},by:{fr:"province",de:"Provinz"},d:{fr:"Marchés en cours, communes adhérentes, livraisons.",de:"Laufende Aufträge, angeschlossene Gemeinden, Lieferungen."}},
+  {l:"e",n:{fr:"Délibérations des communes",de:"Gemeinderatsbeschlüsse"},by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Pièces reçues des communes, rattachées au bon dossier.",de:"Unterlagen der Gemeinden, der richtigen Akte zugeordnet."}},
+  {l:"g",n:{fr:"Zones de secours",de:"Hilfeleistungszonen"},by:{fr:"zones de la province",de:"Zonen der Provinz"},d:{fr:"Ordres du jour et budgets des conseils de zone.",de:"Tagesordnungen und Haushalte der Zonenräte."}},
+  {l:"g",n:"WalOnMap",by:{fr:"Service public de Wallonie",de:"Öffentlicher Dienst der Wallonie"},d:{fr:"Cartes pour situer les projets supracommunaux.",de:"Karten, um gemeindeübergreifende Projekte zu verorten."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Valider en déplacement",de:"Unterwegs freigeben"},d:{fr:"Réponses, rapports et courriers en attente : valider, corriger, refuser.",de:"Wartende Antworten, Berichte und Schreiben: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--rose)",t:{fr:"Fiche de la commune",de:"Gemeindesteckbrief"},d:{fr:"Avant un rendez-vous : demandes en cours, projets, contacts.",de:"Vor einem Termin: laufende Anfragen, Projekte, Kontakte."}},
+  {i:"var(--jaune)",t:{fr:"Notes de séance",de:"Sitzungsvermerke"},d:{fr:"Collège, conseil et commissions, point par point.",de:"Kollegium, Provinzialrat und Ausschüsse, Punkt für Punkt."}},
+  {i:"var(--frais)",t:{fr:"Agenda du jour",de:"Tagesplan"},d:{fr:"Chaque réunion avec sa fiche : qui, pourquoi, où en est le dossier.",de:"Jede Sitzung mit Kurzinfo: wer, warum, Stand der Akte."}},
+  {i:"var(--jaune)",t:{fr:"Assistant du député",de:"Assistent des Abgeordneten"},d:{fr:"Règlements, accords et décisions du collège, avec la source.",de:"Geschäftsordnungen, Abkommen und Beschlüsse des Kollegiums, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun dossier stocké. Connexion via le compte de la province.",de:"Keine Akten gespeichert. Anmeldung über das Konto der Provinz."}}],
+ PHONE:{bar:{fr:"Lundi · 17 h 40",de:"Montag · 17:40"},hello:{fr:"Après la conférence des bourgmestres",de:"Nach der Bürgermeisterkonferenz"},
+  cards:[{b:{fr:"3 demandes notées",de:"3 Anfragen notiert"},p:{fr:"Transmises aux services provinciaux",de:"An die Provinzdienste weitergeleitet"},btn:[[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Réponse au conseiller",de:"Antwort an das Ratsmitglied"},p:{fr:"Sel de déneigement · prête",de:"Streusalz · bereit"},btn:[[{fr:"Valider",de:"Freigeben"},1],[{fr:"Lire",de:"Lesen"},0]]},
+   {b:{fr:"Liaison cyclable",de:"Radverbindung"},p:{fr:"Relance de la 3e commune prête",de:"Erinnerung an die 3. Gemeinde bereit"},btn:[[{fr:"Envoyer",de:"Senden"},1]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Le Bureau peut-il écarter une question ? »",de:"„Kann das Präsidium eine Frage ablehnen?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigeben"},{fr:"Agenda",de:"Termine"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Répondre aux demandes des communes",de:"Anfragen der Gemeinden beantworten"},{fr:"Classement, service concerné, projet de réponse",de:"Zuordnung, zuständiger Dienst, Antwortentwurf"},{fr:"Le lien avec les bourgmestres",de:"Der Draht zu den Bürgermeistern"}],
+  [0,{fr:"Préparer les questions au conseil",de:"Fragen im Provinzialrat vorbereiten"},{fr:"Chiffres des services réunis, réponse rédigée",de:"Zahlen der Dienste gesammelt, Antwort verfasst"},{fr:"La parole en séance",de:"Das Wort in der Sitzung"}],
+  [0,{fr:"Suivre les dossiers de subvention",de:"Zuschussakten verfolgen"},{fr:"Pièces vérifiées, relances préparées",de:"Unterlagen geprüft, Erinnerungen vorbereitet"},{fr:"L'arbitrage",de:"Die Abwägung"}],
+  [1,{fr:"Représenter le collège dans les zones",de:"Das Kollegium in den Zonen vertreten"},{fr:"Notes et chiffres préparés",de:"Vermerke und Zahlen vorbereitet"},{fr:"La position défendue",de:"Die vertretene Position"}],
+  [1,{fr:"Bilans en FR et en DE",de:"Bilanzen auf FR und DE"},{fr:"Mise en forme et traduction relue",de:"Gestaltung und gegengelesene Übersetzung"},{fr:"Le contenu politique",de:"Der politische Inhalt"}],
+  [3,{fr:"Écoute, arbitrage, décision du collège",de:"Zuhören, Abwägung, Entscheidung des Kollegiums"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
  ({TASKS0,DEADL,RDV,QA,INTS,MOB,LOAD,PHONE,PM}=P);
- ["fr","de"].forEach(l=>{Object.assign(T[l],P.t[l]);LOAD_T[l].keep=P.keep[l];const z=SEC_P[id][l];SEC_T[l].lead=z.lead;SEC_T[l].flow=z.flow;SEC_T[l].never=z.never;});
+ ["fr","de"].forEach(l=>{Object.assign(T[l],{pfSub:PROF[1].t[l].pfSub},P.t[l]);LOAD_T[l].keep=P.keep[l];const z=SEC_P[id][l];SEC_T[l].lead=z.lead;SEC_T[l].flow=z.flow;SEC_T[l].never=z.never;});
  SEC[1].p[1]={fr:SEC_P[id].fr.role,de:SEC_P[id].de.role};
 }
 
