@@ -37,3 +37,12 @@ Profil 4 : en Communauté germanophone, l'urbanisme relève de la Communauté de
 Profil 5 : convocation du conseil 7 jours francs avant (CDLD L1122-13 ; en Communauté germanophone, décret communal du 23 avril 2018) ; signature des extraits et entrée en vigueur des règlements (L1132-3, L1133-1 et -2) à faire relire par un directeur général ; accès à iA.Délib à confirmer avec IMIO.
 
 Promesses de la page Sécurité (hébergement UE, itsme, documents DPO), délai de 6 mois pour le mariage, FixMyStreet pour une commune germanophone, Wallonie en poche, nom allemand de la BAEC.
+
+## Règles de contenu (à partir du 21/12)
+
+- Jour de démo figé : mardi 26 janvier 2027 (jour du salon). Tous les jours, J-x et « demain » en partent.
+- L'immersion ne pose que des problèmes que le tableau de bord traite ou signale.
+- Chiffres cohérents de l'immersion à la file et aux échéances.
+- Réponses de l'assistant : article précis, avec l'équivalent en Communauté germanophone.
+- Logiciels métier : IMIO et Civadis (ou « selon la commune »).
+- Pas de nom de personne ni de rue réutilisé par erreur d'un profil à l'autre.
