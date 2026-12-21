@@ -589,7 +589,9 @@ const SEC_P={
 6:{fr:{lead:"Notes, rapports et informations des services restent en Europe, dans une base dédiée à votre commune. Rien ne part sans validation.",flow:["Services, iA.Délib, courrier","Espace de travail (UE, base dédiée)","Validation par la direction","Collège, conseil, services"],never:"Dossiers du personnel et points à huis clos : accès limité aux rôles autorisés, jamais réutilisés.",role:"Droits par rôle : direction générale, chefs de service, collège"},
    de:{lead:"Vermerke, Berichte und Informationen der Dienste bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["Dienste, iA.Délib, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Direktion","Kollegium, Gemeinderat, Dienste"],never:"Personalakten und nichtöffentliche Punkte: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Generaldirektion, Dienstleiter, Kollegium"}},
 7:{fr:{lead:"Factures, comptes et données financières restent en Europe, dans une base dédiée à votre commune. Aucun paiement ne part de l'espace de travail.",flow:["Logiciel comptable, factures, banque","Espace de travail (UE, base dédiée)","Validation par la direction financière","Collège, services, tutelle"],never:"Paiements : jamais lancés par l'espace de travail. Données des fournisseurs et du personnel : accès limité aux rôles autorisés, jamais réutilisées.",role:"Droits par rôle : direction financière, service des finances, direction générale"},
-   de:{lead:"Rechnungen, Rechnungslegung und Finanzdaten bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Aus der Arbeitsumgebung geht keine Zahlung raus.",flow:["Buchhaltung, Rechnungen, Bank","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Finanzdirektion","Kollegium, Dienste, Aufsicht"],never:"Zahlungen: nie aus der Arbeitsumgebung ausgelöst. Daten von Lieferanten und Personal: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Finanzdirektion, Finanzdienst, Generaldirektion"}}};
+   de:{lead:"Rechnungen, Rechnungslegung und Finanzdaten bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Aus der Arbeitsumgebung geht keine Zahlung raus.",flow:["Buchhaltung, Rechnungen, Bank","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Finanzdirektion","Kollegium, Dienste, Aufsicht"],never:"Zahlungen: nie aus der Arbeitsumgebung ausgelöst. Daten von Lieferanten und Personal: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Finanzdirektion, Finanzdienst, Generaldirektion"}},
+8:{fr:{lead:"Les dossiers sociaux sont parmi les plus sensibles. Ils restent en Europe, dans une base dédiée au CPAS, séparée de celle de la commune.",flow:["Logiciel social, courrier, partenaires","Espace de travail (UE, base dédiée au CPAS)","Validation par la direction","Comité, bénéficiaires, SPP"],never:"Rapports sociaux et données de santé : accès limité aux personnes tenues au secret professionnel, jamais réutilisés ni partagés avec la commune.",role:"Droits par rôle : direction, assistants sociaux, président, membres du comité"},
+   de:{lead:"Sozialakten gehören zu den sensibelsten Daten. Sie bleiben in Europa, in einer eigenen Datenbank für das ÖSHZ, getrennt von der Gemeinde.",flow:["Sozialsoftware, Post, Partner","Arbeitsumgebung (EU, eigene Datenbank des ÖSHZ)","Freigabe durch die Leitung","Ausschuss, Antragsteller, ÖPD"],never:"Sozialberichte und Gesundheitsdaten: Zugriff nur für Personen mit Berufsgeheimnis, nie anders genutzt oder mit der Gemeinde geteilt.",role:"Rechte je Rolle: Leitung, Sozialarbeiter, Präsident, Ausschussmitglieder"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -676,7 +678,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"3 factures bloquées",de:"3 Rechnungen blockiert"},c:[["45 factures rapprochées","45 Rechnungen abgeglichen"],["Services concernés identifiés","Betroffene Dienste ermittelt"],["3 factures sans engagement préalable","3 Rechnungen ohne vorherige Mittelbindung",1]],p:{fr:"Demande de régularisation aux 3 services, en copie à la direction générale.",de:"Bitte um Bereinigung an die 3 Dienste, in Kopie an die Generaldirektion."},go:{fr:"Demander la régularisation",de:"Bereinigung anfordern"}},
  t3:{s:"ok",st:{fr:"Prévision à jour",de:"Vorschau aktuell"},c:[["Extraits de la banque repris","Kontoauszüge übernommen"],["Échéances connues ajoutées","Bekannte Fälligkeiten ergänzt"],["Point le plus bas mi-mars, sans crédit de caisse","Tiefster Stand Mitte März, ohne Kassenkredit"]],p:{fr:"Prévision à 3 mois, avec ses hypothèses, envoyée au collège pour information.",de:"Vorschau auf 3 Monate mit Annahmen, zur Information an das Kollegium."}},
  t4:{s:"half",st:{fr:"2 pièces manquent",de:"2 Unterlagen fehlen"},c:[["Factures et preuves de paiement réunies","Rechnungen und Zahlungsnachweise gesammelt"],["Procès-verbal de réception des travaux absent","Abnahmeprotokoll fehlt",1],["1 facture absente","1 Rechnung fehlt",1]],p:{fr:"Relance au service Travaux. Le dossier part dès que les 2 pièces sont là.",de:"Nachfrage an den Bauhof. Der Antrag geht raus, sobald die 2 Unterlagen da sind."},go:{fr:"Relancer le service Travaux",de:"Bauhof erinnern"}},
- t5:{s:"ok",st:{fr:"Réponse prête",de:"Antwort bereit"},c:[["Budget 2027 approuvé","Haushalt 2027 genehmigt"],["1 remarque : dépenses de personnel","1 Anmerkung: Personalausgaben"],["Chiffres repris du budget voté","Zahlen aus dem beschlossenen Haushalt übernommen"]],p:{fr:"Projet de réponse à la tutelle, joint aux points du collège du 2 février.",de:"Antwortentwurf an die Aufsicht, den Punkten des Kollegiums am 2. Februar beigefügt."},go:{fr:"Joindre au collège",de:"Dem Kollegium beifügen"}}}};
+ t5:{s:"ok",st:{fr:"Réponse prête",de:"Antwort bereit"},c:[["Budget 2027 approuvé","Haushalt 2027 genehmigt"],["1 remarque : dépenses de personnel","1 Anmerkung: Personalausgaben"],["Chiffres repris du budget voté","Zahlen aus dem beschlossenen Haushalt übernommen"]],p:{fr:"Projet de réponse à la tutelle, joint aux points du collège du 2 février.",de:"Antwortentwurf an die Aufsicht, den Punkten des Kollegiums am 2. Februar beigefügt."},go:{fr:"Joindre au collège",de:"Dem Kollegium beifügen"}}},
+8:{t1:{s:"ok",st:{fr:"Prêt à envoyer",de:"Versandbereit"},c:[["18 rapports sociaux résumés, une page chacun","18 Sozialberichte auf je einer Seite zusammengefasst"],["Montants vérifiés selon les barèmes en vigueur","Beträge nach den geltenden Tarifen geprüft"],["Délai de 30 jours respecté pour les 18","30-Tage-Frist bei allen 18 eingehalten"]],p:{fr:"Ordre du jour et résumés envoyés aux membres du comité, sous accès sécurisé. La décision reste au comité.",de:"Tagesordnung und Zusammenfassungen gesichert an die Ausschussmitglieder. Die Entscheidung bleibt beim Ausschuss."}},
+ t2:{s:"half",st:{fr:"4 formulaires à corriger",de:"4 Formulare zu korrigieren"},c:[["Motifs de rejet lus","Ablehnungsgründe gelesen"],["Corrections reprises des décisions du comité","Korrekturen aus den Ausschussbeschlüssen übernommen"],["Pas encore renvoyés au SPP","Noch nicht erneut an den ÖPD geschickt",1]],p:{fr:"Les 4 formulaires corrigés, prêts à renvoyer au SPP Intégration sociale.",de:"Die 4 korrigierten Formulare, bereit zum erneuten Versand an den ÖPD Sozialeingliederung."},go:{fr:"Renvoyer au SPP",de:"An den ÖPD senden"}},
+ t3:{s:"ok",st:{fr:"Courriers prêts",de:"Schreiben bereit"},c:[["6 décisions du comité du 21 janvier","6 Beschlüsse des Ausschusses vom 21. Januar"],["Mentions de recours et tribunal du travail","Einspruchsangaben und Arbeitsgericht"],["Envoi avant vendredi (8 jours)","Versand vor Freitag (8 Tage)"]],p:{fr:"6 notifications par recommandé, à signer.",de:"6 Mitteilungen per Einschreiben, zu unterschreiben."}},
+ t4:{s:"ok",st:{fr:"Note prête",de:"Vermerk bereit"},c:[["3 contrats article 60 jusqu'en mars","3 Verträge nach Artikel 60 bis März"],["Parcours et formations repris","Werdegang und Weiterbildungen übernommen"],["2 pistes de suite par personne","2 Anschlussmöglichkeiten pro Person"]],p:{fr:"Note au service d'insertion pour préparer la suite avec chaque personne.",de:"Vermerk an den Eingliederungsdienst, um mit jeder Person den Anschluss vorzubereiten."}},
+ t5:{s:"ok",st:{fr:"Ordre du jour proposé",de:"Tagesordnung vorgeschlagen"},c:[["Budget 2027 et remarque de la tutelle","Haushalt 2027 und Anmerkung der Aufsicht"],["Informatique commune et achats groupés","Gemeinsame IT und gemeinsamer Einkauf"],["Aucune donnée sociale dans les pièces","Keine Sozialdaten in den Unterlagen"]],p:{fr:"Proposition d'ordre du jour envoyée à la direction générale de la commune.",de:"Tagesordnungsvorschlag an die Generaldirektion der Gemeinde."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -1367,6 +1374,118 @@ const PROF={
   [1,{fr:"Répondre à la tutelle",de:"Der Aufsicht antworten"},{fr:"Remarques analysées, projet de réponse",de:"Anmerkungen ausgewertet, Antwortentwurf"},{fr:"La position de la commune",de:"Die Position der Gemeinde"}],
   [2,{fr:"Budget et comptes",de:"Haushalt und Rechnung"},{fr:"Tableaux et annexes préparés",de:"Tabellen und Anlagen vorbereitet"},{fr:"Les choix et le rapport",de:"Die Entscheidungen und der Bericht"}],
   [3,{fr:"Avis indépendant, conseil au collège, responsabilité des comptes",de:"Unabhängiges Gutachten, Beratung des Kollegiums, Verantwortung für die Rechnung"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+8:{
+ PM:{sigle:"CP",slug:"08-direction-cpas",kpiV:[5,18,112,29],log0:{fr:"Nuit : 5 documents préparés, 29 e-mails triés",de:"Nacht: 5 Dokumente vorbereitet, 29 E-Mails sortiert"}},
+ t:{
+ fr:{wKicker:"Direction du CPAS",
+  wTitle:"Derrière chaque dossier, il y a une personne qui attend.",
+  wText:"Comités, délais légaux, remboursements fédéraux, insertion, concertation avec la commune : vous tenez une administration où chaque retard pèse sur quelqu'un. Nous avons construit un espace qui prépare et surveille les délais. L'écoute et la décision restent humaines.",
+  imm:[
+   ["7 h 50. Jeudi, comité spécial : 18 dossiers. Chaque famille attend une réponse.",["18 dossiers"]],
+   ["Pour 2 demandes, le délai de 30 jours tombe dans 4 jours.",["30 jours"]],
+   ["Le SPP Intégration sociale a renvoyé 4 dossiers de remboursement. Sans correction, le CPAS paie seul.",["4 dossiers"]],
+   ["Et la concertation avec la commune approche, avec le budget 2027 en toile de fond.",["budget 2027"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Direction du CPAS",
+  kpi:[["Prêts à valider","documents préparés cette nuit"],["Dossiers du comité","à présenter jeudi"],["Revenus d'intégration","dossiers suivis"],["E-mails triés","services, partenaires, SPP"]],
+  dlTitle:"Délais",rdvTitle:"Agenda de la semaine",askTitle:"Assistant du CPAS",
+  tour:[
+   ["Votre matinée, déjà triée","5 documents préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Préparé, vérifié, à vous de valider","Les 18 dossiers du comité sont résumés et les délais contrôlés. La décision reste au comité : appuyez sur « Valider et envoyer » pour transmettre l'ordre du jour."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite la loi."],
+   ["Les délais sont suivis","30 jours pour décider, 8 jours pour notifier, 3 mois pour le recours : chaque échéance est calculée."],
+   ["Rien ne part sans vous","Chaque envoi passe par votre validation et reste au journal. Les dossiers sociaux restent dans une base séparée de celle de la commune."]],
+  validated:"Envoyé après votre validation (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, sans y stocker le moindre dossier social."},
+ de:{wKicker:"Leitung ÖSHZ",
+  wTitle:"Hinter jeder Akte wartet ein Mensch.",
+  wText:"Ausschüsse, gesetzliche Fristen, föderale Rückerstattungen, Eingliederung, Konzertierung mit der Gemeinde: Sie leiten eine Verwaltung, in der jede Verzögerung jemanden trifft. Wir haben eine Umgebung gebaut, die vorbereitet und die Fristen überwacht. Zuhören und Entscheiden bleiben menschlich.",
+  imm:[
+   ["7:50 Uhr. Donnerstag tagt der Sonderausschuss: 18 Akten. Jede Familie wartet auf eine Antwort.",["18 Akten"]],
+   ["Bei 2 Anträgen läuft die Frist von 30 Tagen in 4 Tagen ab.",["30 Tagen"]],
+   ["Der ÖPD Sozialeingliederung hat 4 Rückerstattungsakten zurückgeschickt. Ohne Korrektur zahlt das ÖSHZ allein.",["4 Rückerstattungsakten"]],
+   ["Und die Konzertierung mit der Gemeinde steht an, mit dem Haushalt 2027 im Hintergrund.",["Haushalt 2027"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Leitung ÖSHZ",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Dokumente"],["Akten für den Ausschuss","am Donnerstag vorzulegen"],["Eingliederungseinkommen","laufende Akten"],["E-Mails sortiert","Dienste, Partner, ÖPD"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"ÖSHZ-Assistent",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Dokumente über Nacht vorbereitet. Sie warten hier auf Ihre Freigabe."],
+   ["Vorbereitet, geprüft, Sie geben frei","Die 18 Akten für den Ausschuss sind zusammengefasst, die Fristen geprüft. Die Entscheidung bleibt beim Ausschuss: Tippen Sie auf „Freigeben und senden“, um die Tagesordnung zu verschicken."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt das Gesetz."],
+   ["Fristen im Blick","30 Tage für die Entscheidung, 8 Tage für die Mitteilung, 3 Monate für den Einspruch: Jede Frist ist berechnet."],
+   ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Freigabe und bleibt im Protokoll. Die Sozialakten liegen in einer von der Gemeinde getrennten Datenbank."]],
+  validated:"Nach Ihrer Freigabe gesendet (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, ohne dort eine einzige Sozialakte zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : l'écoute, l'enquête sociale, la décision du comité et le secret professionnel.",de:"Was sich nicht ändert: das Zuhören, die Sozialuntersuchung, die Entscheidung des Ausschusses und das Berufsgeheimnis."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"comité",de:"Ausschuss"}],t:{fr:"Comité spécial de jeudi · 18 dossiers",de:"Sonderausschuss am Donnerstag · 18 Akten"},
+   m:{fr:"Séance jeudi 18 h · ordre du jour à envoyer",de:"Sitzung Donnerstag 18 Uhr · Tagesordnung zu versenden"},
+   ai:{fr:"<b>Préparé :</b> 18 rapports sociaux résumés en une page, montants vérifiés selon les barèmes, délai de 30 jours contrôlé. 2 dossiers arrivent à échéance dans 4 jours.",de:"<b>Vorbereitet:</b> 18 Sozialberichte auf je einer Seite zusammengefasst, Beträge nach den Tarifen geprüft, 30-Tage-Frist kontrolliert. 2 Akten laufen in 4 Tagen ab."},main:true},
+  {id:"t2",chip:["warn",{fr:"SPP",de:"ÖPD"}],t:{fr:"Remboursements · 4 dossiers rejetés",de:"Rückerstattungen · 4 Akten abgelehnt"},
+   m:{fr:"Retour du SPP Intégration sociale hier",de:"Rückmeldung des ÖPD Sozialeingliederung gestern"},
+   ai:{fr:"<b>4 formulaires incomplets :</b> date de décision ou numéro de dossier manquant. Corrections préparées à partir des décisions du comité.",de:"<b>4 unvollständige Formulare:</b> Entscheidungsdatum oder Aktennummer fehlt. Korrekturen anhand der Ausschussbeschlüsse vorbereitet."}},
+  {id:"t3",chip:["ok",{fr:"notification",de:"Mitteilung"}],t:{fr:"Notifications · comité du 21 janvier",de:"Mitteilungen · Ausschuss vom 21. Januar"},
+   m:{fr:"6 décisions · à notifier dans les 8 jours",de:"6 Beschlüsse · innerhalb von 8 Tagen mitzuteilen"},
+   ai:{fr:"<b>Prêtes :</b> 6 courriers avec les mentions obligatoires : recours, délai de 3 mois, adresse du tribunal du travail, assistant social référent.",de:"<b>Bereit:</b> 6 Schreiben mit den Pflichtangaben: Einspruch, Frist von 3 Monaten, Anschrift des Arbeitsgerichts, zuständige Sozialarbeiterin."}},
+  {id:"t4",chip:["pri",{fr:"insertion",de:"Eingliederung"}],t:{fr:"Article 60 · 3 contrats se terminent en mars",de:"Artikel 60 · 3 Verträge enden im März"},
+   m:{fr:"Service d'insertion · suite à organiser",de:"Eingliederungsdienst · Anschluss zu planen"},
+   ai:{fr:"<b>Préparé :</b> pour chaque personne, le parcours, les formations suivies et 2 pistes de suite. Note au service d'insertion rédigée.",de:"<b>Vorbereitet:</b> für jede Person der Werdegang, die besuchten Weiterbildungen und 2 Anschlussmöglichkeiten. Vermerk an den Eingliederungsdienst verfasst."}},
+  {id:"t5",chip:["pri",{fr:"concertation",de:"Konzertierung"}],t:{fr:"Concertation commune et CPAS · 4 février",de:"Konzertierung Gemeinde und ÖSHZ · 4. Februar"},
+   m:{fr:"Ordre du jour à proposer à la commune",de:"Tagesordnung der Gemeinde vorzuschlagen"},
+   ai:{fr:"<b>Proposé :</b> budget 2027 et remarque de la tutelle, informatique commune, achats groupés. Pièces jointes reprises des 2 administrations.",de:"<b>Vorgeschlagen:</b> Haushalt 2027 und Anmerkung der Aufsicht, gemeinsame IT, gemeinsamer Einkauf. Anlagen aus beiden Verwaltungen übernommen."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Comité spécial : 18 dossiers",de:"Sonderausschuss: 18 Akten"},s:{fr:"Ordre du jour prêt",de:"Tagesordnung bereit"}},
+  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Notifications du comité du 21 janvier",de:"Mitteilungen Ausschuss 21. Januar"},s:{fr:"Délai de 8 jours · 6 courriers prêts",de:"Frist 8 Tage · 6 Schreiben bereit"}},
+  {c:"w",d:{fr:"J-4",de:"T-4"},t:{fr:"2 demandes : délai de 30 jours",de:"2 Anträge: Frist von 30 Tagen"},s:{fr:"Inscrites au comité de jeudi",de:"Für Donnerstag auf der Tagesordnung"}},
+  {c:"",d:{fr:"J-9",de:"T-9"},t:{fr:"Concertation commune et CPAS",de:"Konzertierung Gemeinde und ÖSHZ"},s:{fr:"Ordre du jour proposé",de:"Tagesordnung vorgeschlagen"}}],
+ RDV:[["Lun",{fr:"Réunion du service social",de:"Teamsitzung Sozialdienst"},"ok",{fr:"points notés",de:"Punkte notiert"}],
+  ["Mar",{fr:"Bureau permanent · 10 h",de:"Ständiges Präsidium · 10 Uhr"},"ok",{fr:"ordre du jour prêt",de:"Tagesordnung bereit"}],
+  ["Mer",{fr:"Agence immobilière sociale · partenariat",de:"Soziale Immobilienagentur · Partnerschaft"},"ok",{fr:"dossier prêt",de:"Unterlagen bereit"}],
+  ["Jeu",{fr:"Comité spécial · 18 h",de:"Sonderausschuss · 18 Uhr"},"ok",{fr:"18 dossiers prêts",de:"18 Akten bereit"}],
+  ["Ven",{fr:"Envoi des notifications",de:"Versand der Mitteilungen"},"ok",{fr:"6 courriers prêts",de:"6 Schreiben bereit"}]],
+ QA:[
+  {q:{fr:"Dans quel délai décider d'une demande de revenu d'intégration ?",de:"Innerhalb welcher Frist ist über einen Antrag auf Eingliederungseinkommen zu entscheiden?"},
+   a:{fr:"<p>Dans les <b>30 jours</b> qui suivent la réception de la demande.</p><p>La décision est notifiée dans les <b>8 jours</b>, par recommandé ou contre accusé de réception, avec les voies de recours. Sans ces mentions, le délai de recours ne court pas.</p>",de:"<p>Innerhalb von <b>30 Tagen</b> nach Eingang des Antrags.</p><p>Der Beschluss wird innerhalb von <b>8 Tagen</b> per Einschreiben oder gegen Empfangsbestätigung mitgeteilt, mit Angabe der Einspruchsmöglichkeiten. Fehlen diese Angaben, läuft die Einspruchsfrist nicht.</p>"},
+   s:{fr:"Source : loi du 26 mai 2002 concernant le droit à l'intégration sociale, art. 21 (loi fédérale, aussi en Communauté germanophone) (données de démonstration)",de:"Quelle: Gesetz vom 26. Mai 2002 über das Recht auf soziale Eingliederung, Art. 21 (föderales Gesetz, auch in der Deutschsprachigen Gemeinschaft) (Demo-Daten)"}},
+  {q:{fr:"Quel recours contre une décision du CPAS ?",de:"Welcher Einspruch ist gegen einen Beschluss des ÖSHZ möglich?"},
+   a:{fr:"<p>Un recours devant le <b>tribunal du travail</b>, dans les <b>3 mois</b>. Il est aussi possible si le CPAS n'a pas décidé dans le mois.</p><p>Le recours ne suspend pas la décision.</p>",de:"<p>Ein Einspruch beim <b>Arbeitsgericht</b> (in der Deutschsprachigen Gemeinschaft: Abteilung Eupen), innerhalb von <b>3 Monaten</b>. Er ist auch möglich, wenn das ÖSHZ nicht innerhalb eines Monats entschieden hat.</p><p>Der Einspruch hat keine aufschiebende Wirkung.</p>"},
+   s:{fr:"Source : loi organique des CPAS du 8 juillet 1976, art. 71 · loi du 26 mai 2002, art. 47 (données de démonstration)",de:"Quelle: Grundlagengesetz über die ÖSHZ vom 8. Juli 1976, Art. 71 · Gesetz vom 26. Mai 2002, Art. 47 (Demo-Daten)"}},
+  {q:{fr:"À quelle fréquence se réunit le comité de concertation avec la commune ?",de:"Wie oft tagt der Konzertierungsausschuss mit der Gemeinde?"},
+   a:{fr:"<p>Au moins une fois tous les <b>3 mois</b>, avec le bourgmestre ou l'échevin désigné et le président du CPAS.</p><p>Certaines décisions du CPAS doivent y passer avant d'être prises, comme le budget.</p>",de:"<p>Mindestens alle <b>3 Monate</b>, mit dem Bürgermeister oder dem bestimmten Schöffen und dem Präsidenten des ÖSHZ.</p><p>Bestimmte Beschlüsse des ÖSHZ müssen vorher dort besprochen werden, etwa der Haushalt.</p>"},
+   s:{fr:"Source : loi organique des CPAS du 8 juillet 1976, art. 26 · en Communauté germanophone : version applicable de la loi organique (données de démonstration)",de:"Quelle: Grundlagengesetz über die ÖSHZ vom 8. Juli 1976, Art. 26 · in der Deutschsprachigen Gemeinschaft: dort geltende Fassung (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Boîte de direction, agendas du comité, du bureau et du conseil.",de:"Postfach der Leitung, Kalender von Ausschuss, Präsidium und Rat."}},
+  {l:"c",n:"iA.Docs",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Courrier entrant et sortant, notifications suivies.",de:"Ein- und ausgehende Post, Mitteilungen nachverfolgt."}},
+  {l:"e",n:{fr:"Logiciel social du CPAS",de:"Sozialsoftware des ÖSHZ"},by:{fr:"selon l'éditeur du CPAS",de:"je nach Anbieter des ÖSHZ"},d:{fr:"Dossiers et décisions lus pour préparer le comité. Aucune décision encodée par nous.",de:"Akten und Beschlüsse zur Vorbereitung des Ausschusses gelesen. Wir erfassen keine Beschlüsse."}},
+  {l:"e",n:"iA.Délib",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Ordres du jour et procès-verbaux du conseil, du bureau et du comité.",de:"Tagesordnungen und Protokolle von Rat, Präsidium und Ausschuss."}},
+  {l:"e",n:{fr:"Comptabilité du CPAS",de:"Buchhaltung des ÖSHZ"},by:{fr:"logiciel comptable du CPAS",de:"Buchhaltungssoftware des ÖSHZ"},d:{fr:"Aides versées et remboursements attendus. Lecture seule.",de:"Ausgezahlte Hilfen und erwartete Rückerstattungen. Nur lesend."}},
+  {l:"g",n:{fr:"Banque-Carrefour de la sécurité sociale",de:"Zentrale Datenbank der sozialen Sicherheit"},by:{fr:"via le logiciel habilité du CPAS",de:"über die zugelassene Software des ÖSHZ"},d:{fr:"Aucun accès direct de notre part. Les flux passent par le logiciel du CPAS.",de:"Kein direkter Zugriff unsererseits. Die Datenflüsse laufen über die Software des ÖSHZ."}},
+  {l:"g",n:{fr:"SPP Intégration sociale",de:"ÖPD Sozialeingliederung"},by:{fr:"Fédéral",de:"Föderalstaat"},d:{fr:"Formulaires de remboursement préparés et contrôlés. Le CPAS les envoie.",de:"Rückerstattungsformulare vorbereitet und geprüft. Das ÖSHZ schickt sie ab."}},
+  {l:"g",n:{fr:"Commune",de:"Gemeinde"},by:{fr:"comité de concertation",de:"Konzertierungsausschuss"},d:{fr:"Ordres du jour préparés avec la direction générale de la commune. Aucune donnée sociale partagée.",de:"Tagesordnungen mit der Generaldirektion der Gemeinde vorbereitet. Keine Sozialdaten geteilt."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Valider en déplacement",de:"Unterwegs freigeben"},d:{fr:"Courriers, notes et formulaires en attente : valider, corriger, refuser.",de:"Wartende Schreiben, Vermerke und Formulare: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--rose)",t:{fr:"Comités et bureau",de:"Ausschuss und Präsidium"},d:{fr:"Ordre du jour et résumés, sur tablette, sous accès sécurisé.",de:"Tagesordnung und Zusammenfassungen auf dem Tablet, mit gesichertem Zugang."}},
+  {i:"var(--jaune)",t:{fr:"Délais légaux",de:"Gesetzliche Fristen"},d:{fr:"30 jours, 8 jours, 3 mois : ce qui arrive à échéance.",de:"30 Tage, 8 Tage, 3 Monate: was demnächst abläuft."}},
+  {i:"var(--frais)",t:{fr:"Équipe du jour",de:"Team des Tages"},d:{fr:"Présences et permanences du service social.",de:"Anwesenheiten und Bereitschaften des Sozialdienstes."}},
+  {i:"var(--jaune)",t:{fr:"Assistant du CPAS",de:"ÖSHZ-Assistent"},d:{fr:"Les lois, les barèmes et les règles internes, avec la source.",de:"Gesetze, Tarife und interne Regeln, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun dossier social stocké. Connexion via le compte du CPAS.",de:"Keine Sozialakte gespeichert. Anmeldung über das Konto des ÖSHZ."}}],
+ PHONE:{bar:{fr:"Mardi · 8 h 05",de:"Dienstag · 8:05"},hello:{fr:"Bonjour !",de:"Guten Morgen!"},
+  cards:[{b:{fr:"Comité de jeudi",de:"Ausschuss am Donnerstag"},p:{fr:"18 dossiers prêts",de:"18 Akten bereit"},btn:[[{fr:"Ouvrir",de:"Öffnen"},0]]},
+   {b:{fr:"4 formulaires SPP corrigés",de:"4 ÖPD-Formulare korrigiert"},p:{fr:"Prêts à renvoyer",de:"Bereit zum erneuten Versand"},btn:[[{fr:"Valider",de:"Freigeben"},1],[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Délais",de:"Fristen"},p:{fr:"2 demandes à 4 jours du terme",de:"2 Anträge, Frist in 4 Tagen"},btn:[[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Quel recours contre une décision ? »",de:"„Welcher Einspruch ist möglich?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigabe"},{fr:"Comités",de:"Ausschüsse"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Préparer les comités",de:"Ausschüsse vorbereiten"},{fr:"Résumés des rapports sociaux, barèmes et délais vérifiés",de:"Zusammenfassungen der Sozialberichte, Tarife und Fristen geprüft"},{fr:"La décision du comité",de:"Die Entscheidung des Ausschusses"}],
+  [0,{fr:"Rédiger les notifications",de:"Mitteilungen verfassen"},{fr:"Courriers avec toutes les mentions obligatoires",de:"Schreiben mit allen Pflichtangaben"},{fr:"Relire et signer",de:"Gegenlesen und unterschreiben"}],
+  [0,{fr:"Dossiers de remboursement",de:"Rückerstattungsakten"},{fr:"Formulaires contrôlés avant envoi, rejets corrigés",de:"Formulare vor dem Versand geprüft, Ablehnungen korrigiert"},{fr:"Valider l'envoi",de:"Versand freigeben"}],
+  [1,{fr:"Suivre les délais légaux",de:"Gesetzliche Fristen verfolgen"},{fr:"Échéances calculées, alertes avant le terme",de:"Fristen berechnet, Warnung vor Ablauf"},{fr:"Les priorités",de:"Die Prioritäten"}],
+  [1,{fr:"Insertion et article 60",de:"Eingliederung und Artikel 60"},{fr:"Fins de contrat repérées, pistes de suite",de:"Vertragsenden erkannt, Anschlussmöglichkeiten"},{fr:"L'accompagnement",de:"Die Begleitung"}],
+  [1,{fr:"Concertation avec la commune",de:"Konzertierung mit der Gemeinde"},{fr:"Ordre du jour et pièces préparés",de:"Tagesordnung und Unterlagen vorbereitet"},{fr:"La négociation",de:"Die Verhandlung"}],
+  [2,{fr:"Rapports et statistiques",de:"Berichte und Statistiken"},{fr:"Chiffres compilés",de:"Zahlen zusammengestellt"},{fr:"L'analyse",de:"Die Auswertung"}],
+  [3,{fr:"Écoute, enquête sociale, secret professionnel",de:"Zuhören, Sozialuntersuchung, Berufsgeheimnis"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
