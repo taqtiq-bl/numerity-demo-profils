@@ -1,7 +1,7 @@
 # Démo Numerity par profils (bits & bots)
 
 Démo pour les tablettes du stand bits & bots au salon Numerity (Liège, 26 janvier 2027).
-Profils actifs : 1 Population & État civil, 2 Accueil citoyen, 3 Communication, 4 Urbanisme, 5 Secrétariat, 6 Directeur·rice général·e, 7 Directeur·rice financier·ère, 8 Direction du CPAS, 9 Bourgmestre, 10 Échevin·e, 11 Mandataire provincial·e, 12 Responsable IT, 13 DPO, 14 Conseiller·ère en sécurité, 15 CPAS (assistante sociale), 16 ADL, 17 Office du tourisme, 18 Régies. Les profils 19 et 20 sont « Bientôt ».
+Profils actifs : 1 Population & État civil, 2 Accueil citoyen, 3 Communication, 4 Urbanisme, 5 Secrétariat, 6 Directeur·rice général·e, 7 Directeur·rice financier·ère, 8 Direction du CPAS, 9 Bourgmestre, 10 Échevin·e, 11 Mandataire provincial·e, 12 Responsable IT, 13 DPO, 14 Conseiller·ère en sécurité, 15 CPAS (assistante sociale), 16 ADL, 17 Office du tourisme, 18 Régies, 19 Intercommunales. Le profil 20 est « Bientôt ».
 
 Tout est fictif (commune inspirée de La Calamine / Kelmis). Aucune action ne quitte l'écran.
 

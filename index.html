@@ -611,7 +611,9 @@ const SEC_P={
 17:{fr:{lead:"Les demandes des visiteurs et les réservations de groupes restent en Europe, dans une base dédiée à votre office. Rien n'est publié sans votre accord.",flow:["Visiteurs, hébergeurs, services","Espace de travail (UE, base dédiée)","Accord de l'office du tourisme","Site, réseaux, visiteurs"],never:"Coordonnées des visiteurs : utilisées pour leur répondre, jamais revendues ni réutilisées à d'autres fins.",role:"Droits par rôle : équipe de l'office, bénévoles (lecture de l'agenda)"},
    de:{lead:"Anfragen von Gästen und Gruppenbuchungen bleiben in Europa, in einer eigenen Datenbank für Ihre Tourist-Info. Nichts wird ohne Ihre Zustimmung veröffentlicht.",flow:["Gäste, Gastgeber, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Tourist-Info","Website, Netzwerke, Gäste"],never:"Kontaktdaten der Gäste: zur Antwort genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: Team der Tourist-Info, Ehrenamtliche (Kalender lesen)"}},
 18:{fr:{lead:"Les contrats, les coordonnées des clubs et la comptabilité de la régie restent en Europe, dans une base dédiée à la régie. Rien ne part sans votre accord.",flow:["Clubs, locataires, commune","Espace de travail (UE, base dédiée)","Accord de la direction de la régie","Clubs, locataires, conseil d'administration"],never:"Données des locataires et des clubs : utilisées pour la gestion des salles, jamais revendues ni réutilisées à d'autres fins.",role:"Droits par rôle : direction, accueil, concierges (planning seul), conseil d'administration (rapports)"},
-   de:{lead:"Verträge, Kontaktdaten der Vereine und die Buchhaltung der AGR bleiben in Europa, in einer eigenen Datenbank für die AGR. Nichts geht ohne Ihre Zustimmung raus.",flow:["Vereine, Mieter, Gemeinde","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der AGR-Direktion","Vereine, Mieter, Verwaltungsrat"],never:"Daten der Mieter und Vereine: für die Saalverwaltung genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: Direktion, Empfang, Hausmeister (nur Belegungsplan), Verwaltungsrat (Berichte)"}}};
+   de:{lead:"Verträge, Kontaktdaten der Vereine und die Buchhaltung der AGR bleiben in Europa, in einer eigenen Datenbank für die AGR. Nichts geht ohne Ihre Zustimmung raus.",flow:["Vereine, Mieter, Gemeinde","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der AGR-Direktion","Vereine, Mieter, Verwaltungsrat"],never:"Daten der Mieter und Vereine: für die Saalverwaltung genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: Direktion, Empfang, Hausmeister (nur Belegungsplan), Verwaltungsrat (Berichte)"}},
+19:{fr:{lead:"Les documents des organes et les échanges avec les communes restent en Europe, dans une base dédiée à l'intercommunale. Rien ne part sans votre accord.",flow:["Communes, administrateurs, services","Espace de travail (UE, base dédiée)","Accord du secrétariat général","Communes, délégués, organes"],never:"Points confidentiels du conseil d'administration : visibles seulement par les personnes autorisées, jamais repris dans une réponse publique.",role:"Droits par rôle : secrétariat général, direction, administrateurs (leurs séances)"},
+   de:{lead:"Die Unterlagen der Organe und der Austausch mit den Gemeinden bleiben in Europa, in einer eigenen Datenbank für die Interkommunale. Nichts geht ohne Ihre Zustimmung raus.",flow:["Gemeinden, Verwalter, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung des Generalsekretariats","Gemeinden, Delegierte, Organe"],never:"Vertrauliche Punkte des Verwaltungsrats: nur für befugte Personen sichtbar, nie in einer öffentlichen Antwort.",role:"Rechte je Rolle: Generalsekretariat, Direktion, Verwalter (ihre Sitzungen)"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -753,7 +755,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 montant manque",de:"1 Betrag fehlt"},c:[["Objectifs repris du contrat de gestion","Ziele aus dem Geschäftsführungsvertrag übernommen"],["Chiffres 2026 et tarifs 2027","Zahlen 2026 und Tarife 2027"],["Dotation communale 2027 pas encore confirmée par écrit","Gemeindedotation 2027 noch nicht schriftlich bestätigt",1]],p:{fr:"Demande au directeur financier de la commune, pour une réponse avant le conseil d'administration de jeudi.",de:"Anfrage an den Finanzdirektor der Gemeinde, mit Antwort vor dem Verwaltungsrat am Donnerstag."},go:{fr:"Demander la confirmation",de:"Bestätigung anfragen"}},
  t3:{s:"ok",st:{fr:"Croisé",de:"Abgeglichen"},c:[["12 demandes tiennent dans le planning","12 Anfragen passen in den Plan"],["2 clubs sur le même créneau du mardi","2 Vereine für dieselbe Dienstagszeit"],["Règles d'attribution du conseil d'administration appliquées","Vergaberegeln des Verwaltungsrats angewendet"]],p:{fr:"Planning envoyé aux 12 clubs, et 2 solutions pour la réunion de mercredi.",de:"Plan an die 12 Vereine, und 2 Lösungen für das Treffen am Mittwoch."}},
  t4:{s:"ok",st:{fr:"Vérifiée",de:"Geprüft"},c:[["Index de compteur corrects","Zählerstände korrekt"],["2 week-ends de tournoi en plus","2 zusätzliche Turnierwochenenden"],["Chauffage en mode jour pendant les congés","Heizung im Tagbetrieb während der Ferien"]],p:{fr:"Facture payée, et réglage du chauffage revu avec le concierge.",de:"Rechnung bezahlt, Heizungseinstellung mit dem Hausmeister überprüft."}},
- t5:{s:"ok",st:{fr:"Calculés",de:"Berechnet"},c:[["Taux d'occupation des salles","Belegungsquote der Säle"],["Recettes de location","Mieteinnahmen"],["5 indicateurs sur 6 dans l'objectif","5 von 6 Kennzahlen im Ziel"]],p:{fr:"Tableau joint au dossier du conseil d'administration.",de:"Tabelle zu den Unterlagen des Verwaltungsrats."}}}};
+ t5:{s:"ok",st:{fr:"Calculés",de:"Berechnet"},c:[["Taux d'occupation des salles","Belegungsquote der Säle"],["Recettes de location","Mieteinnahmen"],["5 indicateurs sur 6 dans l'objectif","5 von 6 Kennzahlen im Ziel"]],p:{fr:"Tableau joint au dossier du conseil d'administration.",de:"Tabelle zu den Unterlagen des Verwaltungsrats."}}},
+19:{t1:{s:"ok",st:{fr:"Prêtes",de:"Bereit"},c:[["Ordre du jour et note de synthèse","Tagesordnung und Synthesevermerk"],["Une proposition de décision par point","Ein Beschlussvorschlag je Punkt"],["Statuts coordonnés en annexe","Koordinierte Statuten als Anlage"]],p:{fr:"Convocations envoyées aux 24 communes, pour que chaque conseil communal puisse délibérer avant l'assemblée.",de:"Einladungen an die 24 Gemeinden, damit jeder Gemeinderat vor der Versammlung Stellung nehmen kann."},go:{fr:"Envoyer les convocations",de:"Einladungen senden"}},
+ t2:{s:"half",st:{fr:"1 relevé manque",de:"1 Aufstellung fehlt"},c:[["Décisions du comité reprises","Ausschussbeschlüsse übernommen"],["Montants repris de la comptabilité","Beträge aus der Buchhaltung"],["Présences du 4e trimestre au conseil d'administration","Anwesenheiten im Verwaltungsrat, 4. Quartal",1]],p:{fr:"Demande au service juridique, pour compléter le rapport avant le comité de jeudi.",de:"Anfrage an den Rechtsdienst, um den Bericht vor dem Ausschuss am Donnerstag zu ergänzen."},go:{fr:"Demander le relevé",de:"Aufstellung anfragen"}},
+ t3:{s:"ok",st:{fr:"Préparées",de:"Vorbereitet"},c:[["4 réponses tirées du plan stratégique","4 Antworten aus dem Strategieplan"],["Procès-verbaux du conseil d'administration consultés","Verwaltungsratsprotokolle eingesehen"],["2 questions sur un point confidentiel signalées","2 Fragen zu einem vertraulichen Punkt markiert",1]],p:{fr:"4 réponses envoyées après votre accord, 2 à voir avec la direction.",de:"4 Antworten nach Ihrer Zustimmung, 2 mit der Direktion klären."}},
+ t4:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Dates du chantier reprises de la commune","Baustellendaten von der Gemeinde übernommen"],["Point de collecte rue Neuve","Sammelpunkt Neustraße"],["Message en FR et en DE","Nachricht auf FR und DE"]],p:{fr:"Tournée modifiée et message envoyé à la commune pour ses habitants.",de:"Tour geändert und Nachricht an die Gemeinde für ihre Einwohner."}},
+ t5:{s:"ok",st:{fr:"Calculés",de:"Berechnet"},c:[["Tonnages et taux de tri 2026","Tonnagen und Sortierquote 2026"],["Coût par habitant","Kosten je Einwohner"],["7 objectifs sur 9 tenus","7 von 9 Zielen erreicht"]],p:{fr:"Note d'évaluation jointe au dossier du conseil d'administration.",de:"Bewertungsvermerk zu den Unterlagen des Verwaltungsrats."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["pfSub","askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -2636,6 +2643,113 @@ const PROF={
   [1,{fr:"Planning des clubs",de:"Belegungsplan der Vereine"},{fr:"Demandes croisées, conflits signalés",de:"Anfragen abgeglichen, Konflikte gemeldet"},{fr:"L'arbitrage",de:"Die Abwägung"}],
   [1,{fr:"Plan d'entreprise",de:"Unternehmensplan"},{fr:"Brouillon à partir du contrat de gestion",de:"Entwurf auf Basis des Geschäftsführungsvertrags"},{fr:"La stratégie",de:"Die Strategie"}],
   [3,{fr:"Clubs, locataires, conseil d'administration",de:"Vereine, Mieter, Verwaltungsrat"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+19:{
+ PM:{sigle:"IC",slug:"19-intercommunales",kpiV:[5,24,6,38],log0:{fr:"Nuit : 5 dossiers préparés, 24 convocations prêtes",de:"Nacht: 5 Akten vorbereitet, 24 Einladungen bereit"}},
+ t:{
+ fr:{wKicker:"Secrétaire générale de l'intercommunale",pfSub:"Intercommunale de collecte (fictive)",
+  wTitle:"Vous faites le lien entre 24 communes. Assemblées, conseil d'administration, conseillers : tout passe par vous.",
+  wText:"Convocations, notes de synthèse, questions des conseillers communaux, comités, plan stratégique : chaque décision engage des communes associées. Nous avons construit un espace qui prépare les documents, les réponses et les rapports. Les décisions restent celles des organes.",
+  imm:[
+   ["7 h 30. Les convocations de l'assemblée générale doivent partir vers 24 communes.",["24 communes"]],
+   ["Six conseillers communaux posent des questions sur le plan stratégique.",["Six conseillers"]],
+   ["À La Calamine, un chantier coupe une rue de collecte dès lundi.",["un chantier"]],
+   ["Et le comité de rémunération attend son rapport annuel.",["comité de rémunération"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Secrétariat général",
+  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Communes associées","convocations prêtes"],["Questions de conseillers","réponses préparées"],["E-mails triés","communes, administrateurs, services"]],
+  dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant du secrétariat",
+  tour:[
+   ["Votre matinée, déjà triée","5 dossiers préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Vérifié, prêt, à vous de valider","Chaque convocation contient l'ordre du jour, une note de synthèse et une proposition de décision par point. Appuyez sur « Envoyer les convocations »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite le Code de la démocratie locale."],
+   ["Les échéances sont suivies","Comité de rémunération, conseil d'administration, assemblée générale : rien ne se perd."],
+   ["Rien ne part sans vous","Chaque envoi passe par votre accord et reste au journal. Et nous nous branchons sur les outils de l'intercommunale et des communes."]],
+  validated:"Validé et envoyé après votre accord (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, entre deux réunions, sans y stocker de fichier."},
+ de:{wKicker:"Generalsekretärin der Interkommunale",pfSub:"Interkommunale für Abfallsammlung (fiktiv)",
+  wTitle:"Sie verbinden 24 Gemeinden. Generalversammlungen, Verwaltungsrat, Ratsmitglieder: Alles läuft über Sie.",
+  wText:"Einladungen, Synthesevermerke, Fragen von Gemeinderatsmitgliedern, Ausschüsse, Strategieplan: Jede Entscheidung betrifft die angeschlossenen Gemeinden. Wir haben eine Umgebung gebaut, die Unterlagen, Antworten und Berichte vorbereitet. Die Entscheidungen bleiben bei den Organen.",
+  imm:[
+   ["7:30 Uhr. Die Einladungen zur Generalversammlung müssen an 24 Gemeinden gehen.",["24 Gemeinden"]],
+   ["Sechs Gemeinderatsmitglieder stellen Fragen zum Strategieplan.",["Sechs Gemeinderatsmitglieder"]],
+   ["In Kelmis sperrt ab Montag eine Baustelle eine Sammelstraße.",["eine Baustelle"]],
+   ["Und der Vergütungsausschuss wartet auf seinen Jahresbericht.",["Vergütungsausschuss"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Generalsekretariat",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Angeschlossene Gemeinden","Einladungen bereit"],["Fragen von Ratsmitgliedern","Antworten vorbereitet"],["E-Mails sortiert","Gemeinden, Verwalter, Dienste"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Assistent des Sekretariats",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Akten über Nacht vorbereitet. Sie warten hier auf Ihre Zustimmung."],
+   ["Geprüft, fertig, Sie geben frei","Jede Einladung enthält die Tagesordnung, einen Synthesevermerk und einen Beschlussvorschlag je Punkt. Tippen Sie auf „Einladungen senden“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt den Kodex der lokalen Demokratie."],
+   ["Fristen im Blick","Vergütungsausschuss, Verwaltungsrat, Generalversammlung: Nichts geht verloren."],
+   ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Zustimmung und bleibt im Protokoll. Und wir docken an die Werkzeuge der Interkommunale und der Gemeinden an."]],
+  validated:"Nach Ihrer Zustimmung freigegeben und versendet (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, zwischen zwei Sitzungen, ohne dort Dateien zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : les décisions des organes, le dialogue avec les communes et la responsabilité des administrateurs.",de:"Was sich nicht ändert: die Entscheidungen der Organe, der Dialog mit den Gemeinden und die Verantwortung der Verwalter."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"assemblée générale",de:"Generalversammlung"}],t:{fr:"Assemblée générale extraordinaire · convocations",de:"Außerordentliche Generalversammlung · Einladungen"},
+   m:{fr:"24 communes · modification des statuts",de:"24 Gemeinden · Anpassung der Statuten"},
+   ai:{fr:"<b>Prêtes :</b> ordre du jour, note de synthèse et proposition de décision par point, statuts coordonnés en annexe. Une convocation par commune, pour le conseil communal et ses délégués.",de:"<b>Bereit:</b> Tagesordnung, Synthesevermerk und Beschlussvorschlag je Punkt, koordinierte Statuten als Anlage. Eine Einladung je Gemeinde, für den Gemeinderat und seine Delegierten."},main:true},
+  {id:"t2",chip:["warn",{fr:"rémunération",de:"Vergütung"}],t:{fr:"Rapport de rémunération 2026 · comité",de:"Vergütungsbericht 2026 · Ausschuss"},
+   m:{fr:"Jeudi · 1 relevé manque",de:"Donnerstag · 1 Aufstellung fehlt"},
+   ai:{fr:"<b>Brouillon prêt</b> à partir des décisions du comité et de la comptabilité. Il manque le relevé des présences du 4e trimestre au conseil d'administration. Demande rédigée.",de:"<b>Entwurf bereit</b> auf Basis der Ausschussbeschlüsse und der Buchhaltung. Es fehlt die Anwesenheitsliste des Verwaltungsrats für das 4. Quartal. Anfrage verfasst."}},
+  {id:"t3",chip:["pri",{fr:"conseillers",de:"Ratsmitglieder"}],t:{fr:"Questions de conseillers communaux · 6",de:"Fragen aus den Gemeinderäten · 6"},
+   m:{fr:"Plan stratégique et tarifs 2027",de:"Strategieplan und Tarife 2027"},
+   ai:{fr:"<b>Réponses préparées</b> à partir du plan stratégique et des procès-verbaux du conseil d'administration. 2 touchent un point confidentiel : à voir avec la direction.",de:"<b>Antworten vorbereitet</b> auf Basis des Strategieplans und der Verwaltungsratsprotokolle. 2 betreffen einen vertraulichen Punkt: mit der Direktion klären."}},
+  {id:"t4",chip:["ok",{fr:"collectes",de:"Sammlung"}],t:{fr:"La Calamine · collecte pendant le chantier",de:"Kelmis · Sammlung während der Baustelle"},
+   m:{fr:"Rue de l'Église · 3 semaines dès lundi",de:"Kirchstraße · 3 Wochen ab Montag"},
+   ai:{fr:"<b>Prêt :</b> point de collecte rue Neuve, tournée adaptée et message pour la commune, en FR et en DE.",de:"<b>Bereit:</b> Sammelpunkt Neustraße, angepasste Tour und Nachricht für die Gemeinde, auf FR und DE."}},
+  {id:"t5",chip:["ok",{fr:"plan stratégique",de:"Strategieplan"}],t:{fr:"Plan stratégique · évaluation annuelle",de:"Strategieplan · jährliche Bewertung"},
+   m:{fr:"Pour le conseil d'administration",de:"Für den Verwaltungsrat"},
+   ai:{fr:"<b>Indicateurs calculés :</b> tonnages, taux de tri, coûts par habitant. 7 objectifs sur 9 tenus. Note prête.",de:"<b>Kennzahlen berechnet:</b> Tonnagen, Sortierquote, Kosten je Einwohner. 7 von 9 Zielen erreicht. Vermerk bereit."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Comité de rémunération",de:"Vergütungsausschuss"},s:{fr:"1 relevé attendu",de:"1 Aufstellung ausstehend"}},
+  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"La Calamine · collecte déviée",de:"Kelmis · Sammlung umgeleitet"},s:{fr:"Tournée adaptée",de:"Tour angepasst"}},
+  {c:"",d:{fr:"J-15",de:"T-15"},t:{fr:"Conseil d'administration · plan stratégique",de:"Verwaltungsrat · Strategieplan"},s:{fr:"Évaluation prête",de:"Bewertung bereit"}},
+  {c:"",d:{fr:"J-36",de:"T-36"},t:{fr:"Assemblée générale extraordinaire",de:"Außerordentliche Generalversammlung"},s:{fr:"Convocations prêtes",de:"Einladungen bereit"}}],
+ RDV:[["Mar",{fr:"Chefs d'équipe de collecte",de:"Teamleiter der Sammlung"},"ok",{fr:"tournées du mois jointes",de:"Touren des Monats beigefügt"}],
+  ["Mer",{fr:"Directeur général de La Calamine",de:"Generaldirektor von Kelmis"},"ok",{fr:"plan de collecte déviée",de:"Plan der umgeleiteten Sammlung"}],
+  ["Jeu",{fr:"Comité de rémunération",de:"Vergütungsausschuss"},"warn",{fr:"1 relevé attendu",de:"1 Aufstellung ausstehend"}],
+  ["Ven",{fr:"Conseil communal d'une commune associée",de:"Gemeinderat einer angeschlossenen Gemeinde"},"ok",{fr:"présentation du plan prête",de:"Präsentation des Plans bereit"}],
+  ["Lun",{fr:"Collecte déviée · premier jour",de:"Umgeleitete Sammlung · erster Tag"},"ok",{fr:"équipes prévenues",de:"Teams informiert"}]],
+ QA:[
+  {q:{fr:"Combien d'assemblées générales par an ?",de:"Wie viele Generalversammlungen pro Jahr?"},
+   a:{fr:"<p>Au moins <b>deux</b> : au premier semestre pour les <b>comptes annuels</b>, au second semestre pour le <b>plan stratégique</b> (adoption ou évaluation).</p><p>La convocation contient l'ordre du jour, une note de synthèse, une proposition de décision par point et les documents utiles. Un cinquième des associés peut faire ajouter un point.</p>",de:"<p>Mindestens <b>zwei</b>: im ersten Halbjahr für den <b>Jahresabschluss</b>, im zweiten Halbjahr für den <b>Strategieplan</b> (Annahme oder Bewertung).</p><p>Die Einladung enthält Tagesordnung, Synthesevermerk, Beschlussvorschlag je Punkt und die nötigen Unterlagen. Ein Fünftel der Gesellschafter kann einen Punkt hinzufügen lassen.</p>"},
+   s:{fr:"Source : CDLD, livre V, art. L1523-1 et suivants · UVCW (données de démonstration)",de:"Quelle: Kodex der lokalen Demokratie und der Dezentralisierung, Buch V, Art. L1523-1 ff. (Demo-Daten)"}},
+  {q:{fr:"Comment votent les délégués des communes ?",de:"Wie stimmen die Delegierten der Gemeinden ab?"},
+   a:{fr:"<p>Chaque commune désigne <b>5 délégués</b>, à la proportionnelle du conseil communal, dont au moins 3 de la majorité.</p><p>Si le conseil communal a délibéré sur l'ordre du jour, les délégués <b>rapportent la proportion des votes</b> du conseil. Sinon, chacun vote librement pour un cinquième des voix de la commune.</p>",de:"<p>Jede Gemeinde benennt <b>5 Delegierte</b>, im Verhältnis zur Zusammensetzung des Gemeinderats, davon mindestens 3 aus der Mehrheit.</p><p>Hat der Gemeinderat zur Tagesordnung Stellung genommen, geben die Delegierten <b>das Stimmverhältnis des Rates</b> wieder. Sonst stimmt jeder frei für ein Fünftel der Stimmen der Gemeinde.</p>"},
+   s:{fr:"Source : CDLD, art. L1523-11 et L1523-12 · UVCW (données de démonstration)",de:"Quelle: KDLD, Art. L1523-11 und L1523-12 (Demo-Daten)"}},
+  {q:{fr:"Comment est composé le conseil d'administration ?",de:"Wie setzt sich der Verwaltungsrat zusammen?"},
+   a:{fr:"<p>De <b>10 à 20 membres</b>, selon la population des communes associées : au plus 5 par tranche entamée de 50 000 habitants.</p><p>Les administrateurs communaux sont désignés à la <b>proportionnelle</b> (clé d'Hondt). S'y ajoutent un comité d'audit et un comité de rémunération.</p>",de:"<p><b>10 bis 20 Mitglieder</b>, je nach Einwohnerzahl der angeschlossenen Gemeinden: höchstens 5 je angefangene 50.000 Einwohner.</p><p>Die Verwalter der Gemeinden werden im <b>Verhältniswahlsystem</b> (D'Hondt) bestimmt. Dazu kommen ein Prüfungsausschuss und ein Vergütungsausschuss.</p>"},
+   s:{fr:"Source : CDLD, art. L1523-15 · UVCW (données de démonstration)",de:"Quelle: KDLD, Art. L1523-15 (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Agenda des organes, convocations, échanges avec les communes.",de:"Sitzungskalender, Einladungen, Austausch mit den Gemeinden."}},
+  {l:"c",n:"iA.Delib",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Délibérations des conseils communaux sur l'ordre du jour.",de:"Stellungnahmen der Gemeinderäte zur Tagesordnung."}},
+  {l:"e",n:{fr:"Registre des organes",de:"Register der Organe"},by:{fr:"outil de l'intercommunale",de:"Werkzeug der Interkommunale"},d:{fr:"Mandats, présences et procès-verbaux.",de:"Mandate, Anwesenheiten und Protokolle."}},
+  {l:"e",n:{fr:"Logiciel de collecte",de:"Sammelsoftware"},by:{fr:"selon l'intercommunale",de:"je nach Interkommunale"},d:{fr:"Tournées, tonnages et indicateurs du plan stratégique.",de:"Touren, Tonnagen und Kennzahlen des Strategieplans."}},
+  {l:"g",n:"WalOnMap",by:{fr:"Service public de Wallonie",de:"Öffentlicher Dienst der Wallonie"},d:{fr:"Cartes des tournées et des déviations.",de:"Karten der Touren und Umleitungen."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Avant la séance",de:"Vor der Sitzung"},d:{fr:"Ordre du jour, notes et procès-verbal précédent.",de:"Tagesordnung, Vermerke und letztes Protokoll."}},
+  {i:"var(--rose)",t:{fr:"Question d'une commune",de:"Frage einer Gemeinde"},d:{fr:"Réponse préparée, avec la source.",de:"Antwort vorbereitet, mit Quelle."}},
+  {i:"var(--jaune)",t:{fr:"Valider un envoi",de:"Versand freigeben"},d:{fr:"Convocation, réponse, note : valider, corriger, refuser.",de:"Einladung, Antwort, Vermerk: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--frais)",t:{fr:"Agenda du jour",de:"Tagesplan"},d:{fr:"Comités, conseils et rendez-vous, avec leur fiche.",de:"Ausschüsse, Räte und Termine, mit Kurzinfo."}},
+  {i:"var(--jaune)",t:{fr:"Assistant du secrétariat",de:"Assistent des Sekretariats"},d:{fr:"Code de la démocratie locale et statuts, avec la source.",de:"Kodex der lokalen Demokratie und Statuten, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun fichier stocké. Connexion via le compte de l'intercommunale.",de:"Keine Dateien gespeichert. Anmeldung über das Konto der Interkommunale."}}],
+ PHONE:{bar:{fr:"Vendredi · 19 h 10",de:"Freitag · 19:10"},hello:{fr:"Avant le conseil communal",de:"Vor der Gemeinderatssitzung"},
+  cards:[{b:{fr:"Présentation du plan",de:"Präsentation des Plans"},p:{fr:"8 diapositives · chiffres 2026",de:"8 Folien · Zahlen 2026"},btn:[[{fr:"Ouvrir",de:"Öffnen"},1]]},
+   {b:{fr:"Question d'un conseiller",de:"Frage eines Ratsmitglieds"},p:{fr:"Tarifs 2027 · réponse prête",de:"Tarife 2027 · Antwort bereit"},btn:[[{fr:"Envoyer",de:"Senden"},1],[{fr:"Lire",de:"Lesen"},0]]},
+   {b:{fr:"Collecte de lundi",de:"Sammlung am Montag"},p:{fr:"Équipes prévenues",de:"Teams informiert"},btn:[[{fr:"Voir",de:"Ansehen"},1]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Comment votent les délégués ? »",de:"„Wie stimmen die Delegierten ab?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Organes",de:"Organe"},{fr:"Agenda",de:"Termine"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Convocations aux communes",de:"Einladungen an die Gemeinden"},{fr:"Notes de synthèse et propositions de décision",de:"Synthesevermerke und Beschlussvorschläge"},{fr:"L'ordre du jour",de:"Die Tagesordnung"}],
+  [0,{fr:"Questions des conseillers",de:"Fragen der Ratsmitglieder"},{fr:"Réponses à partir des documents",de:"Antworten aus den Unterlagen"},{fr:"Ce qui est confidentiel",de:"Was vertraulich ist"}],
+  [0,{fr:"Rapports annuels",de:"Jahresberichte"},{fr:"Brouillons à partir des décisions et des chiffres",de:"Entwürfe aus Beschlüssen und Zahlen"},{fr:"La relecture",de:"Die Durchsicht"}],
+  [1,{fr:"Évaluation du plan stratégique",de:"Bewertung des Strategieplans"},{fr:"Indicateurs calculés",de:"Kennzahlen berechnet"},{fr:"L'analyse",de:"Die Analyse"}],
+  [1,{fr:"Information des communes",de:"Information der Gemeinden"},{fr:"Messages en FR et en DE",de:"Nachrichten auf FR und DE"},{fr:"Le contact",de:"Der Kontakt"}],
+  [3,{fr:"Organes, communes, administrateurs",de:"Organe, Gemeinden, Verwalter"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
