@@ -607,7 +607,9 @@ const SEC_P={
 15:{fr:{lead:"Les dossiers sociaux restent en Europe, dans une base propre au CPAS, séparée de celle de la commune. Rien ne part sans votre relecture.",flow:["Notes, pièces, Banque Carrefour","Espace de travail (UE, base du CPAS)","Relecture de l'assistante sociale","Comité spécial, personne aidée"],never:"Dossiers sociaux : jamais visibles par la commune, jamais utilisés pour entraîner un modèle. Chaque accès est journalisé.",role:"Droits par rôle : assistante sociale (ses dossiers), responsable du service social, conseillère en sécurité (journaux)"},
    de:{lead:"Sozialakten bleiben in Europa, in einer eigenen Datenbank des ÖSHZ, getrennt von der Gemeinde. Nichts geht ohne Ihre Durchsicht raus.",flow:["Notizen, Unterlagen, ZDSS","Arbeitsumgebung (EU, ÖSHZ-Datenbank)","Durchsicht der Sozialarbeiterin","Sonderausschuss, unterstützte Person"],never:"Sozialakten: nie für die Gemeinde sichtbar, nie zum Training eines Modells genutzt. Jeder Zugriff wird protokolliert.",role:"Rechte je Rolle: Sozialarbeiterin (eigene Akten), Leitung des Sozialdienstes, Sicherheitsberaterin (Protokolle)"}},
 16:{fr:{lead:"Le fichier des commerçants reste en Europe, dans une base dédiée à votre agence. Rien ne part sans votre accord.",flow:["Commerçants, partenaires, commune","Espace de travail (UE, base dédiée)","Accord de l'agente ADL","Commerçants, Région, partenaires"],never:"Coordonnées des commerçants : utilisées pour les informer, jamais revendues ni réutilisées à d'autres fins.",role:"Droits par rôle : agents ADL, conseil d'administration (lecture des rapports)"},
-   de:{lead:"Die Kartei der Geschäftsleute bleibt in Europa, in einer eigenen Datenbank für Ihre Agentur. Nichts geht ohne Ihre Zustimmung raus.",flow:["Geschäftsleute, Partner, Gemeinde","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der ADL","Geschäftsleute, Region, Partner"],never:"Kontaktdaten der Geschäftsleute: zur Information genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: ADL-Mitarbeitende, Verwaltungsrat (Berichte lesen)"}}};
+   de:{lead:"Die Kartei der Geschäftsleute bleibt in Europa, in einer eigenen Datenbank für Ihre Agentur. Nichts geht ohne Ihre Zustimmung raus.",flow:["Geschäftsleute, Partner, Gemeinde","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der ADL","Geschäftsleute, Region, Partner"],never:"Kontaktdaten der Geschäftsleute: zur Information genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: ADL-Mitarbeitende, Verwaltungsrat (Berichte lesen)"}},
+17:{fr:{lead:"Les demandes des visiteurs et les réservations de groupes restent en Europe, dans une base dédiée à votre office. Rien n'est publié sans votre accord.",flow:["Visiteurs, hébergeurs, services","Espace de travail (UE, base dédiée)","Accord de l'office du tourisme","Site, réseaux, visiteurs"],never:"Coordonnées des visiteurs : utilisées pour leur répondre, jamais revendues ni réutilisées à d'autres fins.",role:"Droits par rôle : équipe de l'office, bénévoles (lecture de l'agenda)"},
+   de:{lead:"Anfragen von Gästen und Gruppenbuchungen bleiben in Europa, in einer eigenen Datenbank für Ihre Tourist-Info. Nichts wird ohne Ihre Zustimmung veröffentlicht.",flow:["Gäste, Gastgeber, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der Tourist-Info","Website, Netzwerke, Gäste"],never:"Kontaktdaten der Gäste: zur Antwort genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: Team der Tourist-Info, Ehrenamtliche (Kalender lesen)"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -739,7 +741,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 chiffre manque",de:"1 Zahl fehlt"},c:[["Actions de l'année reprises des fiches-projets","Jahresaktionen aus den Projektblättern übernommen"],["Partenaires et budgets à jour","Partner und Budgets aktuell"],["Fréquentation du marché hebdomadaire pas encore reçue","Besucherzahl des Wochenmarkts fehlt noch",1]],p:{fr:"Demande au placier du marché, pour compléter le rapport avant le conseil d'administration.",de:"Anfrage an den Marktmeister, um den Bericht vor dem Verwaltungsrat zu ergänzen."},go:{fr:"Demander le chiffre",de:"Zahl anfragen"}},
  t3:{s:"ok",st:{fr:"Croisé",de:"Abgeglichen"},c:[["9 cellules vides, fiches à jour","9 Leerstände, Steckbriefe aktuell"],["3 cellules correspondent aux 2 projets","3 Ladenlokale passen zu den 2 Projekten"],["Contacts des propriétaires prêts","Eigentümerkontakte bereit"]],p:{fr:"Fiches envoyées aux 2 porteurs de projet, visites proposées.",de:"Steckbriefe an die 2 Projektträger, Besichtigungen vorgeschlagen."}},
  t4:{s:"ok",st:{fr:"Vérifiés",de:"Geprüft"},c:[["Conditions et dates limites","Bedingungen und Fristen"],["Pièces à fournir listées","Erforderliche Unterlagen aufgelistet"],["1 appel correspond au plan d'action","1 Aufruf passt zum Aktionsplan"]],p:{fr:"Note pour le conseil d'administration : répondre ou non, avec le calendrier.",de:"Vermerk für den Verwaltungsrat: bewerben oder nicht, mit Zeitplan."}},
- t5:{s:"ok",st:{fr:"Prêts",de:"Bereit"},c:[["Ordre du jour","Tagesordnung"],["Procès-verbal de la dernière séance","Protokoll der letzten Sitzung"],["Note sur le rapport d'activités","Vermerk zum Tätigkeitsbericht"]],p:{fr:"Documents envoyés aux administrateurs après votre accord.",de:"Unterlagen nach Ihrer Zustimmung an die Verwaltungsratsmitglieder."}}}};
+ t5:{s:"ok",st:{fr:"Prêts",de:"Bereit"},c:[["Ordre du jour","Tagesordnung"],["Procès-verbal de la dernière séance","Protokoll der letzten Sitzung"],["Note sur le rapport d'activités","Vermerk zum Tätigkeitsbericht"]],p:{fr:"Documents envoyés aux administrateurs après votre accord.",de:"Unterlagen nach Ihrer Zustimmung an die Verwaltungsratsmitglieder."}}},
+17:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Parcours et horaire du comité des fêtes","Strecke und Zeitplan des Festkomitees"],["Rues fermées et parkings repris de l'arrêté","Gesperrte Straßen und Parkplätze aus dem Erlass"],["Texte en français, allemand et néerlandais","Text auf Französisch, Deutsch und Niederländisch"]],p:{fr:"Infos publiées sur l'agenda du site et sur les réseaux de l'office.",de:"Infos im Veranstaltungskalender der Website und in den Netzwerken der Tourist-Info."},go:{fr:"Publier les infos visiteurs",de:"Besucherinfos veröffentlichen"}},
+ t2:{s:"half",st:{fr:"1 date manque",de:"1 Datum fehlt"},c:[["Actions reprises de la convention 2026","Aktionen aus der Vereinbarung 2026 übernommen"],["Ouvertures du bureau et événements à jour","Öffnungszeiten und Veranstaltungen aktuell"],["Date de la balade gourmande pas encore fixée","Datum der Genusswanderung noch offen",1]],p:{fr:"Demande au comité des fêtes, pour compléter le programme avant la réunion de mercredi.",de:"Anfrage an das Festkomitee, um das Programm vor dem Treffen am Mittwoch zu ergänzen."},go:{fr:"Demander la date",de:"Datum anfragen"}},
+ t3:{s:"ok",st:{fr:"Adapté",de:"Angepasst"},c:[["Déviation par la rue Neuve, comme le service travaux","Umleitung über die Neustraße, wie das Bauamt"],["Carte de la balade mise à jour","Karte der Wanderung aktualisiert"],["Message aux 2 groupes de février","Nachricht an die 2 Gruppen im Februar"]],p:{fr:"Carte publiée et message envoyé aux 2 groupes après votre accord.",de:"Karte veröffentlicht und Nachricht an die 2 Gruppen nach Ihrer Zustimmung."}},
+ t4:{s:"ok",st:{fr:"Rédigées",de:"Verfasst"},c:[["Réponse dans la langue du visiteur","Antwort in der Sprache des Gastes"],["Liens vers les brochures et l'agenda","Links zu Broschüren und Kalender"],["6 envois postaux listés","6 Postsendungen aufgelistet"]],p:{fr:"34 réponses envoyées depuis la boîte de l'office, étiquettes prêtes pour la poste.",de:"34 Antworten aus dem Postfach der Tourist-Info, Etiketten für die Post bereit."}},
+ t5:{s:"ok",st:{fr:"Vérifiés",de:"Geprüft"},c:[["3 hébergements enregistrés","3 Unterkünfte registriert"],["Fiches en FR, DE et NL","Steckbriefe auf FR, DE und NL"],["Photos fournies par les hébergeurs","Fotos von den Gastgebern"]],p:{fr:"Fiches ajoutées au guide et à la base de données touristique.",de:"Steckbriefe ins Verzeichnis und in die touristische Datenbank aufgenommen."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["pfSub","askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -2408,6 +2415,113 @@ const PROF={
   [1,{fr:"Cellules vides",de:"Leerstand"},{fr:"Fiches à jour, croisement avec les demandes",de:"Steckbriefe aktuell, Abgleich mit Anfragen"},{fr:"La mise en relation",de:"Das Zusammenbringen"}],
   [1,{fr:"Conseil d'administration",de:"Verwaltungsrat"},{fr:"Ordre du jour et procès-verbal préparés",de:"Tagesordnung und Protokoll vorbereitet"},{fr:"L'animation",de:"Die Moderation"}],
   [3,{fr:"Terrain, confiance, partenariat",de:"Präsenz vor Ort, Vertrauen, Partnerschaft"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+17:{
+ PM:{sigle:"OT",slug:"17-office-tourisme",kpiV:[5,34,12,41],log0:{fr:"Nuit : 5 dossiers préparés, 34 réponses aux visiteurs rédigées",de:"Nacht: 5 Akten vorbereitet, 34 Antworten an Gäste verfasst"}},
+ t:{
+ fr:{wKicker:"Responsable de l'office du tourisme",
+  wTitle:"Vous donnez envie de venir. Visiteurs, groupes, hébergeurs, événements : tout passe par votre bureau.",
+  wText:"Demandes en trois langues, agenda des événements, balades, guide des hébergements, partenariat avec la maison du tourisme : souvent avec une petite équipe et des bénévoles. Nous avons construit un espace qui prépare les réponses, les infos pratiques et les fiches. L'accueil et le conseil restent les vôtres.",
+  imm:[
+   ["7 h 30. Dans douze jours, le cortège du carnaval. Les visiteurs demandent déjà où se garer.",["cortège du carnaval"]],
+   ["Lundi, la rue de l'Église ferme pour trois semaines. Votre balade du patrimoine passe par là.",["rue de l'Église"]],
+   ["34 demandes de visiteurs attendent, en français, en allemand et en néerlandais.",["34 demandes"]],
+   ["Et la convention avec la maison du tourisme attend encore une date.",["maison du tourisme"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Office du tourisme",
+  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Demandes de visiteurs","réponses prêtes en FR, DE et NL"],["Événements","à l'agenda de février"],["Hébergements","dans votre guide"]],
+  dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant de l'office",
+  tour:[
+   ["Votre matinée, déjà triée","5 dossiers préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Vérifié, prêt, à vous de valider","Les infos du cortège reprennent l'horaire du comité des fêtes et les rues fermées par l'arrêté, en FR, DE et NL. Appuyez sur « Publier les infos visiteurs »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite le Code wallon du tourisme."],
+   ["Les échéances sont suivies","Cortège, chantier, groupes réservés, convention : rien ne se perd."],
+   ["Rien ne part sans vous","Chaque publication passe par votre accord et reste au journal. Et nous nous branchons sur les outils de la commune."]],
+  validated:"Validé et publié après votre accord (en démo : rien n'est publié). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, sur la balade ou pendant un événement, sans y stocker de fichier."},
+ de:{wKicker:"Leiterin der Tourist-Info",
+  wTitle:"Sie machen Lust aufs Kommen. Gäste, Gruppen, Gastgeber, Veranstaltungen: Alles läuft über Ihr Büro.",
+  wText:"Anfragen in drei Sprachen, Veranstaltungskalender, Wanderungen, Gastgeberverzeichnis, Zusammenarbeit mit der Tourismusagentur: oft mit einem kleinen Team und Ehrenamtlichen. Wir haben eine Umgebung gebaut, die Antworten, praktische Infos und Steckbriefe vorbereitet. Empfang und Beratung bleiben Ihre.",
+  imm:[
+   ["7:30 Uhr. In zwölf Tagen ist der Karnevalsumzug. Die Gäste fragen schon, wo sie parken können.",["Karnevalsumzug"]],
+   ["Montag wird die Kirchstraße für drei Wochen gesperrt. Ihre Kulturerbe-Wanderung führt dort entlang.",["Kirchstraße"]],
+   ["34 Anfragen von Gästen warten, auf Französisch, Deutsch und Niederländisch.",["34 Anfragen"]],
+   ["Und die Vereinbarung mit der Tourismusagentur wartet noch auf ein Datum.",["Tourismusagentur"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Tourist-Info",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Anfragen von Gästen","Antworten auf FR, DE und NL bereit"],["Veranstaltungen","im Februar-Kalender"],["Unterkünfte","in Ihrem Verzeichnis"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Assistent der Tourist-Info",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Akten über Nacht vorbereitet. Sie warten hier auf Ihre Zustimmung."],
+   ["Geprüft, fertig, Sie geben frei","Die Infos zum Umzug übernehmen den Zeitplan des Festkomitees und die gesperrten Straßen aus dem Erlass, auf FR, DE und NL. Tippen Sie auf „Besucherinfos veröffentlichen“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt die Quelle."],
+   ["Fristen im Blick","Umzug, Baustelle, gebuchte Gruppen, Vereinbarung: Nichts geht verloren."],
+   ["Nichts geht ohne Sie raus","Jede Veröffentlichung läuft über Ihre Zustimmung und bleibt im Protokoll. Und wir docken an die Werkzeuge der Gemeinde an."]],
+  validated:"Nach Ihrer Zustimmung freigegeben und veröffentlicht (in der Demo wird nichts veröffentlicht). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, auf der Wanderroute oder bei einer Veranstaltung, ohne dort Dateien zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : l'accueil au comptoir, le conseil personnalisé et la connaissance du terrain.",de:"Was sich nicht ändert: der Empfang am Schalter, die persönliche Beratung und die Ortskenntnis."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"carnaval",de:"Karneval"}],t:{fr:"Cortège du carnaval · infos pratiques pour les visiteurs",de:"Karnevalsumzug · praktische Infos für Gäste"},
+   m:{fr:"Dimanche 7 février, départ 14 h · FR, DE, NL",de:"Sonntag, 7. Februar, Start 14 Uhr · FR, DE, NL"},
+   ai:{fr:"<b>Prêt :</b> parcours et horaire du comité des fêtes, rues fermées et parkings repris de l'arrêté du bourgmestre. Texte en français, allemand et néerlandais, pour le site et les réseaux.",de:"<b>Bereit:</b> Strecke und Zeitplan des Festkomitees, gesperrte Straßen und Parkplätze aus dem Erlass des Bürgermeisters übernommen. Text auf Französisch, Deutsch und Niederländisch, für Website und soziale Netzwerke."},main:true},
+  {id:"t2",chip:["warn",{fr:"convention",de:"Vereinbarung"}],t:{fr:"Actions 2027 avec la maison du tourisme · convention",de:"Aktionen 2027 mit der Tourismusagentur · Vereinbarung"},
+   m:{fr:"Programme de l'année · 1 date manque",de:"Jahresprogramm · 1 Datum fehlt"},
+   ai:{fr:"<b>Brouillon prêt</b> à partir de la convention 2026 et de vos notes. Il manque la date de la balade gourmande, à fixer avec le comité des fêtes. Demande rédigée.",de:"<b>Entwurf bereit</b> auf Basis der Vereinbarung 2026 und Ihrer Notizen. Es fehlt das Datum der Genusswanderung, mit dem Festkomitee festzulegen. Anfrage verfasst."}},
+  {id:"t3",chip:["pri",{fr:"balade",de:"Wanderung"}],t:{fr:"Chantier rue de l'Église · balade du patrimoine",de:"Baustelle Kirchstraße · Kulturerbe-Wanderung"},
+   m:{fr:"3 semaines dès lundi · 2 groupes réservés",de:"3 Wochen ab Montag · 2 gebuchte Gruppen"},
+   ai:{fr:"<b>Itinéraire adapté :</b> passage par la rue Neuve, comme la déviation du service travaux. Carte et message aux 2 groupes de février prêts.",de:"<b>Route angepasst:</b> über die Neustraße, wie die Umleitung des Bauamts. Karte und Nachricht an die 2 Gruppen im Februar bereit."}},
+  {id:"t4",chip:["ok",{fr:"visiteurs",de:"Gäste"}],t:{fr:"Demandes de visiteurs · 34 réponses",de:"Anfragen von Gästen · 34 Antworten"},
+   m:{fr:"Brochures, hébergements, carnaval · FR, DE, NL",de:"Broschüren, Unterkünfte, Karneval · FR, DE, NL"},
+   ai:{fr:"<b>Rédigées</b> dans la langue de chaque visiteur, à partir de votre documentation. 6 demandent un envoi de brochures par la poste.",de:"<b>Verfasst</b> in der Sprache jedes Gastes, auf Basis Ihrer Unterlagen. 6 möchten Broschüren per Post."}},
+  {id:"t5",chip:["ok",{fr:"hébergements",de:"Unterkünfte"}],t:{fr:"Guide des hébergements · 3 nouveaux",de:"Gastgeberverzeichnis · 3 neue"},
+   m:{fr:"2 gîtes et 1 chambre d'hôtes",de:"2 Ferienwohnungen und 1 Gästezimmer"},
+   ai:{fr:"<b>Vérifiés :</b> les 3 sont enregistrés. Fiches rédigées en FR, DE et NL à partir des informations des hébergeurs.",de:"<b>Geprüft:</b> Alle 3 sind registriert. Steckbriefe auf FR, DE und NL aus den Angaben der Gastgeber verfasst."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-6",de:"T-6"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Balade adaptée",de:"Wanderung angepasst"}},
+  {c:"w",d:{fr:"J-12",de:"T-12"},t:{fr:"Cortège du carnaval",de:"Karnevalsumzug"},s:{fr:"Infos visiteurs prêtes",de:"Besucherinfos bereit"}},
+  {c:"",d:{fr:"J-17",de:"T-17"},t:{fr:"Groupe réservé · balade du patrimoine",de:"Gebuchte Gruppe · Kulturerbe-Wanderung"},s:{fr:"Nouvel itinéraire prêt",de:"Neue Route bereit"}},
+  {c:"",d:{fr:"J-34",de:"T-34"},t:{fr:"Convention 2027 · maison du tourisme",de:"Vereinbarung 2027 · Tourismusagentur"},s:{fr:"1 date attendue",de:"1 Datum ausstehend"}}],
+ RDV:[["Mar",{fr:"Comité des fêtes · carnaval",de:"Festkomitee · Karneval"},"ok",{fr:"plan du cortège joint",de:"Umzugsplan beigefügt"}],
+  ["Mer",{fr:"Maison du tourisme · réunion des offices",de:"Tourismusagentur · Treffen der Tourist-Infos"},"warn",{fr:"1 date à fixer",de:"1 Datum festzulegen"}],
+  ["Jeu",{fr:"Service travaux · balade et chantier",de:"Bauamt · Wanderung und Baustelle"},"ok",{fr:"itinéraire proposé",de:"Route vorgeschlagen"}],
+  ["Ven",{fr:"Nouveau gîte · visite",de:"Neue Ferienwohnung · Besuch"},"ok",{fr:"enregistrement vérifié",de:"Registrierung geprüft"}],
+  ["Sam",{fr:"Bureau d'accueil ouvert · 10 h à 16 h",de:"Tourist-Info geöffnet · 10 bis 16 Uhr"},"ok",{fr:"réponses types prêtes",de:"Musterantworten bereit"}]],
+ QA:[
+  {q:{fr:"Que faut-il pour garder la certification de l'office ?",de:"Was braucht eine Tourist-Info für ihre Anerkennung?"},
+   a:{fr:"<ul><li>Ouvrir au moins <b>100 jours par an</b>, de préférence le week-end et pendant les vacances scolaires, avec des horaires annoncés à l'avance.</li><li>Une <b>convention de partenariat</b> avec la maison du tourisme, validée par Tourisme Wallonie.</li><li>Une documentation touristique locale, et signaler tout changement de statut dans les <b>3 mois</b>.</li></ul><p>En Communauté germanophone, le tourisme relève de la Communauté : ces règles wallonnes ne s'y appliquent pas.</p>",de:"<p>In der Deutschsprachigen Gemeinschaft ist der Tourismus <b>Zuständigkeit der Gemeinschaft</b>. Die Regeln des Wallonischen Gesetzbuchs gelten dort nicht.</p><p>Zum Vergleich in der Wallonie: mindestens <b>100 Öffnungstage pro Jahr</b>, eine <b>Partnerschaftsvereinbarung</b> mit dem regionalen Tourismusverband und Meldung jeder Statusänderung binnen <b>3 Monaten</b>.</p>"},
+   s:{fr:"Source : Code wallon du tourisme (décret du 08/02/2024), art. D.III.7 et D.III.8 · UVCW (données de démonstration)",de:"Quelle: Wallonisches Tourismusgesetzbuch (Dekret vom 08.02.2024), Art. D.III.7 und D.III.8 (Demo-Daten)"}},
+  {q:{fr:"Peut-on mettre un gîte non enregistré dans notre guide ?",de:"Darf eine nicht registrierte Unterkunft ins Verzeichnis?"},
+   a:{fr:"<p>Mieux vaut pas. Tout hébergement touristique doit être <b>enregistré</b> auprès de Tourisme Wallonie, avec une attestation de sécurité-incendie délivrée par le bourgmestre (ou un contrôle simplifié sous 10 personnes).</p><p>Exploiter sans enregistrement est une infraction : amende administrative de <b>400 à 40 000 €</b>. En Communauté germanophone, l'enregistrement se fait auprès de la Communauté.</p>",de:"<p>Besser nicht. Touristische Unterkünfte in Ostbelgien müssen bei der <b>Deutschsprachigen Gemeinschaft registriert</b> sein.</p><p>In der Wallonie gilt dasselbe bei Tourisme Wallonie, mit Brandschutzbescheinigung des Bürgermeisters. Ohne Registrierung drohen dort <b>400 bis 40.000 €</b> Verwaltungsstrafe.</p>"},
+   s:{fr:"Source : Code wallon du tourisme, art. D.III.21, D.III.72 et D.V.7 · UVCW (données de démonstration)",de:"Quelle: Verfahren der DG zur Registrierung touristischer Unterkünfte · Wallonisches Tourismusgesetzbuch, Art. D.III.21 (Demo-Daten)"}},
+  {q:{fr:"Office du tourisme ou maison du tourisme : quelle différence ?",de:"Tourist-Info oder Tourismusagentur: Was ist der Unterschied?"},
+   a:{fr:"<p>L'<b>office du tourisme</b> est un service communal ou une ASBL, pour au moins une commune.</p><p>La <b>maison du tourisme</b> est une ASBL qui couvre au moins <b>4 communes</b>, avec 20 à 40 % de membres privés, et un contrat-programme de 3 ans avec la Wallonie.</p><p>Le nom « syndicat d'initiative » a disparu avec la réforme entrée en vigueur le 1<sup>er</sup> juillet 2025.</p>",de:"<p>Die <b>Tourist-Info</b> arbeitet vor Ort, für eine Gemeinde, als Gemeindedienst oder VoG.</p><p>Die <b>Tourismusagentur Ostbelgien</b> ist eine VoG für die ganze Ferienregion: Werbung, Messen, Produktentwicklung und gemeindeübergreifende Projekte. Sie versorgt auch die lokalen Tourist-Infos.</p>"},
+   s:{fr:"Source : Code wallon du tourisme, art. D.III.4 et D.III.7 · UVCW (données de démonstration)",de:"Quelle: Tourismusagentur Ostbelgien, ostbelgien.eu (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Boîte de l'office, agenda, réservations de groupes.",de:"Postfach der Tourist-Info, Kalender, Gruppenbuchungen."}},
+  {l:"c",n:"iA.Smartweb",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Agenda des événements sur le site de la commune.",de:"Veranstaltungskalender auf der Gemeindewebsite."}},
+  {l:"e",n:{fr:"Base de données touristique",de:"Touristische Datenbank"},by:{fr:"Pivot (Tourisme Wallonie), ou la base de la TAO",de:"Datenbank der TAO, oder Pivot (Tourisme Wallonie)"},d:{fr:"Hébergements, attractions et événements, mis à jour une fois.",de:"Unterkünfte, Sehenswürdigkeiten und Veranstaltungen, einmal gepflegt."}},
+  {l:"e",n:{fr:"Réseaux sociaux et newsletter",de:"Soziale Netzwerke und Newsletter"},by:{fr:"selon l'office",de:"je nach Tourist-Info"},d:{fr:"Publications préparées en FR, DE et NL, publiées après accord.",de:"Beiträge auf FR, DE und NL vorbereitet, nach Zustimmung veröffentlicht."}},
+  {l:"g",n:"WalOnMap",by:{fr:"Service public de Wallonie",de:"Öffentlicher Dienst der Wallonie"},d:{fr:"Cartes des balades et des déviations.",de:"Karten der Wanderungen und Umleitungen."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Sur la balade",de:"Auf der Route"},d:{fr:"Photo et note : la fiche de l'étape est mise à jour.",de:"Foto und Notiz: Der Steckbrief der Etappe wird aktualisiert."}},
+  {i:"var(--rose)",t:{fr:"Pendant l'événement",de:"Bei der Veranstaltung"},d:{fr:"Infos pratiques à jour, prêtes à partager.",de:"Praktische Infos aktuell, bereit zum Teilen."}},
+  {i:"var(--jaune)",t:{fr:"Valider une publication",de:"Beitrag freigeben"},d:{fr:"Agenda, réseaux, réponse à un visiteur : valider, corriger, refuser.",de:"Kalender, Netzwerke, Antwort an einen Gast: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--frais)",t:{fr:"Agenda du jour",de:"Tagesplan"},d:{fr:"Groupes, visites et réunions, avec leur fiche.",de:"Gruppen, Besuche und Sitzungen, mit Kurzinfo."}},
+  {i:"var(--jaune)",t:{fr:"Assistant de l'office",de:"Assistent der Tourist-Info"},d:{fr:"Règles, hébergements et documentation, avec la source.",de:"Regeln, Unterkünfte und Unterlagen, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun fichier stocké. Connexion via le compte de l'office.",de:"Keine Dateien gespeichert. Anmeldung über das Konto der Tourist-Info."}}],
+ PHONE:{bar:{fr:"Jeudi · 10 h 15",de:"Donnerstag · 10:15"},hello:{fr:"Repérage de la balade",de:"Erkundung der Route"},
+  cards:[{b:{fr:"Étape rue Neuve",de:"Etappe Neustraße"},p:{fr:"Nouvel itinéraire, photo à ajouter",de:"Neue Route, Foto fehlt"},btn:[[{fr:"Ajouter",de:"Hinzufügen"},1]]},
+   {b:{fr:"Infos du cortège",de:"Infos zum Umzug"},p:{fr:"Prêtes · FR, DE, NL",de:"Bereit · FR, DE, NL"},btn:[[{fr:"Publier",de:"Veröffentlichen"},1],[{fr:"Lire",de:"Lesen"},0]]},
+   {b:{fr:"Groupe du 12 février",de:"Gruppe am 12. Februar"},p:{fr:"Nouvel itinéraire à envoyer",de:"Neue Route zu senden"},btn:[[{fr:"Envoyer",de:"Senden"},1]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Ce gîte est-il enregistré ? »",de:"„Ist diese Unterkunft registriert?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Visiteurs",de:"Gäste"},{fr:"Agenda",de:"Termine"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Répondre aux visiteurs",de:"Gästen antworten"},{fr:"Réponses rédigées dans leur langue",de:"Antworten in ihrer Sprache verfasst"},{fr:"Le conseil",de:"Die Beratung"}],
+  [0,{fr:"Infos pratiques des événements",de:"Praktische Infos zu Veranstaltungen"},{fr:"Reprises des services et traduites",de:"Aus den Diensten übernommen und übersetzt"},{fr:"Le ton",de:"Der Ton"}],
+  [0,{fr:"Guide des hébergements",de:"Gastgeberverzeichnis"},{fr:"Fiches en trois langues, enregistrement vérifié",de:"Steckbriefe in drei Sprachen, Registrierung geprüft"},{fr:"La visite",de:"Der Besuch"}],
+  [1,{fr:"Balades et itinéraires",de:"Wanderungen und Routen"},{fr:"Cartes adaptées aux chantiers",de:"Karten an Baustellen angepasst"},{fr:"Le repérage",de:"Die Erkundung"}],
+  [1,{fr:"Convention avec la maison du tourisme",de:"Vereinbarung mit der Tourismusagentur"},{fr:"Brouillon à partir de l'année passée",de:"Entwurf auf Basis des Vorjahres"},{fr:"Les choix",de:"Die Entscheidungen"}],
+  [3,{fr:"Accueil, conseil, terrain",de:"Empfang, Beratung, Ortskenntnis"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
@@ -2501,7 +2615,7 @@ function askPanel(){
 function dlPanel(){
  return `<div class="panel" id="p-dl"><h2>${t("dlTitle")}</h2>${DEADL.map(x=>`<div class="deadline"><span class="d ${x.c}">${L(x.d)}</span><div class="x"><b>${L(x.t)}</b><small>${L(x.s)}</small></div><button class="btn" data-edit="1">${t("validate").split(" ")[0]}</button></div>`).join("")}</div>`;}
 function rdvPanel(){
- return `<div class="panel"><h2>${t("rdvTitle")}</h2>${RDV.map(r=>`<div class="rdv"><time>${r[0]}</time><span style="flex:1">${L(r[1])}</span><span class="chip ${r[2]==="ok"?"":"acc"}" style="${r[2]==="ok"?"":"background:var(--rose)"}">${r[3]?L(r[3]):(r[2]==="ok"?(lang==="fr"?"complet":"vollständig"):(lang==="fr"?"1 pièce":"1 Beleg"))}</span></div>`).join("")}</div>`;}
+ return `<div class="panel"><h2>${t("rdvTitle")}</h2>${RDV.map(r=>`<div class="rdv"><time>${lang==="de"?({Lun:"Mo",Mar:"Di",Mer:"Mi",Jeu:"Do",Ven:"Fr",Sam:"Sa",Dim:"So"}[r[0]]||r[0]):r[0]}</time><span style="flex:1">${L(r[1])}</span><span class="chip ${r[2]==="ok"?"":"acc"}" style="${r[2]==="ok"?"":"background:var(--rose)"}">${r[3]?L(r[3]):(r[2]==="ok"?(lang==="fr"?"complet":"vollständig"):(lang==="fr"?"1 pièce":"1 Beleg"))}</span></div>`).join("")}</div>`;}
 function logPanel(){
  return `<div class="panel" id="p-log"><h2>${t("logTitle")}</h2><div class="log">${S.log.slice().reverse().map(l=>`<div><time>${l.t}</time><span>${l[lang]}</span></div>`).join("")}</div></div>`;}
 function intView(){
