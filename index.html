@@ -585,7 +585,9 @@ const SEC_P={
 4:{fr:{lead:"Les dossiers d'urbanisme restent en Europe, dans une base dédiée à votre commune. Rien ne part sans validation.",flow:["iA.Urban, archives, courrier","Espace de travail (UE, base dédiée)","Validation par l'agent","Demandeur, notaire, collège"],never:"Données cadastrales et identité des propriétaires : lues via les accès de la commune, jamais copiées chez nous.",role:"Droits par rôle : agent, responsable du service, collège"},
    de:{lead:"Die Städtebauakten bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["iA.Urban, Archiv, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Mitarbeiterin","Antragsteller, Notar, Kollegium"],never:"Katasterdaten und Identität der Eigentümer: über die Zugänge der Gemeinde gelesen, nie bei uns kopiert.",role:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Kollegium"}},
 5:{fr:{lead:"Décisions, procès-verbaux et courriers restent en Europe, dans une base dédiée à votre commune. Rien ne part sans validation.",flow:["iA.Délib, iA.Docs, courrier","Espace de travail (UE, base dédiée)","Validation par le secrétariat","Services, élus, tutelle"],never:"Points à huis clos et données personnelles des dossiers : accès limité aux rôles autorisés, jamais réutilisés.",role:"Droits par rôle : secrétariat, directeur général, bourgmestre et échevins"},
-   de:{lead:"Beschlüsse, Protokolle und Post bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["iA.Délib, iA.Docs, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch das Sekretariat","Dienste, Mandatare, Aufsicht"],never:"Nichtöffentliche Punkte und personenbezogene Daten der Akten: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Sekretariat, Generaldirektor, Bürgermeister und Schöffen"}}};
+   de:{lead:"Beschlüsse, Protokolle und Post bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["iA.Délib, iA.Docs, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch das Sekretariat","Dienste, Mandatare, Aufsicht"],never:"Nichtöffentliche Punkte und personenbezogene Daten der Akten: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Sekretariat, Generaldirektor, Bürgermeister und Schöffen"}},
+6:{fr:{lead:"Notes, rapports et informations des services restent en Europe, dans une base dédiée à votre commune. Rien ne part sans validation.",flow:["Services, iA.Délib, courrier","Espace de travail (UE, base dédiée)","Validation par la direction","Collège, conseil, services"],never:"Dossiers du personnel et points à huis clos : accès limité aux rôles autorisés, jamais réutilisés.",role:"Droits par rôle : direction générale, chefs de service, collège"},
+   de:{lead:"Vermerke, Berichte und Informationen der Dienste bleiben in Europa, in einer eigenen Datenbank für Ihre Gemeinde. Nichts geht ohne Freigabe raus.",flow:["Dienste, iA.Délib, Post","Arbeitsumgebung (EU, eigene Datenbank)","Freigabe durch die Direktion","Kollegium, Gemeinderat, Dienste"],never:"Personalakten und nichtöffentliche Punkte: Zugriff nur für berechtigte Rollen, nie anders genutzt.",role:"Rechte je Rolle: Generaldirektion, Dienstleiter, Kollegium"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -662,7 +664,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"2 dossiers manquent",de:"2 Akten fehlen"},c:[["Ordre du jour arrêté par le collège","Tagesordnung vom Kollegium festgelegt"],["Délai : envoi au plus tard vendredi","Frist: Versand spätestens Freitag"],["2 dossiers pas encore consultables","2 Akten noch nicht einsehbar",1]],p:{fr:"Relance aux 2 services concernés. La convocation part dès que les dossiers sont complets.",de:"Nachfrage an die 2 betroffenen Dienste. Die Einberufung geht raus, sobald die Akten vollständig sind."},go:{fr:"Relancer les services",de:"Dienste erinnern"}},
  t3:{s:"ok",st:{fr:"Extraits prêts",de:"Auszüge bereit"},c:[["7 extraits générés depuis iA.Délib","7 Auszüge aus iA.Délib erstellt"],["Destinataires proposés pour chacun","Empfänger je Auszug vorgeschlagen"],["2 actes soumis à la tutelle repérés","2 aufsichtspflichtige Akte erkannt"]],p:{fr:"Extraits envoyés aux services après signature. Les 2 actes pour la tutelle sont préparés.",de:"Auszüge nach Unterschrift an die Dienste. Die 2 Akte für die Aufsicht sind vorbereitet."}},
  t4:{s:"ok",st:{fr:"Répartition prête",de:"Verteilung bereit"},c:[["23 plis classés par service","23 Briefe nach Dienst zugeordnet"],["2 urgences repérées, dont un recours","2 dringende Fälle, darunter ein Widerspruch"],["1 courrier en allemand résumé en français","1 Brief auf Französisch auf Deutsch zusammengefasst"]],p:{fr:"Répartition aux services, urgences signalées au directeur général.",de:"Verteilung an die Dienste, dringende Fälle dem Generaldirektor gemeldet."}},
- t5:{s:"half",st:{fr:"3 passages à vérifier",de:"3 Stellen zu prüfen"},c:[["Brouillon rédigé à partir des notes de séance","Entwurf aus den Sitzungsnotizen verfasst"],["Votes et présences repris","Abstimmungen und Anwesenheiten übernommen"],["3 interventions à vérifier","3 Wortmeldungen zu prüfen",1]],p:{fr:"Projet de procès-verbal à relire. Les passages incertains sont surlignés.",de:"Protokollentwurf zum Gegenlesen. Unsichere Stellen sind markiert."},go:{fr:"Ouvrir pour relecture",de:"Zum Gegenlesen öffnen"}}}};
+ t5:{s:"half",st:{fr:"3 passages à vérifier",de:"3 Stellen zu prüfen"},c:[["Brouillon rédigé à partir des notes de séance","Entwurf aus den Sitzungsnotizen verfasst"],["Votes et présences repris","Abstimmungen und Anwesenheiten übernommen"],["3 interventions à vérifier","3 Wortmeldungen zu prüfen",1]],p:{fr:"Projet de procès-verbal à relire. Les passages incertains sont surlignés.",de:"Protokollentwurf zum Gegenlesen. Unsichere Stellen sind markiert."},go:{fr:"Ouvrir pour relecture",de:"Zum Gegenlesen öffnen"}}},
+6:{t1:{s:"ok",st:{fr:"Prête à envoyer",de:"Versandbereit"},c:[["15 points résumés, une page chacun","15 Punkte zusammengefasst, je eine Seite"],["Avis juridiques et financiers repris","Rechtliche und finanzielle Stellungnahmen übernommen"],["2 points sensibles signalés","2 heikle Punkte markiert"]],p:{fr:"Note de synthèse envoyée au bourgmestre et aux échevins avant la séance de 9 h.",de:"Kurzvermerk vor der Sitzung um 9 Uhr an Bürgermeister und Schöffen gesendet."}},
+ t2:{s:"half",st:{fr:"4 services sans retour",de:"4 Dienste ohne Rückmeldung"},c:[["5 services sur 9 ont envoyé leurs points","5 von 9 Diensten haben ihre Punkte geschickt"],["Ordre du jour provisoire mis en forme","Vorläufige Tagesordnung in Form gebracht"],["4 services sans retour","4 Dienste ohne Rückmeldung",1]],p:{fr:"Rappel court aux 4 services, avec l'heure limite de mercredi midi.",de:"Kurze Erinnerung an die 4 Dienste, mit Frist Mittwoch 12 Uhr."},go:{fr:"Relancer les services",de:"Dienste erinnern"}},
+ t3:{s:"ok",st:{fr:"Point d'avancement prêt",de:"Sachstand bereit"},c:[["42 actions reprises des 14 notes des services","42 Maßnahmen aus den 14 Vermerken der Dienste übernommen"],["7 actions en retard, avec leur cause","7 verspätete Maßnahmen, mit Ursache"],["Service responsable indiqué pour chacune","Zuständiger Dienst jeweils angegeben"]],p:{fr:"Point d'avancement du PST pour le collège du 2 février.",de:"PST-Sachstand für das Kollegium am 2. Februar."},go:{fr:"Joindre au collège",de:"Dem Kollegium beifügen"}},
+ t4:{s:"half",st:{fr:"3 anomalies",de:"3 Auffälligkeiten"},c:[["112 bons de commande du trimestre relus","112 Bestellscheine des Quartals gesichtet"],["Services concernés identifiés","Betroffene Dienste ermittelt"],["3 bons sans engagement préalable","3 Bestellscheine ohne vorherige Mittelbindung",1]],p:{fr:"Note de rappel de la procédure aux 3 services, en copie au directeur financier. À présenter au comité de jeudi.",de:"Hinweis zum Verfahren an die 3 Dienste, in Kopie an den Finanzdirektor. Im Ausschuss am Donnerstag vorzustellen."},go:{fr:"Envoyer la note",de:"Hinweis senden"}},
+ t5:{s:"ok",st:{fr:"Résumé prêt",de:"Zusammenfassung bereit"},c:[["Budget 2027 approuvé","Haushalt 2027 genehmigt"],["1 remarque : dépenses de personnel","1 Anmerkung: Personalausgaben"],["Aucune échéance de réponse imposée","Keine Antwortfrist vorgegeben"]],p:{fr:"Note au collège et au directeur financier, avec l'arrêté en annexe.",de:"Vermerk an Kollegium und Finanzdirektor, mit dem Erlass im Anhang."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -1129,6 +1136,118 @@ const PROF={
   [1,{fr:"Suivre la tutelle et les délais",de:"Aufsicht und Fristen verfolgen"},{fr:"Actes concernés repérés, échéances calculées",de:"Betroffene Akte erkannt, Fristen berechnet"},{fr:"Les décisions de procédure",de:"Die Verfahrensentscheidungen"}],
   [2,{fr:"Registres et archives",de:"Register und Archiv"},{fr:"Indexation des décisions",de:"Verschlagwortung der Beschlüsse"},{fr:"Le classement officiel",de:"Die amtliche Ablage"}],
   [3,{fr:"Conseil aux élus, rigueur juridique, confidentialité",de:"Beratung der Mandatare, rechtliche Sorgfalt, Vertraulichkeit"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+6:{
+ PM:{sigle:"DG",slug:"06-directeur-general",kpiV:[5,7,14,46],log0:{fr:"Nuit : 5 documents préparés, 46 e-mails triés",de:"Nacht: 5 Dokumente vorbereitet, 46 E-Mails sortiert"}},
+ t:{
+ fr:{wKicker:"Direction générale",
+  wTitle:"Vous faites tourner l'administration, et vous en répondez.",
+  wText:"Collège, conseil, comité de direction, PST, contrôle interne, personnel : tout converge vers votre bureau. Nous avons construit un espace qui rassemble les informations des services et prépare vos notes. Les arbitrages restent les vôtres.",
+  imm:[
+   ["7 h 45. Le collège commence à 9 h. 15 points, et le bourgmestre veut une note courte.",["15 points"]],
+   ["Jeudi, comité de direction. 4 services n'ont encore rien envoyé.",["4 services"]],
+   ["Le PST compte 42 actions. Lesquelles sont en retard ? Il faudrait tout reprendre, service par service.",["42 actions"]],
+   ["Entre deux réunions : 46 e-mails, un arrêté de tutelle, un contrôle interne à boucler.",["46 e-mails"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Direction générale",
+  kpi:[["Prêts à valider","documents préparés cette nuit"],["Actions du PST","en retard, sur 42"],["Notes des services","reçues cette semaine"],["E-mails triés","collège, services, tutelle"]],
+  dlTitle:"Délais",rdvTitle:"Agenda de la semaine",askTitle:"Assistant de direction",
+  tour:[
+   ["Votre matinée, déjà triée","5 documents préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Contrôlé, prêt, à vous de valider","La note pour le collège de 9 h est prête : 15 points, une page chacun. Il ne manque que votre accord : appuyez sur « Valider et envoyer »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite le code ou le décret communal."],
+   ["Les délais sont suivis","Collège, comité de direction, conseil, contrôle interne : chaque échéance est suivie, les rappels sont prêts."],
+   ["Rien ne part sans vous","Chaque envoi passe par votre validation et reste au journal. Et nous nous branchons sur vos logiciels actuels."]],
+  validated:"Envoyé après votre validation (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, entre deux réunions, sans y stocker de dossier."},
+ de:{wKicker:"Generaldirektion",
+  wTitle:"Sie halten die Verwaltung am Laufen, und Sie stehen dafür ein.",
+  wText:"Kollegium, Gemeinderat, Direktionsausschuss, PST, internes Kontrollsystem, Personal: Alles läuft bei Ihnen zusammen. Wir haben eine Umgebung gebaut, die die Informationen der Dienste sammelt und Ihre Vermerke vorbereitet. Die Entscheidungen bleiben Ihre.",
+  imm:[
+   ["7:45 Uhr. Um 9 Uhr beginnt das Kollegium. 15 Punkte, und der Bürgermeister will einen kurzen Vermerk.",["15 Punkte"]],
+   ["Donnerstag tagt der Direktionsausschuss. 4 Dienste haben noch nichts geschickt.",["4 Dienste"]],
+   ["Der PST umfasst 42 Maßnahmen. Welche sind im Verzug? Man müsste alles Dienst für Dienst durchgehen.",["42 Maßnahmen"]],
+   ["Zwischen zwei Sitzungen: 46 E-Mails, ein Aufsichtserlass, eine interne Kontrolle abzuschließen.",["46 E-Mails"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Generaldirektion",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Dokumente"],["PST-Maßnahmen","im Verzug, von 42"],["Vermerke der Dienste","diese Woche eingegangen"],["E-Mails sortiert","Kollegium, Dienste, Aufsicht"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Direktionsassistent",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Dokumente über Nacht vorbereitet. Sie warten hier auf Ihre Freigabe."],
+   ["Geprüft, fertig, Sie geben frei","Der Vermerk für das Kollegium um 9 Uhr ist fertig: 15 Punkte, je eine Seite. Es fehlt nur Ihre Freigabe: Tippen Sie auf „Freigeben und senden“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt das Gesetzbuch oder das Gemeindedekret."],
+   ["Fristen im Blick","Kollegium, Direktionsausschuss, Gemeinderat, interne Kontrolle: Jede Frist wird verfolgt, die Erinnerungen sind bereit."],
+   ["Nichts geht ohne Sie raus","Jeder Versand läuft über Ihre Freigabe und bleibt im Protokoll. Und wir docken an Ihre bestehende Software an."]],
+  validated:"Nach Ihrer Freigabe gesendet (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, zwischen zwei Sitzungen, ohne dort Akten zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : les arbitrages, le conseil au collège, la conduite des équipes et la responsabilité de l'administration.",de:"Was sich nicht ändert: die Entscheidungen, die Beratung des Kollegiums, die Führung der Teams und die Verantwortung für die Verwaltung."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"collège",de:"Kollegium"}],t:{fr:"Collège de 9 h · note de synthèse",de:"Kollegium um 9 Uhr · Kurzvermerk"},
+   m:{fr:"15 points à l'ordre du jour · séance ce matin",de:"15 Punkte auf der Tagesordnung · Sitzung heute Morgen"},
+   ai:{fr:"<b>Prête :</b> 15 points résumés en une page chacun, décision proposée et avis repris. 2 points sensibles signalés.",de:"<b>Fertig:</b> 15 Punkte auf je einer Seite zusammengefasst, Beschlussvorschlag und Stellungnahmen übernommen. 2 heikle Punkte markiert."},main:true},
+  {id:"t2",chip:["warn",{fr:"comité",de:"Ausschuss"}],t:{fr:"Comité de direction · ordre du jour",de:"Direktionsausschuss · Tagesordnung"},
+   m:{fr:"Jeudi 14 h · 4 services sans retour",de:"Donnerstag 14 Uhr · 4 Dienste ohne Rückmeldung"},
+   ai:{fr:"<b>5 services sur 9</b> ont envoyé leurs points. Rappel aux 4 autres rédigé.",de:"<b>5 von 9 Diensten</b> haben ihre Punkte geschickt. Erinnerung an die 4 übrigen verfasst."}},
+  {id:"t3",chip:["pri",{fr:"PST",de:"PST"}],t:{fr:"PST · point d'avancement",de:"PST · Sachstand"},
+   m:{fr:"42 actions suivies · 7 en retard",de:"42 Maßnahmen verfolgt · 7 im Verzug"},
+   ai:{fr:"<b>Mis à jour</b> à partir des 14 notes des services. Pour chaque action en retard, la cause et le service responsable.",de:"<b>Aktualisiert</b> anhand der 14 Vermerke der Dienste. Für jede verspätete Maßnahme: Ursache und zuständiger Dienst."}},
+  {id:"t4",chip:["warn",{fr:"contrôle interne",de:"interne Kontrolle"}],t:{fr:"Contrôle interne · bons de commande",de:"Interne Kontrolle · Bestellscheine"},
+   m:{fr:"Revue du trimestre · 112 bons relus",de:"Quartalsprüfung · 112 Bestellscheine gesichtet"},
+   ai:{fr:"<b>3 bons sans engagement préalable</b> repérés. Note de rappel de la procédure aux services concernés rédigée.",de:"<b>3 Bestellscheine ohne vorherige Mittelbindung</b> erkannt. Hinweis zum Verfahren an die betroffenen Dienste verfasst."}},
+  {id:"t5",chip:["pri",{fr:"tutelle",de:"Aufsicht"}],t:{fr:"Tutelle · budget 2027",de:"Aufsicht · Haushalt 2027"},
+   m:{fr:"Arrêté reçu hier",de:"Erlass gestern eingegangen"},
+   ai:{fr:"<b>Résumé :</b> budget approuvé, 1 remarque sur les dépenses de personnel. Note au collège et au directeur financier rédigée.",de:"<b>Zusammengefasst:</b> Haushalt genehmigt, 1 Anmerkung zu den Personalausgaben. Vermerk an Kollegium und Finanzdirektor verfasst."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Comité de direction : ordre du jour",de:"Direktionsausschuss: Tagesordnung"},s:{fr:"4 services sans retour",de:"4 Dienste ohne Rückmeldung"}},
+  {c:"w",d:{fr:"J-3",de:"T-3"},t:{fr:"Collège du 2 février : clôture des points",de:"Kollegium 2. Februar: Schluss der Punkte"},s:{fr:"Point d'avancement du PST à joindre",de:"PST-Sachstand beizufügen"}},
+  {c:"w",d:{fr:"J-10",de:"T-10"},t:{fr:"Contrôle interne : rapport du trimestre",de:"Interne Kontrolle: Quartalsbericht"},s:{fr:"3 anomalies à commenter",de:"3 Auffälligkeiten zu kommentieren"}},
+  {c:"",d:{fr:"J-13",de:"T-13"},t:{fr:"Conseil du 8 février",de:"Gemeinderat am 8. Februar"},s:{fr:"Notes prêtes pour 4 points sur 6",de:"Vermerke für 4 von 6 Punkten bereit"}}],
+ RDV:[["Lun",{fr:"Réunion des chefs de service",de:"Sitzung der Dienstleiter"},"ok",{fr:"compte rendu prêt",de:"Bericht bereit"}],
+  ["Mar",{fr:"Collège communal · 9 h",de:"Gemeindekollegium · 9 Uhr"},"ok",{fr:"note prête",de:"Vermerk bereit"}],
+  ["Mer",{fr:"Entretien d'évaluation · chef de service",de:"Beurteilungsgespräch · Dienstleiter"},"ok",{fr:"dossier préparé",de:"Unterlagen vorbereitet"}],
+  ["Jeu",{fr:"Comité de direction · 14 h",de:"Direktionsausschuss · 14 Uhr"},"warn",{fr:"4 services sans retour",de:"4 Dienste ohne Rückmeldung"}],
+  ["Ven",{fr:"Clôture des points du collège",de:"Schluss der Kollegiumspunkte"},"ok",{fr:"rappel envoyé",de:"Erinnerung gesendet"}]],
+ QA:[
+  {q:{fr:"Qui siège au comité de direction ?",de:"Wer gehört dem Direktionsausschuss an?"},
+   a:{fr:"<p>Le directeur général, le directeur financier et les membres du personnel désignés parmi les responsables de service.</p><p>Le directeur général le préside.</p>",de:"<p>Der Generaldirektor, der Finanzdirektor und die aus den Dienstleitern bestimmten Personalmitglieder.</p><p>Den Vorsitz führt der Generaldirektor.</p>"},
+   s:{fr:"Source : CDLD, art. L1211-3 · en Communauté germanophone : décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: KDDG, Art. L1211-3 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 (Demo-Daten)"}},
+  {q:{fr:"Qui est chargé du contrôle interne ?",de:"Wer ist für die interne Kontrolle zuständig?"},
+   a:{fr:"<p>Le directeur général met en œuvre et suit le système de contrôle interne du fonctionnement des services.</p><p>Il en rend compte au collège et au conseil.</p>",de:"<p>Der Generaldirektor setzt das interne Kontrollsystem für die Arbeit der Dienste um und verfolgt es.</p><p>Er berichtet darüber an Kollegium und Gemeinderat.</p>"},
+   s:{fr:"Source : CDLD, art. L1124-4 · en Communauté germanophone : décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: KDDG, Art. L1124-4 · in der Deutschsprachigen Gemeinschaft: Gemeindedekret vom 23. April 2018 (Demo-Daten)"}},
+  {q:{fr:"Quand présenter le PST au conseil ?",de:"Wann ist der PST dem Gemeinderat vorzulegen?"},
+   a:{fr:"<p>Dans les <b>6 mois</b> qui suivent la désignation des échevins.</p><p>Il est ensuite évalué, au moins à mi-législature et en fin de législature.</p>",de:"<p>Innerhalb von <b>6 Monaten</b> nach der Bestellung der Schöffen.</p><p>Danach wird er bewertet, mindestens zur Mitte und am Ende der Legislaturperiode.</p>"},
+   s:{fr:"Source : CDLD, art. L1123-27 · en Communauté germanophone : règles propres du décret communal du 23 avril 2018 (données de démonstration)",de:"Quelle: KDDG, Art. L1123-27 · in der Deutschsprachigen Gemeinschaft: eigene Regeln im Gemeindedekret vom 23. April 2018 (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Boîte de direction, agendas du collège, du comité et du conseil.",de:"Postfach der Direktion, Kalender von Kollegium, Ausschuss und Gemeinderat."}},
+  {l:"c",n:"iA.Docs",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Courrier et notes des services, classés et suivis.",de:"Post und Vermerke der Dienste, abgelegt und nachverfolgt."}},
+  {l:"e",n:"iA.Délib",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Points du collège et du conseil : notes de synthèse préparées. Accès à confirmer avec l'éditeur.",de:"Punkte von Kollegium und Gemeinderat: Kurzvermerke vorbereitet. Zugang mit dem Hersteller zu klären."}},
+  {l:"e",n:{fr:"Suivi du PST",de:"PST-Begleitung"},by:{fr:"iA.PST (IMIO) ou outil de la commune",de:"iA.PST (IMIO) oder Werkzeug der Gemeinde"},d:{fr:"Actions, responsables, échéances : l'avancement est repris des notes des services.",de:"Maßnahmen, Verantwortliche, Fristen: Der Stand wird aus den Vermerken der Dienste übernommen."}},
+  {l:"e",n:{fr:"Comptabilité et marchés",de:"Buchhaltung und Aufträge"},by:{fr:"logiciel comptable de la commune",de:"Buchhaltungssoftware der Gemeinde"},d:{fr:"Bons de commande et engagements pour le contrôle interne. Lecture seule.",de:"Bestellscheine und Mittelbindungen für die interne Kontrolle. Nur lesend."}},
+  {l:"e",n:{fr:"Gestion du personnel",de:"Personalverwaltung"},by:{fr:"selon la commune",de:"je nach Gemeinde"},d:{fr:"Évaluations et formations à planifier. Lecture seule, accès restreint.",de:"Beurteilungen und Weiterbildungen zu planen. Nur lesend, eingeschränkter Zugang."}},
+  {l:"g",n:{fr:"Tutelle",de:"Aufsicht"},by:{fr:"Communauté germanophone (en Wallonie : SPW Intérieur)",de:"Deutschsprachige Gemeinschaft (in der Wallonie: ÖDW Inneres)"},d:{fr:"Arrêtés lus et résumés, échéances suivies. La direction transmet.",de:"Erlasse gelesen und zusammengefasst, Fristen verfolgt. Die Direktion übermittelt."}},
+  {l:"g",n:{fr:"Concertation commune et CPAS",de:"Konzertierung Gemeinde und ÖSHZ"},by:{fr:"commune et CPAS",de:"Gemeinde und ÖSHZ"},d:{fr:"Ordres du jour et procès-verbaux préparés pour le comité de concertation.",de:"Tagesordnungen und Protokolle für den Konzertierungsausschuss vorbereitet."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Valider en déplacement",de:"Unterwegs freigeben"},d:{fr:"Notes, rappels et réponses en attente : valider, corriger, refuser.",de:"Wartende Vermerke, Erinnerungen und Antworten: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--rose)",t:{fr:"Notes de séance",de:"Sitzungsvermerke"},d:{fr:"Collège, comité ou conseil : la note de chaque point, sur tablette.",de:"Kollegium, Ausschuss oder Gemeinderat: der Vermerk zu jedem Punkt, auf dem Tablet."}},
+  {i:"var(--jaune)",t:{fr:"PST en un coup d'œil",de:"PST auf einen Blick"},d:{fr:"Actions en retard et service responsable.",de:"Verspätete Maßnahmen und zuständiger Dienst."}},
+  {i:"var(--frais)",t:{fr:"Délais du jour",de:"Fristen des Tages"},d:{fr:"Notification le matin : séances, tutelle, contrôle interne.",de:"Morgens eine Mitteilung: Sitzungen, Aufsicht, interne Kontrolle."}},
+  {i:"var(--jaune)",t:{fr:"Assistant de direction",de:"Direktionsassistent"},d:{fr:"Le code, le décret, le règlement de travail et les statuts, avec la source.",de:"Gesetzbuch, Dekret, Arbeitsordnung und Statuten, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun dossier du personnel ni point à huis clos stocké. Connexion via le compte de la commune.",de:"Keine Personalakten und keine nichtöffentlichen Punkte gespeichert. Anmeldung über das Gemeindekonto."}}],
+ PHONE:{bar:{fr:"Mardi · 8 h 20",de:"Dienstag · 8:20"},hello:{fr:"Collège à 9 h",de:"Kollegium um 9 Uhr"},
+  cards:[{b:{fr:"Note du collège prête",de:"Kollegiumsvermerk bereit"},p:{fr:"15 points · une page chacun",de:"15 Punkte · je eine Seite"},btn:[[{fr:"Lire",de:"Lesen"},0]]},
+   {b:{fr:"2 documents attendent votre validation",de:"2 Dokumente warten auf Freigabe"},p:{fr:"Rappel aux services · contrôle interne",de:"Erinnerung an die Dienste · interne Kontrolle"},btn:[[{fr:"Valider",de:"Freigeben"},1],[{fr:"Voir",de:"Ansehen"},0]]},
+   {b:{fr:"Comité de jeudi",de:"Ausschuss am Donnerstag"},p:{fr:"4 services sans retour",de:"4 Dienste ohne Rückmeldung"},btn:[[{fr:"Relancer",de:"Erinnern"},1]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Qui siège au comité de direction ? »",de:"„Wer gehört dem Direktionsausschuss an?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Valider",de:"Freigabe"},{fr:"Séances",de:"Sitzungen"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Préparer les notes de séance",de:"Sitzungsvermerke vorbereiten"},{fr:"Une page par point, avis repris, risques signalés",de:"Eine Seite pro Punkt, Stellungnahmen übernommen, Risiken markiert"},{fr:"Le conseil au collège",de:"Die Beratung des Kollegiums"}],
+  [0,{fr:"Rassembler les retours des services",de:"Rückmeldungen der Dienste sammeln"},{fr:"Rappels, compilation, ordre du jour du comité",de:"Erinnerungen, Zusammenstellung, Tagesordnung des Ausschusses"},{fr:"Les arbitrages",de:"Die Entscheidungen"}],
+  [0,{fr:"Trier la boîte de direction",de:"Direktionspostfach sortieren"},{fr:"Classement, résumé, brouillons de réponse",de:"Zuordnung, Zusammenfassung, Antwortentwürfe"},{fr:"Relire et valider",de:"Gegenlesen und freigeben"}],
+  [1,{fr:"Suivre le PST",de:"PST verfolgen"},{fr:"Avancement repris des services, retards expliqués",de:"Stand aus den Diensten übernommen, Verzug erklärt"},{fr:"Les priorités",de:"Die Prioritäten"}],
+  [1,{fr:"Contrôle interne",de:"Interne Kontrolle"},{fr:"Relecture des pièces, anomalies repérées",de:"Prüfung der Belege, Auffälligkeiten erkannt"},{fr:"Les suites à donner",de:"Die Folgemaßnahmen"}],
+  [1,{fr:"Lire la tutelle et les circulaires",de:"Aufsicht und Rundschreiben lesen"},{fr:"Résumé et échéances",de:"Zusammenfassung und Fristen"},{fr:"La lecture juridique",de:"Die rechtliche Einschätzung"}],
+  [2,{fr:"Gestion du personnel",de:"Personalführung"},{fr:"Planning des évaluations et des formations",de:"Planung von Beurteilungen und Weiterbildungen"},{fr:"Les entretiens et les décisions",de:"Die Gespräche und Entscheidungen"}],
+  [3,{fr:"Conduite des équipes, arbitrages, responsabilité",de:"Teamführung, Entscheidungen, Verantwortung"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
