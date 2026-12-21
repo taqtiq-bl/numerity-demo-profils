@@ -613,7 +613,9 @@ const SEC_P={
 18:{fr:{lead:"Les contrats, les coordonnées des clubs et la comptabilité de la régie restent en Europe, dans une base dédiée à la régie. Rien ne part sans votre accord.",flow:["Clubs, locataires, commune","Espace de travail (UE, base dédiée)","Accord de la direction de la régie","Clubs, locataires, conseil d'administration"],never:"Données des locataires et des clubs : utilisées pour la gestion des salles, jamais revendues ni réutilisées à d'autres fins.",role:"Droits par rôle : direction, accueil, concierges (planning seul), conseil d'administration (rapports)"},
    de:{lead:"Verträge, Kontaktdaten der Vereine und die Buchhaltung der AGR bleiben in Europa, in einer eigenen Datenbank für die AGR. Nichts geht ohne Ihre Zustimmung raus.",flow:["Vereine, Mieter, Gemeinde","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung der AGR-Direktion","Vereine, Mieter, Verwaltungsrat"],never:"Daten der Mieter und Vereine: für die Saalverwaltung genutzt, nie verkauft oder anders verwendet.",role:"Rechte je Rolle: Direktion, Empfang, Hausmeister (nur Belegungsplan), Verwaltungsrat (Berichte)"}},
 19:{fr:{lead:"Les documents des organes et les échanges avec les communes restent en Europe, dans une base dédiée à l'intercommunale. Rien ne part sans votre accord.",flow:["Communes, administrateurs, services","Espace de travail (UE, base dédiée)","Accord du secrétariat général","Communes, délégués, organes"],never:"Points confidentiels du conseil d'administration : visibles seulement par les personnes autorisées, jamais repris dans une réponse publique.",role:"Droits par rôle : secrétariat général, direction, administrateurs (leurs séances)"},
-   de:{lead:"Die Unterlagen der Organe und der Austausch mit den Gemeinden bleiben in Europa, in einer eigenen Datenbank für die Interkommunale. Nichts geht ohne Ihre Zustimmung raus.",flow:["Gemeinden, Verwalter, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung des Generalsekretariats","Gemeinden, Delegierte, Organe"],never:"Vertrauliche Punkte des Verwaltungsrats: nur für befugte Personen sichtbar, nie in einer öffentlichen Antwort.",role:"Rechte je Rolle: Generalsekretariat, Direktion, Verwalter (ihre Sitzungen)"}}};
+   de:{lead:"Die Unterlagen der Organe und der Austausch mit den Gemeinden bleiben in Europa, in einer eigenen Datenbank für die Interkommunale. Nichts geht ohne Ihre Zustimmung raus.",flow:["Gemeinden, Verwalter, Dienste","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung des Generalsekretariats","Gemeinden, Delegierte, Organe"],never:"Vertrauliche Punkte des Verwaltungsrats: nur für befugte Personen sichtbar, nie in einer öffentlichen Antwort.",role:"Rechte je Rolle: Generalsekretariat, Direktion, Verwalter (ihre Sitzungen)"}},
+20:{fr:{lead:"Les notes, les ordres de service et les échanges avec les communes restent en Europe, dans une base dédiée à la zone. L'espace ne se connecte à aucune banque de données policière.",flow:["Communes, organisateurs, citoyens","Espace de travail (UE, base dédiée)","Accord du chef de corps","Autorités, équipes, citoyens"],never:"Données d'enquête et banques de données policières (BNG, ISLP) : jamais lues ni copiées par l'espace.",role:"Droits par rôle : chef de corps, officiers, secrétariat de zone, autorités (leurs dossiers)"},
+   de:{lead:"Vermerke, Dienstanweisungen und der Austausch mit den Gemeinden bleiben in Europa, in einer eigenen Datenbank für die Zone. Die Umgebung ist an keine polizeiliche Datenbank angebunden.",flow:["Gemeinden, Veranstalter, Bürger","Arbeitsumgebung (EU, eigene Datenbank)","Zustimmung des Korpschefs","Behörden, Teams, Bürger"],never:"Ermittlungsdaten und polizeiliche Datenbanken (AND, ISLP): nie gelesen oder kopiert.",role:"Rechte je Rolle: Korpschef, Offiziere, Zonensekretariat, Behörden (ihre Akten)"}}};
 const SEC=[
  {c:"var(--frais)",t:{fr:"Où sont vos données",de:"Wo Ihre Daten liegen"},p:[{fr:"Hébergement dans l'Union européenne",de:"Hosting in der Europäischen Union"},{fr:"Une base de données par commune, jamais partagée",de:"Eine Datenbank je Gemeinde, nie geteilt"},{fr:"Chiffrement en transit et au repos",de:"Verschlüsselung bei Übertragung und Speicherung"}]},
  {c:"var(--jaune)",t:{fr:"Qui y accède",de:"Wer Zugriff hat"},p:[{fr:"Connexion avec le compte de la commune ou itsme",de:"Anmeldung mit Gemeindekonto oder itsme"},{fr:"Droits par rôle : agent, chef de service, officier de l'état civil",de:"Rechte je Rolle: Mitarbeiterin, Dienstleitung, Standesbeamter"},{fr:"Chaque accès et chaque envoi au journal",de:"Jeder Zugriff und jeder Versand im Protokoll"}]},
@@ -760,7 +762,12 @@ const SHEETS={
  t2:{s:"half",st:{fr:"1 relevé manque",de:"1 Aufstellung fehlt"},c:[["Décisions du comité reprises","Ausschussbeschlüsse übernommen"],["Montants repris de la comptabilité","Beträge aus der Buchhaltung"],["Présences du 4e trimestre au conseil d'administration","Anwesenheiten im Verwaltungsrat, 4. Quartal",1]],p:{fr:"Demande au service juridique, pour compléter le rapport avant le comité de jeudi.",de:"Anfrage an den Rechtsdienst, um den Bericht vor dem Ausschuss am Donnerstag zu ergänzen."},go:{fr:"Demander le relevé",de:"Aufstellung anfragen"}},
  t3:{s:"ok",st:{fr:"Préparées",de:"Vorbereitet"},c:[["4 réponses tirées du plan stratégique","4 Antworten aus dem Strategieplan"],["Procès-verbaux du conseil d'administration consultés","Verwaltungsratsprotokolle eingesehen"],["2 questions sur un point confidentiel signalées","2 Fragen zu einem vertraulichen Punkt markiert",1]],p:{fr:"4 réponses envoyées après votre accord, 2 à voir avec la direction.",de:"4 Antworten nach Ihrer Zustimmung, 2 mit der Direktion klären."}},
  t4:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Dates du chantier reprises de la commune","Baustellendaten von der Gemeinde übernommen"],["Point de collecte rue Neuve","Sammelpunkt Neustraße"],["Message en FR et en DE","Nachricht auf FR und DE"]],p:{fr:"Tournée modifiée et message envoyé à la commune pour ses habitants.",de:"Tour geändert und Nachricht an die Gemeinde für ihre Einwohner."}},
- t5:{s:"ok",st:{fr:"Calculés",de:"Berechnet"},c:[["Tonnages et taux de tri 2026","Tonnagen und Sortierquote 2026"],["Coût par habitant","Kosten je Einwohner"],["7 objectifs sur 9 tenus","7 von 9 Zielen erreicht"]],p:{fr:"Note d'évaluation jointe au dossier du conseil d'administration.",de:"Bewertungsvermerk zu den Unterlagen des Verwaltungsrats."}}}};
+ t5:{s:"ok",st:{fr:"Calculés",de:"Berechnet"},c:[["Tonnages et taux de tri 2026","Tonnagen und Sortierquote 2026"],["Coût par habitant","Kosten je Einwohner"],["7 objectifs sur 9 tenus","7 von 9 Zielen erreicht"]],p:{fr:"Note d'évaluation jointe au dossier du conseil d'administration.",de:"Bewertungsvermerk zu den Unterlagen des Verwaltungsrats."}}},
+20:{t1:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Parcours et rues fermées repris de l'arrêté","Strecke und gesperrte Straßen aus dem Erlass"],["Horaires du comité des fêtes","Zeiten des Festkomitees"],["Liaison avec la zone de secours","Verbindung zur Hilfeleistungszone"]],p:{fr:"Ordre de service diffusé aux officiers, et copie au bourgmestre.",de:"Dienstanweisung an die Offiziere, mit Kopie an den Bürgermeister."},go:{fr:"Valider l'ordre de service",de:"Dienstanweisung freigeben"}},
+ t2:{s:"half",st:{fr:"1 série manque",de:"1 Reihe fehlt"},c:[["Objectifs repris du plan zonal","Ziele aus dem zonalen Sicherheitsplan"],["Rapports des 3 premiers trimestres","Berichte der ersten 3 Quartale"],["Statistiques du 4e trimestre pas encore reçues","Statistiken des 4. Quartals noch nicht erhalten",1]],p:{fr:"Relance à la police fédérale, pour une évaluation complète avant le conseil zonal de sécurité.",de:"Erinnerung an die föderale Polizei, für eine vollständige Bewertung vor dem zonalen Sicherheitsrat."},go:{fr:"Relancer la demande",de:"Anfrage erinnern"}},
+ t3:{s:"ok",st:{fr:"Prêt",de:"Bereit"},c:[["Signalisation reprise du service travaux","Beschilderung vom Bauamt übernommen"],["Déviation par la rue Neuve","Umleitung über die Neustraße"],["Contrôles aux heures d'école","Kontrollen zu Schulzeiten"]],p:{fr:"Plan de contrôles transmis à l'inspecteur de quartier.",de:"Kontrollplan an den Bezirksinspektor."}},
+ t4:{s:"ok",st:{fr:"Prête",de:"Bereit"},c:[["Clé de répartition de la zone","Verteilungsschlüssel der Zone"],["Comparaison avec 2026","Vergleich mit 2026"],["Dotation fédérale intégrée","Föderale Dotation berücksichtigt"]],p:{fr:"Note jointe au dossier du collège de police.",de:"Vermerk zu den Unterlagen des Polizeikollegiums."}},
+ t5:{s:"ok",st:{fr:"Rédigées",de:"Verfasst"},c:[["Informations publiques de la zone","Öffentliche Informationen der Zone"],["Aucune donnée d'enquête","Keine Ermittlungsdaten"],["3 renvois vers la commune","3 Verweise an die Gemeinde"]],p:{fr:"19 réponses envoyées depuis la boîte de la zone après votre accord.",de:"19 Antworten aus dem Postfach der Zone nach Ihrer Zustimmung."}}}};
 let CURP=1;
 /* ---------- Profile: Daten je Profil, Profil 1 = Ausgangsstand oben ---------- */
 const PK=["pfSub","askTitle","wKicker","wTitle","wText","imm","hello","today","kpi","dlTitle","rdvTitle","tour","validated","mobLead"];
@@ -2750,6 +2757,113 @@ const PROF={
   [1,{fr:"Évaluation du plan stratégique",de:"Bewertung des Strategieplans"},{fr:"Indicateurs calculés",de:"Kennzahlen berechnet"},{fr:"L'analyse",de:"Die Analyse"}],
   [1,{fr:"Information des communes",de:"Information der Gemeinden"},{fr:"Messages en FR et en DE",de:"Nachrichten auf FR und DE"},{fr:"Le contact",de:"Der Kontakt"}],
   [3,{fr:"Organes, communes, administrateurs",de:"Organe, Gemeinden, Verwalter"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
+},
+20:{
+ PM:{sigle:"ZP",slug:"20-zones-de-police",kpiV:[5,4,19,52],log0:{fr:"Nuit : 5 dossiers préparés, 19 réponses aux citoyens rédigées",de:"Nacht: 5 Akten vorbereitet, 19 Antworten an Bürger verfasst"}},
+ t:{
+ fr:{wKicker:"Chef de corps de la zone de police",pfSub:"Zone de police de 4 communes (fictive)",
+  wTitle:"Vous dirigez le corps. Bourgmestres, conseil de police, citoyens : tout remonte jusqu'à vous.",
+  wText:"Ordres de service, plan zonal de sécurité, dotations des communes, rapports au conseil de police, demandes des citoyens : l'administratif prend du temps au terrain. Nous avons construit un espace qui prépare les notes, les rapports et les réponses, sans toucher aux banques de données policières. Le commandement reste le vôtre.",
+  imm:[
+   ["7 h 30. Dans douze jours, le cortège du carnaval. L'ordre de service doit être prêt.",["ordre de service"]],
+   ["Lundi, la rue de l'Église ferme. Il faut la signalisation et des contrôles sur la déviation.",["rue de l'Église"]],
+   ["Jeudi, le collège de police discute des dotations 2027 des quatre communes.",["collège de police"]],
+   ["Et l'évaluation du plan zonal de sécurité attend encore des chiffres.",["plan zonal de sécurité"]],
+   ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
+  hello:"Bonjour !",today:"Zone de police",
+  kpi:[["Prêts à valider","dossiers préparés cette nuit"],["Communes de la zone","dotations réparties"],["Demandes de citoyens","réponses préparées"],["E-mails triés","communes, parquet, partenaires"]],
+  dlTitle:"Échéances",rdvTitle:"Agenda de la semaine",askTitle:"Assistant de la zone",
+  tour:[
+   ["Votre matinée, déjà triée","5 dossiers préparés cette nuit. Ils attendent votre accord, ici."],
+   ["Vérifié, prêt, à vous de valider","L'ordre de service du cortège reprend l'arrêté du bourgmestre, le parcours et les rues fermées. Appuyez sur « Valider l'ordre de service »."],
+   ["Une question ? La réponse, avec sa source","Touchez une question : l'assistant répond et cite la loi sur la police intégrée."],
+   ["Les échéances sont suivies","Collège de police, chantier, cortège, conseil zonal de sécurité : rien ne se perd."],
+   ["Rien ne part sans vous","Chaque document passe par votre accord et reste au journal. Les banques de données policières restent dans leurs outils."]],
+  validated:"Validé après votre accord (en démo : rien n'est envoyé). Inscrit au journal.",
+  mobLead:"Ce que vous faites depuis votre téléphone, sur le terrain ou entre deux réunions, sans y stocker de fichier."},
+ de:{wKicker:"Korpschef der Polizeizone",pfSub:"Polizeizone mit 4 Gemeinden (fiktiv)",
+  wTitle:"Sie führen das Korps. Bürgermeister, Polizeirat, Bürger: Alles landet bei Ihnen.",
+  wText:"Dienstanweisungen, zonaler Sicherheitsplan, Dotationen der Gemeinden, Berichte an den Polizeirat, Anfragen von Bürgern: Die Verwaltung kostet Zeit auf der Straße. Wir haben eine Umgebung gebaut, die Vermerke, Berichte und Antworten vorbereitet, ohne die polizeilichen Datenbanken zu berühren. Die Führung bleibt Ihre.",
+  imm:[
+   ["7:30 Uhr. In zwölf Tagen ist der Karnevalsumzug. Die Dienstanweisung muss stehen.",["Dienstanweisung"]],
+   ["Montag wird die Kirchstraße gesperrt. Es braucht Beschilderung und Kontrollen auf der Umleitung.",["Kirchstraße"]],
+   ["Am Donnerstag berät das Polizeikollegium über die Dotationen 2027 der vier Gemeinden.",["Polizeikollegium"]],
+   ["Und die Bewertung des zonalen Sicherheitsplans wartet noch auf Zahlen.",["zonalen Sicherheitsplans"]],
+   ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
+  hello:"Guten Morgen!",today:"Polizeizone",
+  kpi:[["Bereit zur Freigabe","heute Nacht vorbereitete Akten"],["Gemeinden der Zone","Dotationen verteilt"],["Anfragen von Bürgern","Antworten vorbereitet"],["E-Mails sortiert","Gemeinden, Staatsanwaltschaft, Partner"]],
+  dlTitle:"Fristen",rdvTitle:"Termine der Woche",askTitle:"Assistent der Zone",
+  tour:[
+   ["Ihr Vormittag, schon sortiert","5 Akten über Nacht vorbereitet. Sie warten hier auf Ihre Zustimmung."],
+   ["Geprüft, fertig, Sie geben frei","Die Dienstanweisung für den Umzug übernimmt den Erlass des Bürgermeisters, die Strecke und die gesperrten Straßen. Tippen Sie auf „Dienstanweisung freigeben“."],
+   ["Eine Frage? Die Antwort, mit Quelle","Tippen Sie eine Frage an: Der Assistent antwortet und nennt das Gesetz über die integrierte Polizei."],
+   ["Fristen im Blick","Polizeikollegium, Baustelle, Umzug, zonaler Sicherheitsrat: Nichts geht verloren."],
+   ["Nichts geht ohne Sie raus","Jedes Dokument läuft über Ihre Zustimmung und bleibt im Protokoll. Die polizeilichen Datenbanken bleiben in ihren Werkzeugen."]],
+  validated:"Nach Ihrer Zustimmung freigegeben (in der Demo wird nichts versendet). Im Protokoll vermerkt.",
+  mobLead:"Was Sie vom Handy aus erledigen, im Einsatzgebiet oder zwischen zwei Sitzungen, ohne dort Dateien zu speichern."}},
+ keep:{fr:"Ce qui ne change pas : le commandement, les décisions des autorités de police et le travail sur le terrain.",de:"Was sich nicht ändert: die Führung, die Entscheidungen der Polizeibehörden und die Arbeit vor Ort."},
+ TASKS0:[
+  {id:"t1",chip:["ok",{fr:"événement",de:"Veranstaltung"}],t:{fr:"Cortège du carnaval · ordre de service",de:"Karnevalsumzug · Dienstanweisung"},
+   m:{fr:"Dimanche 7 février, départ 14 h",de:"Sonntag, 7. Februar, Start 14 Uhr"},
+   ai:{fr:"<b>Prêt :</b> parcours, rues fermées et horaires repris de l'arrêté du bourgmestre et du comité des fêtes. Postes de fermeture, effectifs et liaison avec la zone de secours listés.",de:"<b>Bereit:</b> Strecke, gesperrte Straßen und Zeiten aus dem Erlass des Bürgermeisters und vom Festkomitee übernommen. Sperrposten, Personal und Verbindung zur Hilfeleistungszone aufgelistet."},main:true},
+  {id:"t2",chip:["warn",{fr:"plan zonal",de:"Sicherheitsplan"}],t:{fr:"Plan zonal de sécurité · évaluation 2026",de:"Zonaler Sicherheitsplan · Bewertung 2026"},
+   m:{fr:"Conseil zonal de sécurité · 1 série de chiffres manque",de:"Zonaler Sicherheitsrat · 1 Zahlenreihe fehlt"},
+   ai:{fr:"<b>Brouillon prêt</b> objectif par objectif, à partir des rapports trimestriels. Il manque les statistiques du 4e trimestre, attendues de la police fédérale. Relance rédigée.",de:"<b>Entwurf bereit</b> Ziel für Ziel, auf Basis der Quartalsberichte. Es fehlen die Statistiken des 4. Quartals von der föderalen Polizei. Erinnerung verfasst."}},
+  {id:"t3",chip:["pri",{fr:"circulation",de:"Verkehr"}],t:{fr:"Chantier rue de l'Église · déviation",de:"Baustelle Kirchstraße · Umleitung"},
+   m:{fr:"3 semaines dès lundi · rue Neuve",de:"3 Wochen ab Montag · Neustraße"},
+   ai:{fr:"<b>Prêt :</b> signalisation reprise du service travaux, contrôles proposés aux heures d'école sur la rue Neuve, note pour l'inspecteur de quartier.",de:"<b>Bereit:</b> Beschilderung vom Bauamt übernommen, Kontrollen zu Schulzeiten auf der Neustraße vorgeschlagen, Vermerk für den Bezirksinspektor."}},
+  {id:"t4",chip:["ok",{fr:"dotations",de:"Dotationen"}],t:{fr:"Dotations communales 2027 · collège de police",de:"Gemeindedotationen 2027 · Polizeikollegium"},
+   m:{fr:"4 communes · jeudi",de:"4 Gemeinden · Donnerstag"},
+   ai:{fr:"<b>Note prête :</b> répartition entre les 4 communes selon la clé de la zone, comparée à 2026, avec la dotation fédérale.",de:"<b>Vermerk bereit:</b> Verteilung auf die 4 Gemeinden nach dem Schlüssel der Zone, im Vergleich zu 2026, mit der föderalen Dotation."}},
+  {id:"t5",chip:["ok",{fr:"citoyens",de:"Bürger"}],t:{fr:"Demandes de citoyens · 19 réponses",de:"Anfragen von Bürgern · 19 Antworten"},
+   m:{fr:"Rendez-vous, objets trouvés, événements · FR et DE",de:"Termine, Fundsachen, Veranstaltungen · FR und DE"},
+   ai:{fr:"<b>Rédigées</b> à partir des informations publiques de la zone. Aucune ne contient de donnée d'enquête. 3 renvoient vers la commune.",de:"<b>Verfasst</b> auf Basis der öffentlichen Informationen der Zone. Keine enthält Ermittlungsdaten. 3 verweisen an die Gemeinde."}}],
+ DEADL:[
+  {c:"r",d:{fr:"J-2",de:"T-2"},t:{fr:"Collège de police · dotations 2027",de:"Polizeikollegium · Dotationen 2027"},s:{fr:"Note prête",de:"Vermerk bereit"}},
+  {c:"w",d:{fr:"J-6",de:"T-6"},t:{fr:"Début du chantier rue de l'Église",de:"Baubeginn Kirchstraße"},s:{fr:"Déviation et contrôles prêts",de:"Umleitung und Kontrollen bereit"}},
+  {c:"w",d:{fr:"J-12",de:"T-12"},t:{fr:"Cortège du carnaval",de:"Karnevalsumzug"},s:{fr:"Ordre de service prêt",de:"Dienstanweisung bereit"}},
+  {c:"",d:{fr:"J-23",de:"T-23"},t:{fr:"Conseil zonal de sécurité",de:"Zonaler Sicherheitsrat"},s:{fr:"1 série de chiffres attendue",de:"1 Zahlenreihe ausstehend"}}],
+ RDV:[["Mar",{fr:"Officiers · réunion de la semaine",de:"Offiziere · Wochenbesprechung"},"ok",{fr:"ordre du jour prêt",de:"Tagesordnung bereit"}],
+  ["Mer",{fr:"Comité des fêtes et zone de secours",de:"Festkomitee und Hilfeleistungszone"},"ok",{fr:"plan du cortège joint",de:"Umzugsplan beigefügt"}],
+  ["Jeu",{fr:"Collège de police",de:"Polizeikollegium"},"ok",{fr:"note sur les dotations",de:"Vermerk zu den Dotationen"}],
+  ["Ven",{fr:"Parquet · réunion de concertation",de:"Staatsanwaltschaft · Abstimmungstreffen"},"warn",{fr:"chiffres du 4e trimestre attendus",de:"Zahlen des 4. Quartals ausstehend"}],
+  ["Lun",{fr:"Chantier rue de l'Église · premier jour",de:"Baustelle Kirchstraße · erster Tag"},"ok",{fr:"contrôles planifiés",de:"Kontrollen geplant"}]],
+ QA:[
+  {q:{fr:"Qui décide quoi dans une zone pluricommunale ?",de:"Wer entscheidet was in einer Mehrgemeindezone?"},
+   a:{fr:"<ul><li>Le <b>collège de police</b>, formé des bourgmestres, traite les questions de la zone.</li><li>Le <b>conseil de police</b>, issu des conseils communaux, vote le budget et les comptes. Le poids de chaque commune suit sa part dans les dotations.</li><li>Le <b>chef de corps</b> dirige le corps : affectations, horaires, répartition des tâches.</li></ul><p>Chaque bourgmestre garde l'autorité de police administrative sur sa commune.</p>",de:"<ul><li>Das <b>Polizeikollegium</b> aus den Bürgermeistern befasst sich mit den Angelegenheiten der Zone.</li><li>Der <b>Polizeirat</b> aus Mitgliedern der Gemeinderäte stimmt über Haushalt und Rechnungen ab. Das Gewicht jeder Gemeinde folgt ihrem Anteil an den Dotationen.</li><li>Der <b>Korpschef</b> leitet das Korps: Zuweisungen, Dienstzeiten, Aufgabenverteilung.</li></ul><p>Jeder Bürgermeister behält die Befugnisse der Verwaltungspolizei in seiner Gemeinde.</p>"},
+   s:{fr:"Source : loi du 7/12/1998 organisant un service de police intégré, art. 24, 26, 42 et 48 · UVCW (données de démonstration)",de:"Quelle: Gesetz vom 7.12.1998 über die integrierte Polizei, Art. 24, 26, 42 und 48 (Demo-Daten)"}},
+  {q:{fr:"Comment la zone est-elle financée ?",de:"Wie wird die Zone finanziert?"},
+   a:{fr:"<p>Par les <b>dotations des communes</b> et une <b>dotation fédérale</b>. Une commune peut augmenter sa dotation pour un problème de sécurité qui lui est propre, s'il figure dans le plan zonal.</p><p>Le budget et les comptes sont soumis à une <b>tutelle spécifique</b>, exercée par le gouverneur.</p>",de:"<p>Durch die <b>Dotationen der Gemeinden</b> und eine <b>föderale Dotation</b>. Eine Gemeinde kann ihre Dotation für ein eigenes Sicherheitsproblem erhöhen, wenn es im zonalen Sicherheitsplan steht.</p><p>Haushalt und Rechnungen unterliegen einer <b>besonderen Aufsicht</b> durch den Gouverneur.</p>"},
+   s:{fr:"Source : loi du 7/12/1998, art. 40, 41 et 65 à 89 · UVCW (données de démonstration)",de:"Quelle: Gesetz vom 7.12.1998, Art. 40, 41 und 65 bis 89 (Demo-Daten)"}},
+  {q:{fr:"Qui prépare le plan zonal de sécurité ?",de:"Wer erstellt den zonalen Sicherheitsplan?"},
+   a:{fr:"<p>Le <b>conseil zonal de sécurité</b> : les bourgmestres, le procureur du Roi, le chef de corps et le directeur coordonnateur de la police fédérale.</p><p>Le plan doit s'inscrire dans le <b>plan national de sécurité</b>.</p>",de:"<p>Der <b>zonale Sicherheitsrat</b>: die Bürgermeister, der Prokurator des Königs, der Korpschef und der Koordinierende Direktor der föderalen Polizei.</p><p>Der Plan muss sich in den <b>Nationalen Sicherheitsplan</b> einfügen.</p>"},
+   s:{fr:"Source : loi du 7/12/1998, art. 35 à 37 · UVCW (données de démonstration)",de:"Quelle: Gesetz vom 7.12.1998, Art. 35 bis 37 (Demo-Daten)"}}],
+ INTS:[
+  {l:"c",n:"Microsoft 365 / Outlook",by:"Microsoft",d:{fr:"Agenda, notes aux autorités, échanges avec les communes.",de:"Kalender, Vermerke an die Behörden, Austausch mit den Gemeinden."}},
+  {l:"c",n:"iA.Docs",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Arrêtés et autorisations d'événements des 4 communes.",de:"Erlasse und Veranstaltungsgenehmigungen der 4 Gemeinden."}},
+  {l:"e",n:"iA.Delib",by:{fr:"IMIO, ou l'équivalent Civadis",de:"IMIO, oder das Civadis-Pendant"},d:{fr:"Points du collège et du conseil de police.",de:"Punkte von Polizeikollegium und Polizeirat."}},
+  {l:"e",n:{fr:"Comptabilité de la zone",de:"Buchhaltung der Zone"},by:{fr:"logiciel comptable de la zone",de:"Buchhaltungssoftware der Zone"},d:{fr:"Budget, dotations et comptes.",de:"Haushalt, Dotationen und Rechnungen."}},
+  {l:"g",n:"WalOnMap",by:{fr:"Service public de Wallonie",de:"Öffentlicher Dienst der Wallonie"},d:{fr:"Cartes des parcours, des chantiers et des déviations.",de:"Karten von Strecken, Baustellen und Umleitungen."}}],
+ MOB:[
+  {i:"var(--frais)",t:{fr:"Sur le terrain",de:"Im Einsatzgebiet"},d:{fr:"Ordre de service et plan du jour, toujours à jour.",de:"Dienstanweisung und Tagesplan, immer aktuell."}},
+  {i:"var(--rose)",t:{fr:"Point d'attention",de:"Hinweis"},d:{fr:"Photo et note : le service travaux ou la commune est prévenu.",de:"Foto und Notiz: Bauamt oder Gemeinde werden informiert."}},
+  {i:"var(--jaune)",t:{fr:"Valider un document",de:"Dokument freigeben"},d:{fr:"Note, réponse, ordre de service : valider, corriger, refuser.",de:"Vermerk, Antwort, Dienstanweisung: freigeben, korrigieren, ablehnen."}},
+  {i:"var(--frais)",t:{fr:"Agenda du jour",de:"Tagesplan"},d:{fr:"Réunions et événements, avec leur fiche.",de:"Sitzungen und Veranstaltungen, mit Kurzinfo."}},
+  {i:"var(--jaune)",t:{fr:"Assistant de la zone",de:"Assistent der Zone"},d:{fr:"Loi sur la police intégrée et règlements, avec la source.",de:"Polizeigesetz und Verordnungen, mit Quelle."}},
+  {i:"var(--vert)",t:{fr:"Rien sur le téléphone",de:"Nichts auf dem Handy"},d:{fr:"Aucun fichier stocké, aucune donnée policière. Connexion via le compte de la zone.",de:"Keine Dateien, keine Polizeidaten gespeichert. Anmeldung über das Konto der Zone."}}],
+ PHONE:{bar:{fr:"Mercredi · 15 h 30",de:"Mittwoch · 15:30"},hello:{fr:"Repérage du parcours du cortège",de:"Erkundung der Umzugsstrecke"},
+  cards:[{b:{fr:"Ordre de service",de:"Dienstanweisung"},p:{fr:"Prêt · 6 postes de fermeture",de:"Bereit · 6 Sperrposten"},btn:[[{fr:"Valider",de:"Freigeben"},1],[{fr:"Lire",de:"Lesen"},0]]},
+   {b:{fr:"Carrefour rue Neuve",de:"Kreuzung Neustraße"},p:{fr:"Barrière en plus à prévoir",de:"Zusätzliche Absperrung nötig"},btn:[[{fr:"Noter",de:"Notieren"},1]]},
+   {b:{fr:"Collège de police jeudi",de:"Polizeikollegium Donnerstag"},p:{fr:"Note sur les dotations prête",de:"Vermerk zu den Dotationen bereit"},btn:[[{fr:"Lire",de:"Lesen"},1]]},
+   {b:{fr:"Question rapide",de:"Kurze Frage"},p:{fr:"« Qui vote le budget de la zone ? »",de:"„Wer stimmt über den Haushalt der Zone ab?“"},btn:[[{fr:"Demander",de:"Fragen"},1]]}],
+  tabs:[{fr:"Aujourd'hui",de:"Heute"},{fr:"Terrain",de:"Einsatz"},{fr:"Agenda",de:"Termine"},{fr:"Assistant",de:"Assistent"}]},
+ LOAD:[
+  [0,{fr:"Ordres de service des événements",de:"Dienstanweisungen für Veranstaltungen"},{fr:"Repris des arrêtés et des organisateurs",de:"Aus Erlassen und von Veranstaltern übernommen"},{fr:"Le dispositif",de:"Der Einsatzplan"}],
+  [0,{fr:"Notes aux autorités",de:"Vermerke an die Behörden"},{fr:"Chiffres et comparaisons préparés",de:"Zahlen und Vergleiche vorbereitet"},{fr:"La recommandation",de:"Die Empfehlung"}],
+  [0,{fr:"Réponses aux citoyens",de:"Antworten an Bürger"},{fr:"Rédigées à partir des informations publiques",de:"Aus öffentlichen Informationen verfasst"},{fr:"Le contact",de:"Der Kontakt"}],
+  [1,{fr:"Plan zonal de sécurité",de:"Zonaler Sicherheitsplan"},{fr:"Évaluation objectif par objectif",de:"Bewertung Ziel für Ziel"},{fr:"Les priorités",de:"Die Prioritäten"}],
+  [1,{fr:"Chantiers et circulation",de:"Baustellen und Verkehr"},{fr:"Signalisation et contrôles proposés",de:"Beschilderung und Kontrollen vorgeschlagen"},{fr:"L'engagement des équipes",de:"Der Einsatz der Teams"}],
+  [3,{fr:"Commandement, enquêtes, terrain",de:"Führung, Ermittlungen, Einsatz"},{fr:"Rien",de:"Nichts"},{fr:"Tout",de:"Alles"}]]
 }};
 function loadProfile(id){
  const P=PROF[id];CURP=id;
