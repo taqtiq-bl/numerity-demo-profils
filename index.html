@@ -259,6 +259,13 @@ h1,h2,h3{margin:0;font-weight:700}
 .kpi.hi .h{color:#EFEEE8cc}
 .grid2{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px}
 .panel{background:var(--blanc);border-radius:15px;padding:18px 20px;margin-bottom:18px}
+.tools .tools-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:10px}
+.tools h3{font-size:16px;margin:0 0 8px}
+.tools ul{list-style:none;margin:0;padding:0}
+.tools li{padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.tools code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:var(--ivoire);border-radius:6px;padding:2px 6px;margin-right:4px}
+.tools .never{font-size:14px;font-weight:600;margin-top:10px}
+
 .panel h2{font-size:17px;margin-bottom:10px;font-family:"Merriweather",serif}
 .task{border:1px solid var(--filet);border-radius:15px;padding:14px 16px;margin-top:10px;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;transition:opacity .35s,transform .35s}
 .task.gone{opacity:0;transform:translateX(30px)}
@@ -3082,7 +3089,7 @@ function vPf(){
  let main="";
  if(S.tab==="dash")main=dash();
  if(S.tab==="tasks")main=`<div class="pf-head"><h1>${n.tasks}</h1></div>${tasksPanel()}`;
- if(S.tab==="ask")main=`<div class="pf-head"><h1>${n.ask}</h1></div>${askPanel()}`;
+ if(S.tab==="ask")main=`<div class="pf-head"><h1>${n.ask}</h1></div>${askPanel()}${toolsPanel()}`;
  if(S.tab==="dl")main=`<div class="pf-head"><h1>${n.dl}</h1></div>${dlPanel()}${rdvPanel()}`;
  if(S.tab==="int")main=intView();
  if(S.tab==="mob")main=mobView();
@@ -3115,6 +3122,17 @@ function tasksPanel(){
  <div><span class="chip">${L(x.chip[1])}</span> <span class="t">${L(x.t)}</span></div><span class="chip acc">${t("prepared")}</span>
  <div class="m">${L(x.m)}</div><div class="ai">${L(x.ai)}</div>
  <div class="acts"><button class="btn pri" data-val="${x.id}">${t("validate")}</button><button class="btn" data-edit="1">${t("edit")}</button><button class="btn" data-open="1">${t("open")}</button></div></div>`).join("")}</div>`;}
+const TOOLS_T={fr:{h:"Les outils de votre assistant",lead:"Votre assistant fonctionne comme un serveur MCP : chaque outil est déclaré, limité à ce que vous autorisez, et chaque appel est inscrit au journal.",read:"Il lit",prep:"Il prépare",act:"Il agit, après votre accord",v:["lire","guidé","préparer","agir"],mode:{c:"connecté",e:"via l'éditeur",g:"l'agent recopie"},
+ acts:["Envoyer un e-mail ou un courrier que vous avez validé","Déposer un document validé dans le bon logiciel","Programmer un rappel ou une relance"],never:"Jamais : décider, signer, payer, publier ou encoder dans un registre officiel."},
+ de:{h:"Die Werkzeuge Ihres Assistenten",lead:"Ihr Assistent funktioniert wie ein MCP-Server: Jedes Werkzeug ist festgelegt, auf das beschränkt, was Sie erlauben, und jeder Aufruf wird protokolliert.",read:"Er liest",prep:"Er bereitet vor",act:"Er handelt, nach Ihrer Freigabe",v:["lesen","geführt","vorbereiten","handeln"],mode:{c:"angebunden",e:"über den Hersteller",g:"die Mitarbeiterin überträgt"},
+ acts:["Eine freigegebene E-Mail oder einen Brief senden","Ein freigegebenes Dokument in der richtigen Software ablegen","Eine Erinnerung oder Nachfrage planen"],never:"Nie: entscheiden, unterschreiben, zahlen, veröffentlichen oder in ein amtliches Register eintragen."}};
+function toolsPanel(){
+ const x=TOOLS_T[lang];
+ const rd=INTS.map(i=>`<li><code>${i.l==="g"?x.v[1]:x.v[0]} · ${L(i.n)}</code><span class="muted"> ${L(i.by)} · ${x.mode[i.l]}</span></li>`).join("");
+ const pr=TASKS0.map(k=>`<li><code>${x.v[2]} · ${L(k.t).split(" · ")[0]}</code></li>`).join("");
+ const ac=x.acts.map(a=>`<li><code>${x.v[3]}</code> ${a}</li>`).join("");
+ return `<div class="panel tools" id="p-tools"><h2>${x.h}</h2><p class="muted">${x.lead}</p>
+ <div class="tools-g"><div><h3>${x.read}</h3><ul>${rd}</ul></div><div><h3>${x.prep}</h3><ul>${pr}</ul></div><div><h3>${x.act}</h3><ul>${ac}</ul><p class="never">${x.never}</p></div></div></div>`;}
 function askPanel(){
  const a=S.qa;
  return `<div class="panel" id="p-ask"><h2>${t("askTitle")}</h2>
