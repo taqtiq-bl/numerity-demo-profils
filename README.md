@@ -46,3 +46,12 @@ Promesses de la page Sécurité (hébergement UE, itsme, documents DPO), délai 
 - Réponses de l'assistant : article précis, avec l'équivalent en Communauté germanophone.
 - Logiciels métier : IMIO et Civadis (ou « selon la commune »).
 - Pas de nom de personne ni de rue réutilisé par erreur d'un profil à l'autre.
+
+## Utiliser la démo sans réseau (tablettes du salon)
+
+1. Avec internet, ouvrir https://numeritydemoprofils.netlify.app/?kiosque=1 sur la tablette.
+2. Menu du navigateur : « Ajouter à l'écran d'accueil » (Chrome Android, Safari iPad) pour l'ouvrir en plein écran.
+3. Ensuite, la démo marche aussi sans réseau : la page, les polices et les icônes sont gardées sur la tablette.
+4. Après une mise à jour du site, rouvrir la démo une fois avec internet pour récupérer la nouvelle version.
+
+Polices : fichiers dans `fonts/` (latin), plus aucun appel à Google Fonts.
