@@ -259,6 +259,15 @@ h1,h2,h3{margin:0;font-weight:700}
 .kpi.hi .h{color:#EFEEE8cc}
 .grid2{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px}
 .panel{background:var(--blanc);border-radius:15px;padding:18px 20px;margin-bottom:18px}
+.tools .tools-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:10px}
+.tools h3{font-size:16px;margin:0 0 8px}
+.tools ul{list-style:none;margin:0;padding:0}
+.tools li{padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.tools code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:var(--ivoire);border-radius:6px;padding:2px 6px;margin-right:4px}
+.tools .tools-src{font-size:18px;margin:22px 0 0;padding-top:14px;border-top:2px solid var(--line)}
+.tools li .u{display:block;font-size:13px}
+.tools .never{font-size:14px;font-weight:600;margin-top:10px}
+
 .panel h2{font-size:17px;margin-bottom:10px;font-family:"Merriweather",serif}
 .task{border:1px solid var(--filet);border-radius:15px;padding:14px 16px;margin-top:10px;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;transition:opacity .35s,transform .35s}
 .task.gone{opacity:0;transform:translateX(30px)}
@@ -317,7 +326,7 @@ h1,h2,h3{margin:0;font-weight:700}
 .feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .feat .int b{display:flex;align-items:center;gap:10px}
 .feat .int b i{width:14px;height:14px;border-radius:50%;flex:none}
-.demo-spot{position:relative;z-index:71;outline:4px solid var(--jaune);outline-offset:4px;box-shadow:0 0 0 9999px rgba(26,49,10,.55)!important;border-radius:15px}
+.demo-spot{position:relative;z-index:71;cursor:auto;outline:4px solid var(--jaune);outline-offset:4px;box-shadow:0 0 0 9999px rgba(26,49,10,.55)!important;border-radius:15px}
 .demo-tour{position:fixed;z-index:80;right:24px;bottom:24px;width:min(430px,92vw);background:var(--ivoire);border-radius:15px;padding:20px 22px;border:2px solid var(--vert)}
 .demo-tour .step{display:inline-block;font-size:13px;font-weight:600;background:var(--jaune);border-radius:999px;padding:2px 12px}
 .demo-tour h3{font-size:20px;margin:10px 0 6px;font-family:"Merriweather",serif}
@@ -1408,11 +1417,11 @@ const PROF={
  t:{
  fr:{wKicker:"Direction générale",
   wTitle:"Vous faites tourner l'administration, et vous en répondez.",
-  wText:"Collège, conseil, comité de direction, PST, contrôle interne, personnel : tout converge vers votre bureau. Nous avons construit un espace qui rassemble les informations des services et prépare vos notes. Les arbitrages restent les vôtres.",
+  wText:"Collège, conseil, comité de direction, PST (programme stratégique transversal), contrôle interne, personnel : tout converge vers votre bureau. Nous avons construit un espace qui rassemble les informations des services et prépare vos notes. Les arbitrages restent les vôtres.",
   imm:[
    ["7 h 45. Le collège commence à 9 h. 15 points, et le bourgmestre veut une note courte.",["15 points"]],
    ["Jeudi, comité de direction. 4 services n'ont encore rien envoyé.",["4 services"]],
-   ["Le PST compte 42 actions. Lesquelles sont en retard ? Il faudrait tout reprendre, service par service.",["42 actions"]],
+   ["Le PST, le programme stratégique de la commune, compte 42 actions. Lesquelles sont en retard ? Il faudrait tout reprendre, service par service.",["42 actions"]],
    ["Entre deux réunions : 46 e-mails, un arrêté de tutelle, un contrôle interne à boucler.",["46 e-mails"]],
    ["Et si tout cela était déjà préparé quand vous arrivez ?",[]]],
   hello:"Bonjour !",today:"Direction générale",
@@ -1428,11 +1437,11 @@ const PROF={
   mobLead:"Ce que vous faites depuis votre téléphone, entre deux réunions, sans y stocker de dossier."},
  de:{wKicker:"Generaldirektion",
   wTitle:"Sie halten die Verwaltung am Laufen, und Sie stehen dafür ein.",
-  wText:"Kollegium, Gemeinderat, Direktionsausschuss, PST, internes Kontrollsystem, Personal: Alles läuft bei Ihnen zusammen. Wir haben eine Umgebung gebaut, die die Informationen der Dienste sammelt und Ihre Vermerke vorbereitet. Die Entscheidungen treffen Sie.",
+  wText:"Kollegium, Gemeinderat, Direktionsausschuss, PST (strategisches Querschnittsprogramm), internes Kontrollsystem, Personal: Alles läuft bei Ihnen zusammen. Wir haben eine Umgebung gebaut, die die Informationen der Dienste sammelt und Ihre Vermerke vorbereitet. Die Entscheidungen treffen Sie.",
   imm:[
    ["7:45 Uhr. Um 9 Uhr beginnt das Kollegium. 15 Punkte, und der Bürgermeister will einen kurzen Vermerk.",["15 Punkte"]],
    ["Donnerstag tagt der Direktionsausschuss. 4 Dienste haben noch nichts geschickt.",["4 Dienste"]],
-   ["Der PST umfasst 42 Maßnahmen. Welche sind im Verzug? Man müsste alles Dienst für Dienst durchgehen.",["42 Maßnahmen"]],
+   ["Der PST, das strategische Programm der Gemeinde, umfasst 42 Maßnahmen. Welche sind im Verzug? Man müsste alles Dienst für Dienst durchgehen.",["42 Maßnahmen"]],
    ["Zwischen zwei Sitzungen: 46 E-Mails, ein Aufsichtserlass, eine interne Kontrolle abzuschließen.",["46 E-Mails"]],
    ["Und wenn all das schon vorbereitet wäre, wenn Sie ankommen?",[]]],
   hello:"Guten Morgen!",today:"Generaldirektion",
@@ -3082,7 +3091,7 @@ function vPf(){
  let main="";
  if(S.tab==="dash")main=dash();
  if(S.tab==="tasks")main=`<div class="pf-head"><h1>${n.tasks}</h1></div>${tasksPanel()}`;
- if(S.tab==="ask")main=`<div class="pf-head"><h1>${n.ask}</h1></div>${askPanel()}`;
+ if(S.tab==="ask")main=`<div class="pf-head"><h1>${n.ask}</h1></div>${askPanel()}${toolsPanel()}`;
  if(S.tab==="dl")main=`<div class="pf-head"><h1>${n.dl}</h1></div>${dlPanel()}${rdvPanel()}`;
  if(S.tab==="int")main=intView();
  if(S.tab==="mob")main=mobView();
@@ -3115,6 +3124,78 @@ function tasksPanel(){
  <div><span class="chip">${L(x.chip[1])}</span> <span class="t">${L(x.t)}</span></div><span class="chip acc">${t("prepared")}</span>
  <div class="m">${L(x.m)}</div><div class="ai">${L(x.ai)}</div>
  <div class="acts"><button class="btn pri" data-val="${x.id}">${t("validate")}</button><button class="btn" data-edit="1">${t("edit")}</button><button class="btn" data-open="1">${t("open")}</button></div></div>`).join("")}</div>`;}
+const TOOLS_T={fr:{h:"Les outils de votre assistant",lead:"Votre assistant fonctionne comme un serveur MCP : chaque outil est déclaré, limité à ce que vous autorisez, et chaque appel est inscrit au journal.",read:"Il lit",prep:"Il prépare",act:"Il agit, après votre accord",v:["lire","guidé","préparer","agir"],mode:{c:"connecté",e:"via l'éditeur",g:"l'agent recopie"},
+ acts:["Envoyer un e-mail ou un courrier que vous avez validé","Déposer un document validé dans le bon logiciel","Programmer un rappel ou une relance"],never:"Jamais : décider, signer, payer, publier ou encoder dans un registre officiel.",src:"Il puise dans",si:"Vos sources internes",se:"Des sources externes officielles",note:"Liste non exhaustive. Chaque réponse cite sa source, et l'assistant ne lit que ce que vous lui ouvrez."},
+ de:{h:"Die Werkzeuge Ihres Assistenten",lead:"Ihr Assistent funktioniert wie ein MCP-Server: Jedes Werkzeug ist festgelegt, auf das beschränkt, was Sie erlauben, und jeder Aufruf wird protokolliert.",read:"Er liest",prep:"Er bereitet vor",act:"Er handelt, nach Ihrer Freigabe",v:["lesen","geführt","vorbereiten","handeln"],mode:{c:"angebunden",e:"über den Hersteller",g:"die Mitarbeiterin überträgt"},
+ acts:["Eine freigegebene E-Mail oder einen Brief senden","Ein freigegebenes Dokument in der richtigen Software ablegen","Eine Erinnerung oder Nachfrage planen"],never:"Nie: entscheiden, unterschreiben, zahlen, veröffentlichen oder in ein amtliches Register eintragen.",src:"Er schöpft aus",si:"Ihre internen Quellen",se:"Offizielle externe Quellen",note:"Nicht abschließende Liste. Jede Antwort nennt ihre Quelle, und der Assistent liest nur, was Sie ihm freigeben."}};
+/* ---------- Sources de chaque assistant (liste non exhaustive, vérifiée le 22/12/2026) ---------- */
+const XS={
+ wallex:{fr:"Wallex, le droit wallon consolidé",de:"Wallex, konsolidiertes wallonisches Recht",u:"wallex.wallonie.be",r:"w"},
+ mb:{fr:"Moniteur belge et Justel (lois consolidées)",de:"Belgisches Staatsblatt und Justel (koordinierte Gesetze)",u:"ejustice.just.fgov.be"},
+ uvcw:{fr:"UVCW, fiches et modèles pour les communes",de:"UVCW, Fachartikel und Muster für Gemeinden",u:"uvcw.be",r:"w"},
+ tut:{fr:"SPW Intérieur, circulaires de tutelle",de:"ÖD Wallonie Inneres, Rundschreiben der Aufsicht",u:"interieur.wallonie.be",r:"w"},
+ dgm:{fr:"Ministère de la Communauté germanophone (pouvoirs locaux, tutelle)",de:"Ministerium der DG (lokale Behörden, Aufsicht)",u:"ostbelgienlive.be",r:"dg"},
+ pdg:{fr:"Parlement de la Communauté germanophone (décrets, dont le décret communal 2018)",de:"Parlament der DG (Dekrete, u. a. Gemeindedekret 2018)",u:"pdg.be",r:"dg"},
+ rn:{fr:"Registre national, instructions population et eID",de:"Nationalregister, Anweisungen Bevölkerung und eID",u:"ibz.rrn.fgov.be"},
+ bcss:{fr:"Banque-Carrefour de la sécurité sociale (manuel, normes minimales)",de:"ZDSS (Handbuch, Mindestnormen)",u:"banquecarrefour.fgov.be"},
+ mis:{fr:"SPP Intégration sociale, circulaires et montants",de:"ÖPD Sozialeingliederung, Rundschreiben und Beträge",u:"mi-is.be"},
+ geo:{fr:"Géoportail de Wallonie et WalOnMap (plan de secteur)",de:"Geoportal der Wallonie und WalOnMap (Sektorenplan)",u:"geoportail.wallonie.be",r:"w"},
+ cad:{fr:"SPF Finances, plan cadastral (CadGIS)",de:"FÖD Finanzen, Katasterplan (CadGIS)",u:"finances.belgium.be"},
+ apd:{fr:"Autorité de protection des données",de:"Datenschutzbehörde",u:"autoriteprotectiondonnees.be"},
+ ccb:{fr:"Centre pour la cybersécurité (CyberFundamentals, NIS2)",de:"Zentrum für Cybersicherheit (CyberFundamentals, NIS2)",u:"ccb.belgium.be"},
+ sow:{fr:"Safeonweb, alertes et phishing",de:"Safeonweb, Warnungen und Phishing",u:"safeonweb.be"},
+ mp:{fr:"Portail wallon des marchés publics (modèles, clauses)",de:"Wallonisches Portal für öffentliche Aufträge",u:"marchespublics.wallonie.be",r:"w"},
+ eproc:{fr:"e-Procurement fédéral (publication, dépôt des offres)",de:"Föderales e-Procurement (Bekanntmachung, Angebote)",u:"publicprocurement.be"},
+ aap:{fr:"Appels à projets de la Wallonie",de:"Projektaufrufe der Wallonie",u:"wallonie.be/fr/appels-a-projets",r:"w"},
+ ecpt:{fr:"Cellule eComptes (budgets et comptes des communes)",de:"Zelle eComptes (Haushalte und Konten)",u:"wallonie.be",r:"w"},
+ iweps:{fr:"IWEPS WalStat, chiffres par commune",de:"IWEPS WalStat, Zahlen pro Gemeinde",u:"walstat.iweps.be",r:"w"},
+ statbel:{fr:"Statbel, statistiques fédérales",de:"Statbel, föderale Statistiken",u:"statbel.fgov.be"},
+ pol:{fr:"Police intégrée, statistiques et documentation",de:"Integrierte Polizei, Statistiken und Unterlagen",u:"police.be"},
+ crise:{fr:"Centre de crise national (planification d'urgence, BE-Alert)",de:"Nationales Krisenzentrum (Notfallplanung, BE-Alert)",u:"centredecrise.be"},
+ prov:{fr:"Province de Liège, décisions et services aux communes",de:"Provinz Lüttich, Beschlüsse und Dienste für Gemeinden",u:"provincedeliege.be",r:"w"},
+ tw:{fr:"Tourisme Wallonie et Code wallon du tourisme",de:"Tourisme Wallonie und wallonischer Tourismuskodex",u:"visitwallonia.be",r:"w"},
+ ota:{fr:"Agence du tourisme de l'Est de la Belgique",de:"Tourismusagentur Ostbelgien",u:"ostbelgien.eu",r:"dg"},
+ wfg:{fr:"WFG Ostbelgien (développement économique en Communauté germanophone)",de:"WFG Ostbelgien (Wirtschaftsförderung)",u:"wfg.be",r:"dg"},
+ forem:{fr:"Le Forem, offres et formations",de:"Le Forem, Stellen und Weiterbildungen",u:"leforem.be",r:"w"},
+ adg:{fr:"Office de l'emploi de la Communauté germanophone",de:"Arbeitsamt der DG",u:"adg.be",r:"dg"},
+ infra:{fr:"SPW Infrastructures, subsides sportifs (Infrasports)",de:"ÖD Wallonie Infrastrukturen, Sportzuschüsse (Infrasports)",u:"infrastructures.wallonie.be",r:"w"},
+ env:{fr:"SPW Environnement, déchets et plan wallon",de:"ÖD Wallonie Umwelt, Abfälle und wallonischer Plan",u:"environnement.wallonie.be",r:"w"},
+ any:{fr:"AnySurfer, accessibilité des sites et documents",de:"AnySurfer, Barrierefreiheit von Websites und Dokumenten",u:"anysurfer.be"}
+};
+const IS=(fr,de)=>({fr,de});
+const SRC={
+ 1:{i:[IS("Règlements communaux (cimetières, redevances)","Gemeindereglemente (Friedhöfe, Gebühren)"),IS("Modèles d'attestations et de courriers du service","Muster für Bescheinigungen und Briefe des Dienstes"),IS("Procédures internes du guichet","Interne Abläufe am Schalter"),IS("Boîte e-mail du service population","E-Mail-Postfach des Bevölkerungsdienstes")],e:["rn","mb","uvcw","dgm"]},
+ 2:{i:[IS("Questions fréquentes du guichet et réponses validées","Häufige Fragen am Schalter und freigegebene Antworten"),IS("Horaires, tarifs et annuaire des services","Öffnungszeiten, Tarife und Verzeichnis der Dienste"),IS("Calendrier des collectes","Abfuhrkalender"),IS("Historique des signalements","Verlauf der Meldungen")],e:["rn","uvcw","dgm","mb"]},
+ 3:{i:[IS("Charte graphique et guide de rédaction","Gestaltungsrichtlinien und Schreibleitfaden"),IS("Décisions du collège à publier","Zu veröffentlichende Beschlüsse des Kollegiums"),IS("Agenda des événements","Veranstaltungskalender"),IS("Archives du bulletin communal","Archiv des Gemeindeblatts")],e:["any","apd","crise","uvcw"]},
+ 4:{i:[IS("Dossiers et archives des permis","Akten und Archiv der Genehmigungen"),IS("Guide communal d'urbanisme et schéma de développement","Kommunale Städtebauleitfaden und Entwicklungsschema"),IS("Avis types et modèles de décisions","Musterstellungnahmen und Beschlussvorlagen"),IS("Registre des infractions","Register der Verstöße")],e:["wallex","geo","cad","dgm","pdg"]},
+ 5:{i:[IS("Règlement d'ordre intérieur du conseil","Geschäftsordnung des Gemeinderats"),IS("Procès-verbaux et délibérations passés","Frühere Protokolle und Beschlüsse"),IS("Modèles de délibérations","Beschlussvorlagen"),IS("Registre des publications","Veröffentlichungsregister")],e:["wallex","pdg","tut","dgm","uvcw"]},
+ 6:{i:[IS("PST, plan d'actions et indicateurs","PST, Maßnahmenplan und Indikatoren"),IS("PV du collège et du conseil","Protokolle von Kollegium und Rat"),IS("Organigramme, statuts et règlement de travail","Organigramm, Statut und Arbeitsordnung"),IS("Rapports du comité de direction","Berichte des Direktionsausschusses")],e:["wallex","pdg","tut","dgm","uvcw","iweps"]},
+ 7:{i:[IS("Budget, modifications budgétaires et comptes","Haushalt, Haushaltsanpassungen und Konten"),IS("Plan de trésorerie et emprunts","Kassenplan und Anleihen"),IS("Règlements-taxes et redevances","Steuer- und Gebührenreglemente"),IS("Dossiers de subsides en cours","Laufende Zuschussakten")],e:["tut","ecpt","dgm","aap","mp","eproc"]},
+ 8:{i:[IS("Décisions du conseil de l'action sociale","Beschlüsse des Sozialhilferats"),IS("Règlement d'ordre intérieur et organigramme du CPAS","Geschäftsordnung und Organigramm des ÖSHZ"),IS("Budget et comptes du CPAS","Haushalt und Konten des ÖSHZ"),IS("Procès-verbaux du comité de concertation","Protokolle des Konzertierungsausschusses")],e:["mis","bcss","mb","uvcw","dgm"]},
+ 9:{i:[IS("Arrêtés de police du bourgmestre","Polizeiverordnungen des Bürgermeisters"),IS("Règlement général de police","Allgemeine Polizeiverordnung"),IS("Plan général d'urgence et d'intervention","Allgemeiner Notfall- und Interventionsplan"),IS("Agenda et courriers du cabinet","Kalender und Post des Kabinetts")],e:["mb","crise","pol","uvcw","dgm"]},
+ 10:{i:[IS("Plan d'investissement communal","Kommunaler Investitionsplan"),IS("Cahiers des charges des chantiers","Lastenhefte der Baustellen"),IS("Signalements des citoyens","Meldungen der Bürger"),IS("Règlements de circulation","Verkehrsordnungen")],e:["mp","eproc","geo","mb","aap"]},
+ 11:{i:[IS("Déclaration de politique provinciale","Erklärung zur Provinzialpolitik"),IS("Rapports au collège provincial","Berichte an das Provinzkollegium"),IS("Conventions avec les communes","Vereinbarungen mit den Gemeinden"),IS("Catalogue de la centrale d'achat","Katalog der Einkaufszentrale")],e:["prov","wallex","pdg","geo","crise"]},
+ 12:{i:[IS("Inventaire du matériel et des licences","Inventar der Geräte und Lizenzen"),IS("Historique des tickets","Verlauf der Tickets"),IS("Politique de sécurité et procédures","Sicherheitsrichtlinie und Abläufe"),IS("Contrats des fournisseurs","Verträge der Anbieter")],e:["ccb","sow","bcss","uvcw"]},
+ 13:{i:[IS("Registre des traitements","Verarbeitungsverzeichnis"),IS("Contrats de sous-traitance","Auftragsverarbeitungsverträge"),IS("Analyses d'impact déjà faites","Bereits erstellte Folgenabschätzungen"),IS("Demandes d'accès et réponses passées","Frühere Auskunftsanfragen und Antworten")],e:["apd","mb","bcss","uvcw"]},
+ 14:{i:[IS("Politique de sécurité de la commune et du CPAS","Sicherheitsrichtlinie von Gemeinde und ÖSHZ"),IS("Liste des droits d'accès","Liste der Zugriffsrechte"),IS("Rapports d'incidents","Vorfallberichte"),IS("Plan de continuité","Kontinuitätsplan")],e:["bcss","ccb","sow","apd"]},
+ 15:{i:[IS("Dossier social de la personne","Sozialakte der Person"),IS("Modèles de rapports sociaux","Muster für Sozialberichte"),IS("Règlements d'aides du CPAS","Hilfereglemente des ÖSHZ"),IS("Carnet d'adresses des partenaires","Adressbuch der Partner")],e:["mis","bcss","forem","adg"]},
+ 16:{i:[IS("Fichier des commerces et des cellules vides","Kartei der Geschäfte und Leerstände"),IS("Plan d'actions de l'ADL","Maßnahmenplan der ADL"),IS("Comptes rendus des rencontres","Berichte der Treffen"),IS("Contacts des commerçants","Kontakte der Geschäftsleute")],e:["wallex","aap","iweps","wfg","geo"]},
+ 17:{i:[IS("Base de données des offres touristiques","Datenbank der touristischen Angebote"),IS("Agenda des événements","Veranstaltungskalender"),IS("Statistiques de fréquentation","Besucherzahlen"),IS("Contacts des prestataires","Kontakte der Anbieter")],e:["tw","ota","wallex","geo"]},
+ 18:{i:[IS("Statuts et contrat de gestion de la régie","Satzung und Geschäftsführungsvertrag der AGR"),IS("Planning et tarifs des salles","Belegungsplan und Tarife der Säle"),IS("Relevés d'énergie","Energiedaten"),IS("PV du conseil d'administration","Protokolle des Verwaltungsrats")],e:["wallex","uvcw","infra","dgm"]},
+ 19:{i:[IS("Statuts et règlement d'ordre intérieur","Satzung und Geschäftsordnung"),IS("Registre des organes et des mandats","Register der Organe und Mandate"),IS("PV de l'assemblée générale et du CA","Protokolle von Generalversammlung und VR"),IS("Données de collecte par commune","Sammeldaten pro Gemeinde")],e:["wallex","env","uvcw","pdg"]},
+ 20:{i:[IS("Plan zonal de sécurité","Zonaler Sicherheitsplan"),IS("Budget et comptes de la zone","Haushalt und Konten der Zone"),IS("Décisions du collège et du conseil de police","Beschlüsse von Polizeikollegium und Polizeirat"),IS("Statistiques d'activité de la zone (sans données personnelles)","Tätigkeitsstatistiken der Zone (ohne personenbezogene Daten)")],e:["pol","mb","uvcw","crise"]}
+};
+function toolsPanel(){
+ const x=TOOLS_T[lang];
+ const rd=INTS.map(i=>`<li><code>${i.l==="g"?x.v[1]:x.v[0]} · ${L(i.n)}</code><span class="muted"> ${L(i.by)} · ${x.mode[i.l]}</span></li>`).join("");
+ const pr=TASKS0.map(k=>`<li><code>${x.v[2]} · ${L(k.t).split(" · ")[0]}</code></li>`).join("");
+ const ac=x.acts.map(a=>`<li><code>${x.v[3]}</code> ${a}</li>`).join("");
+ return `<div class="panel tools" id="p-tools"><h2>${x.h}</h2><p class="muted">${x.lead}</p>
+ <div class="tools-g"><div><h3>${x.read}</h3><ul>${rd}</ul></div><div><h3>${x.prep}</h3><ul>${pr}</ul></div><div><h3>${x.act}</h3><ul>${ac}</ul><p class="never">${x.never}</p></div></div>${srcBlock(x)}</div>`;}
+function srcBlock(x){
+ const z=SRC[CURP]||SRC[1];
+ let ex=z.e.map(k=>XS[k]);if(lang==="de")ex=ex.filter(e=>e.r==="dg").concat(ex.filter(e=>e.r!=="dg"));
+ return `<h3 class="tools-src">${x.src}</h3><div class="tools-g"><div><h3>${x.si}</h3><ul>${z.i.map(i=>`<li>${L(i)}</li>`).join("")}</ul></div><div><h3>${x.se}</h3><ul>${ex.map(e=>`<li>${L(e)}<span class="muted u">${e.u}</span></li>`).join("")}</ul></div></div><p class="muted" style="font-size:14px;margin-top:8px">${x.note}</p>`;}
 function askPanel(){
  const a=S.qa;
  return `<div class="panel" id="p-ask"><h2>${t("askTitle")}</h2>
@@ -3179,6 +3260,12 @@ function showTour(){
  document.body.appendChild(box);
 }
 function endTour(){S.tour=-1;showTour();}
+/* Toucher une zone sombre (hors de l'élément mis en avant et de la bulle) ferme la visite */
+document.addEventListener("click",e=>{
+ if(S.tour<0||!document.querySelector(".demo-tour"))return;
+ if(e.target.closest(".demo-tour,.demo-spot"))return;
+ e.preventDefault();e.stopPropagation();endTour();
+},true);
 
 document.addEventListener("click",e=>{
  const b=e.target.closest("button");if(!b)return;
