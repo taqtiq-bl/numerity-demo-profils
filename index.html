@@ -317,7 +317,7 @@ h1,h2,h3{margin:0;font-weight:700}
 .feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .feat .int b{display:flex;align-items:center;gap:10px}
 .feat .int b i{width:14px;height:14px;border-radius:50%;flex:none}
-.demo-spot{position:relative;z-index:71;outline:4px solid var(--jaune);outline-offset:4px;box-shadow:0 0 0 9999px rgba(26,49,10,.55)!important;border-radius:15px}
+.demo-spot{position:relative;z-index:71;cursor:auto;outline:4px solid var(--jaune);outline-offset:4px;box-shadow:0 0 0 9999px rgba(26,49,10,.55)!important;border-radius:15px}
 .demo-tour{position:fixed;z-index:80;right:24px;bottom:24px;width:min(430px,92vw);background:var(--ivoire);border-radius:15px;padding:20px 22px;border:2px solid var(--vert)}
 .demo-tour .step{display:inline-block;font-size:13px;font-weight:600;background:var(--jaune);border-radius:999px;padding:2px 12px}
 .demo-tour h3{font-size:20px;margin:10px 0 6px;font-family:"Merriweather",serif}
@@ -3179,6 +3179,12 @@ function showTour(){
  document.body.appendChild(box);
 }
 function endTour(){S.tour=-1;showTour();}
+/* Toucher une zone sombre (hors de l'élément mis en avant et de la bulle) ferme la visite */
+document.addEventListener("click",e=>{
+ if(S.tour<0||!document.querySelector(".demo-tour"))return;
+ if(e.target.closest(".demo-tour,.demo-spot"))return;
+ e.preventDefault();e.stopPropagation();endTour();
+},true);
 
 document.addEventListener("click",e=>{
  const b=e.target.closest("button");if(!b)return;
