@@ -1,6 +1,6 @@
 /* Démo Numerity : fonctionne sans réseau après une première ouverture.
    Pour forcer la mise à jour des tablettes, changer VERSION. */
-const VERSION = "demo-2026-12-22d";
+const VERSION = "demo-2026-12-23a";
 const FILES = [
   "./",
   "index.html",
